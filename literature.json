@@ -1,5 +1,57 @@
 [
   {
+    "id": "title-cytotoxiceffectsofmultiplepesticidesandtheirmixturesoncaco2c",
+    "title": "Cytotoxic Effects of Multiple Pesticides and their Mixtures on Caco-2 Cells Evaluated by Using MTT and Trypan Blue Assays",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Annals of global health",
+    "authors": "Truzzi F, Tibaldi E, Silvia D, Roberta N, Daria S, Simona P, Eros D, Federica G, Giovanni D, Scheepers P, Mandrioli D.",
+    "publish_date": "2026-11-28",
+    "added_at": "2026-11-29",
+    "url": "https://europepmc.org/article/MED/43105757",
+    "doi": "10.5334/aogh.5589",
+    "pmid": "43105757",
+    "abstract": "Background: Pesticides are extensively used in agriculture, raising concerns about their potential impact on human health through dietary and environmental exposure. Objectives: This study evaluated the in vitro cytotoxicity of 10 commonly used pesticides and their mixtures (lambda-cyhalothrin, cypermethrin, deltamethrin, tebuconazole, glyphosate, acetamiprid, cyprodinil, piperonyl butoxide, fluopyram, and imazalil) on human intestinal Caco-2 cells. Methods: Cytotoxicity was assessed using the MTT assay, as a measure of metabolic activity, and the trypan blue exclusion test, as an indicator of cell membrane integrity. Findings: Results showed that high concentrations (100 mg L-1) of all pesticides significantly reduced cell viability and vitality. Notably, glyphosate and tebuconazole exhibited significant toxicity even at lower concentrations, respectively 0.1 mg L-1 and 10 mg L-1. Combination treatments (Top 3 and Top 8 pesticide mixtures) retained the cytotoxic effects observed for individual compounds, showing additive (non-synergistic) effects. Conclusions: Overall, these findings indicate that certain pesticide-based herbicides can exert cytotoxic effects on intestinal cells even at relatively low concentrations and highlight the importance of using the component-based approach in mixture risk assessment for humans. This study was performed as part of the EU SPRINT (Sustainable Plant Protection Transition: A Global Health Approach) project.",
+    "species_latin": "Homo sapiens",
+    "species_en": "human",
+    "species_zh": "人",
+    "takeaway": "多种农药及混合物对人肠Caco-2细胞有细胞毒性，草甘膦和戊唑醇在低浓度即显著，混合呈相加效应。",
+    "conclusion": "高浓度农药普遍降低Caco-2细胞活力与活性，草甘膦（0.1 mg/L）和戊唑醇（10 mg/L）在较低浓度即显毒性；农药混合物保留单体毒性且为相加而非协同效应，提示混合物风险评估应采用基于组分的方法。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43106024",
+    "title": "Enteric Nervous System Remodelling Reveals Non-Cholinergic Intestinal Toxicity During Chronic Low-Dose Malathion Exposure",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of applied toxicology : JAT",
+    "authors": "Basso CR, Pupim ACE, Machado CCA, Erthal-Michelato RP, da Silva MDV, Guarnier FA, Simão ANC, Fernandes GSA, de Almeida Araújo EJ.",
+    "publish_date": "2026-11-28",
+    "added_at": "2026-11-29",
+    "url": "https://europepmc.org/article/MED/43106024",
+    "doi": "10.1002/jat.70524",
+    "pmid": "43106024",
+    "abstract": "Organophosphate toxicity is still largely defined by cholinesterase inhibition, but whether enteric nervous system (ENS) endpoints reveal chronic low-dose malathion effects under cholinesterase-negative conditions remains unclear. This study tested the hypothesis that jejunal ENS remodelling occurs despite preserved local butyrylcholinesterase activity during chronic low-dose malathion exposure in rats. Young male Wistar rats received daily oral gavage of saline (control), 10 mg kg-1 (M10) or 50 mg kg-1 (M50) malathion for 40 days. Clinical signs, food intake, body-mass gain and apparent digestibility were monitored. Jejunal butyrylcholinesterase activity was quantified in tissue homogenates; histomorphometry was performed on H&E, PAS and Alcian blue-stained sections; and submucosal and myenteric neurons were analysed in whole mounts immunolabelled for HuC/D, calretinin, choline acetyltransferase and neuronal nitric oxide synthase. No overt cholinergic signs or changes in jejunal butyrylcholinesterase activity were detected in either malathion group. Food intake and body-mass gain increased modestly without affecting apparent digestibility, indicating preserved gross digestive function. Malathion induced dose-specific jejunal wall atrophy, reductions in mucin-producing goblet-cell populations and increased crypt proliferative activity. Chronic low-dose malathion exposure induced significant remodelling of jejunal ENS populations in the absence of local butyrylcholinesterase inhibition or overt cholinergic intoxication, together with epithelial and mucosal remodelling. These findings indicate that ENS-related endpoints may reveal biologically relevant non-cholinergic enterotoxicity under exposure conditions in which conventional cholinesterase-based biomarkers remain negative. By highlighting the ENS as a particularly sensitive intestinal target of organophosphate toxicity, this work provides a mechanistic rationale for incorporating neuroenteric markers into future risk assessment frameworks and offers a tractable model for investigating gut-focused mechanisms of pesticide-induced neurotoxicity.",
+    "species_latin": "Rattus norvegicus",
+    "species_en": "Wistar rat",
+    "species_zh": "Wistar大鼠",
+    "takeaway": "慢性低剂量马拉硫磷在大鼠不抑制胆碱酯酶时仍重塑空肠肠神经系统并损伤黏膜。",
+    "conclusion": "慢性低剂量马拉硫磷暴露在无胆碱能症状、空肠丁酰胆碱酯酶活性未受抑制的情况下，仍引起空肠肠神经系统神经元群体重塑，并伴肠壁萎缩、杯状细胞减少和隐窝增殖增强，提示肠神经系统指标可揭示传统胆碱酯酶标志物阴性的非胆碱能肠毒性。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261128-688dac1f53",
     "title": "Periodic Wolbachia Mosquito Releases Overcome Thermal Infection Loss in Mathematical Models",
     "type": "news",
@@ -26,6 +78,58 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "doi-10.1016/j.indcrop.2026.124847",
+    "title": "From germplasm innovation to high-value utilization: A comprehensive review of Sapindus mukorossi Gaertn. in the post-genomic era",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Industrial Crops and Products",
+    "authors": "Wenhao Shao, Yongxiang Li, Bin Wang, Hui Yao, Yaqi Yang, Yanjie Li",
+    "publish_date": "2026-11-27",
+    "added_at": "2026-11-29",
+    "url": "https://doi.org/10.1016/j.indcrop.2026.124847",
+    "doi": "10.1016/j.indcrop.2026.124847",
+    "pmid": "",
+    "abstract": "Sapindus mukorossi Gaertn. (soapberry) combines two industrial product streams in a single tree: a pericarp containing 10–27% triterpenoid saponins—biodegradable natural surfactants with biopesticidal and pharmacological activities—and seed kernels containing approximately 40% oil that meets international biodiesel standards. Research on the species has entered a post-genomic phase, defined by two independent chromosome-scale reference genomes, whole-genome resequencing of representative germplasm that resolves six subpopulations, and multi-omics analyses of fruit metabolism, which together provide a genetic framework that earlier marker-based studies could not. This review synthesizes these advances across germplasm evaluation, comparative genomics, saponin and seed-oil biosynthesis, yield-related reproductive biology, stress physiology and high-value utilization, and critically appraises the evidence behind each mechanistic claim. Candidate genes for saponin biosynthesis (12 oxidosqualene cyclases, 323 cytochrome P450s and 42 UDP-glycosyltransferases) and for oil accumulation remain supported largely by expression correlation, although functional characterization of the conserved Sapindaceae saponin biosynthetic gene cluster has begun to close this validation gap. Translation to breeding is further constrained by the absence of a regeneration-coupled genetic transformation system, the lack of linkage maps and mapping populations, a strongly male-biased flower ratio that limits fruit set, and a long juvenile phase. We propose a roadmap that couples unified gene nomenclature, telomere-to-telomere and pangenome-level resources spanning the six subpopulations, hairy-root and CRISPR/Cas9 validation platforms, genomic selection and heterologous saponin production to convert genomic information into domestication gains.",
+    "species_latin": "Sapindus mukorossi",
+    "species_en": "Soapberry",
+    "species_zh": "无患子",
+    "takeaway": "综述无患子后基因组研究，指出皂苷与油脂合成候选基因多靠表达相关，育种转化仍受限。",
+    "conclusion": "无患子已具备染色体级基因组、重测序与多组学框架，但皂苷和油脂合成基因功能验证不足，且缺乏遗传转化体系、连锁图谱与作图群体，加之雄花偏多和童期长制约育种；建议统一命名、构建端粒到端粒及泛基因组资源，并用毛状根与CRISPR验证、基因组选择和异源生产推动驯化改良。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "OpenAlex",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43103824",
+    "title": "Amide alkaloids from black pepper as botanical pesticide leads: antifeedant activity against Helicoverpa armigera and inhibition of acetylcholinesterase and tyrosinase",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pest management science",
+    "authors": "Lv TM, Song GS, Sun SH, Xu Q, Du NN, Xu ZY, Huang XX.",
+    "publish_date": "2026-11-27",
+    "added_at": "2026-11-29",
+    "url": "https://europepmc.org/article/MED/43103824",
+    "doi": "10.1002/ps.71523",
+    "pmid": "43103824",
+    "abstract": "Heavy reliance on synthetic neurotoxic insecticides for controlling cotton bollworm (Helicoverpa armigera) is increasingly threatened by the evolution of resistance and adverse effects on non-target organisms, while enzymatic browning causes substantial postharvest losses of fresh produce. Renewable, multi-target botanical alternatives are therefore urgently needed. Black pepper (Piper nigrum L.), a major spice crop whose industrial processing generates alkaloid-rich pericarp by-products, remains underexploited as a source of multifunctional agro-industrial bioproducts. Forty-seven compounds (44 amide alkaloids), including 14 previously undescribed compounds, were isolated from black pepper and characterized by NMR, computational, and ECD approaches. All isolates were assayed for antifeedant, TYR-inhibitory, and AChE-inhibitory activities: compound 35 showed marked antifeedant activity (AFC₅₀ = 67.53 μg mL-1), more potent than azadirachtin (91.49 μg mL-1); compound 29 inhibited TYR (IC₅₀ = 16.22 μM), approaching kojic acid (IC₅₀ = 9.58 μM); and dimeric amides 7a/7b, 40, and 41 were the most potent AChE inhibitors. These findings demonstrate that black pepper amide alkaloids possess both antifeedant activity and postharvest anti-browning potential, and that the antifeedant activity is unlikely to be attributable to acetylcholinesterase inhibition. This study provides a scientific basis for the value-added, non-food utilization of black pepper and its processing by-products in sustainable agriculture. © 2026 Society of Chemical Industry.",
+    "species_latin": "Helicoverpa armigera",
+    "species_en": "Cotton bollworm",
+    "species_zh": "棉铃虫",
+    "takeaway": "从黑胡椒中分离47个酰胺生物碱，发现化合物35拒食活性强于印楝素，并具抑制酪氨酸酶与乙酰胆碱酯酶潜力",
+    "conclusion": "黑胡椒酰胺生物碱兼具拒食和采后抗褐变活性，其中化合物35拒食活性优于印楝素，化合物29抑制酪氨酸酶接近曲酸；拒食作用不太可能由乙酰胆碱酯酶抑制介导，为黑胡椒及加工副产物的非食用增值利用提供依据",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -532,6 +636,32 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43100788",
+    "title": "Integrated Multi-omics Mapping of Monocrotophos-induced Neurotoxicity: Quercetin-mediated Restoration of Molecular Homeostasis in SH-SY5Y Cells",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Annals of neurosciences",
+    "authors": "Khan F, Srivastava A, Srivastava AK, Verma S, Pant AB.",
+    "publish_date": "2026-11-25",
+    "added_at": "2026-11-29",
+    "url": "https://europepmc.org/article/MED/43100788",
+    "doi": "10.1177/09727531261497537",
+    "pmid": "43100788",
+    "abstract": "Background Organophosphate pesticides are known to cause chronic neuronal dysfunction; however, mechanistic insights remain insufficient to establish disruption of neuronal homeostasis. Purpose This study examined the systems-level architecture underlying monocrotophos (MCP)-induced neurotoxicity and assessed the modulatory potential of quercetin in human SH-SY5Y neuronal cells. Methods Label-free quantitative proteomics, Open Array-based microRNA (miRNA) and mRNA profiling, and targeted real-time PCR validation were performed to interrogate sub-cytotoxic doses of MCP (300µM, 72h) and quercetin (1µM, 24h). Results MCP exposure caused extensive neuronal remodelling, affecting mitochondrial function, redox homeostasis, protein synthesis and stress responses. Among 1,616 identified proteins, 284 were deregulated after MCP exposure. Enrichment analysis showed major changes in oxidative phosphorylation, the tricarboxylic acid cycle, antioxidant defences, ribosomal regulation, and the ubiquitin-proteasome system. MCP also altered miRNA circuits related to neurodegeneration, including miR-29, miR-34a, miR-146a and miR-181c, impacting oxidative stress, autophagy and apoptosis. Pathway analysis indicated disruptions in HIF-1, phosphoinositide 3-kinase/protein kinase B, p53 and mitophagy signalling, showing coordinated network disruption. Quercetin significantly reduced these molecular effects in pre- and co-exposure. Conclusion These findings characterise MCP neurotoxicity as an impaired network homeostasis similar to early neurodegenerative phenotypes and highlight quercetin as a possible early-stage intervention targeting toxicant-induced dysregulation in RNA-protein interactions.",
+    "species_latin": "Homo sapiens",
+    "species_en": "human",
+    "species_zh": "人",
+    "takeaway": "多组学揭示久效磷扰乱SH-SY5Y细胞线粒体与RNA-蛋白网络稳态，槲皮素可显著逆转。",
+    "conclusion": "久效磷通过干扰氧化磷酸化、三羧酸循环、抗氧化防御、核糖体与泛素-蛋白酶体系统，并改变miR-29、miR-34a、miR-146a、miR-181c等miRNA网络，破坏HIF-1、PI3K/Akt、p53及线粒体自噬信号，形成类似早期神经退行的网络稳态失衡；槲皮素在预暴露与共暴露下均能显著减轻上述分子扰动，提示其可作为靶向毒物诱导RNA-蛋白互作失调的早期干预手段。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
     "llm_enhanced": true
   },
   {
@@ -32986,6 +33116,35 @@
     "via": "Google News:en",
     "llm_enhanced": true,
     "link_kind": "doi"
+  },
+  {
+    "id": "news-20231109-979c7c4440",
+    "title": "FMC Launches New Insecticide/Biofungicide Premix Product",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "AgriBusiness Global",
+    "authors": "",
+    "publish_date": "2023-11-09",
+    "added_at": "2026-11-29",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdGlrczhudEJFX2xpVm1lNzJWVFE1c0xGeXhZU3YzNVlDdndwQ1pRZEQ5a3JjLUJfT210Tmg4WDJGU2F2RWdOTTIzU0FncERZNGhYUlROTzlLYzYwVjMxVnZnN3duUkNSWVM0OXJxNzhaQkkxMEd1LW1EczVsUlhyOGU3blV1MHFtcmZQVGxRUVlCbXVYLTQ3NUpNUTg1aXlMN2VvOVphT0ZlRW92bUHSAbMBQVVfeXFMT2NDMmNHVUpYcWhwS3BVaFpIQ3BGNnlxZnJqQ0x0b0kzbTU1MG55enM2QU0wYUJGX2JjZVNjb3RtaVRiY3poTHpobFFQaUFCRjFQZTRJU3hRUmlMLTJ2N2VBRlhCX3h1V0VnUFFoSGlyNUMzS0ZrNl9RbWwzeTNtZktrQ1pMRXpKSHFLVHZMaHlrRTQxeEltdWw4NjJDUWd2c0RHcXNhYlBiaHFDUmFKSVlNS2s?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "FMC公司推出新型杀虫/杀菌复配制剂产品",
+    "conclusion": "该报道仅宣布FMC公司上市一款杀虫剂与生物杀菌剂的复配产品，未披露有效成分、防治对象或田间效果数据，因此无法评估其作用机制与科学意义。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "es-MX"
+    ],
+    "via": "Google News:es-MX",
+    "link_kind": "",
+    "llm_enhanced": true
   },
   {
     "id": "news-20231028-24965a75bf",
