@@ -33878,6 +33878,35 @@
     "link_kind": "doi"
   },
   {
+    "id": "news-20210610-8d1e9f6e9c",
+    "title": "Wolbachia-Infected Mosquito Deployments for Dengue Control",
+    "type": "news",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "NEJM",
+    "authors": "",
+    "publish_date": "2021-06-10",
+    "added_at": "2026-11-29",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GeGo0YWwyY2Jsc3BJQk9OdU56MEs5WEZwVU1BZ0lBR0p5dndFYloyRzJ5dS1DcWNmcGpoTTRRWVlEVnFQSzBON09IcW16YnY3UHhocHZhcXVaem9pR0VJ?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "标题提示以释放感染沃尔巴克氏体的蚊虫作为控制登革热的手段。",
+    "conclusion": "该研究关注通过释放携带沃尔巴克氏体的蚊虫来防控登革热，属于以蚊媒种群干预降低登革热传播风险的策略；因无摘要，具体机制与效果无法确认。",
+    "keywords": [
+      "昆虫性别决定演化机制",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20210609-e918ee0731",
     "title": "Efficacy of Wolbachia-Infected Mosquito Deployments for the Control of Dengue",
     "type": "news",
