@@ -1,5 +1,115 @@
 [
   {
+    "id": "news-20261130-f6f5a0a36d",
+    "title": "Sprayable RNA Pesticide Calantha's EPA Registration Expires December 31 as Biocontrol Summit Opens",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Tech Times",
+    "authors": "",
+    "publish_date": "2026-11-30",
+    "added_at": "2026-11-30",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYzBVWTRqMThSVXJCVDdXR1oxYmJCMFREMlE3MEFPNEVMNVFhNnBTam42bGpacnVUbXF3ZDJFWjA2UmY2NEVxSFFJRi1WaDNvX3JMMzJPX2xaX3lxdjYtVWxBaWxLXzhrd1N1SmQ2dHdlUTRpbXFqeVF2ZHhabmg2dnc2eTh2UkU0bTNrMmkzTWxxdnExVHBWMkpDX0xNZnp1THRZM2FkSVNWaF93VEZLdjNPa2JmeVdOUGhuMWhuWWlFQWs3MlhiN3E5OTVUYl96QmRhUmlCc1BINXphWUhyc2lGaw?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "报道Calantha可喷雾RNA农药的EPA登记将于12月31日到期，时值生物防治峰会开幕。",
+    "conclusion": "标题仅提示Calantha可喷雾RNA农药的美国环保署登记期限为12月31日，并与生物防治峰会开幕同期；未提供研究数据或机制信息，无法得出科学结论。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261130-df8653d4ec",
+    "title": "Pesticide discovery leaves Delaware well users in limbo: 'What am I supposed to do?'",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "The Cool Down",
+    "authors": "",
+    "publish_date": "2026-11-30",
+    "added_at": "2026-11-30",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQW1vLTB4d0xmOUxJMDFjdk01czl3cmFaU1FyeHllMy1oY24wRkhiMXJrRFpSM3QzUVZTdkh6NThTdWNVS0NVM2tRWkwtRENaQ0Q0T1Z1T01rMnl2b3Z0NkNYamdVYjFFbmRlNmRPaXByQlllTWdHYW04Rnd2S054Z19FMUtybnZtQk8xZFZSQQ?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "报道称特拉华州井水用户因农药发现陷入困境，但无摘要无法判断具体农药与发现。",
+    "conclusion": "该文为新闻报道标题，未提供研究数据或机制信息，仅提示特拉华州使用井水的居民可能因农药检出而面临用水安全困境与应对无措，具体结论需查阅原文。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43106568",
+    "title": "The Near Telomere-to-Telomere Genome Assembly of Wild Passion Fruit Reveals the Genetic Mechanism Underlying Strong Stem Rot Resistance",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+    "authors": "Liang F, Yu W, He Q, Jiang W, Zhang H, Wei C, Fang T, Li Y, Du H, Zeng L.",
+    "publish_date": "2026-11-28",
+    "added_at": "2026-11-30",
+    "url": "https://europepmc.org/article/MED/43106568",
+    "doi": "10.1002/advs.78970",
+    "pmid": "43106568",
+    "abstract": "Stem rot poses a major threat to cultivated passion fruit (Passiflora edulis), and utilization of wild passion fruit is key to improving resistance. However, the genetic basis underlying the strong resistance to stem rot in the wild passion fruit Passiflora maliformis remains largely unclear. Here we generated a near telomere-to-telomere reference genome along with two haplotype-resolved assemblies for P. maliformis (LGG). Comparative genomic analysis identified 13,256 non-redundant structural variants (SVs) between the wild and cultivated passion fruit genomes and revealed the LGG-specific expansion of immune receptor gene clusters. By integrating multi-omics data, we constructed a presence/absence variation (PAV)- and non-PAV-associated LGG-specific immune regulatory network upon Rhizoctonia solani infection. Furthermore, through genetic mapping of a hybrid population derived from LGG and a susceptible passion fruit cultivar, we identified an LGG-specific homozygous 144-bp insertion in the PmERF4 promoter. This homozygous insertion promotes PmERF4 expression, thereby enhancing stem rot resistance. Genetic and molecular analyses demonstrated that PmERF4 directly activates the expression of four tandemly duplicated PmRPP13C genes (encoding NLR immune receptors) unique to LGG, ultimately enhancing stem rot resistance. Collectively, these results provide new insights into the resistance mechanisms in wild passion fruit and valuable genetic resources for breeding disease-resistant passion fruit cultivars.",
+    "species_latin": "Passiflora maliformis",
+    "species_en": "Wild passion fruit",
+    "species_zh": "甜百香果（野生西番莲）",
+    "takeaway": "野生西番莲近端粒到端粒基因组揭示PmERF4启动子144bp插入激活NLR基因簇增强茎腐病抗性",
+    "conclusion": "野生西番莲LGG的PmERF4启动子存在144bp纯合插入，促进PmERF4表达，进而直接激活LGG特有的四个串联重复PmRPP13C NLR免疫受体基因，增强对茄丝核菌茎腐病的抗性；该研究为抗病育种提供基因资源。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43106275",
+    "title": "Phenotypic resistance and target-site mutations in Tetranychus urticae populations from Kazakhstan",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Experimental & applied acarology",
+    "authors": "Tursunova A, Turbekova S, Sardar A, Yessimov U, Zhamalbekova A, Nurmanov Z, Shaden A, Sultanova N, Uspanov A.",
+    "publish_date": "2026-11-28",
+    "added_at": "2026-11-30",
+    "url": "https://europepmc.org/article/MED/43106275",
+    "doi": "10.1007/s10493-026-01217-9",
+    "pmid": "43106275",
+    "abstract": "The two-spotted spider mite, Tetranychus urticae Koch, is a highly polyphagous pest with a remarkable capacity to rapidly develop resistance to insecticides and acaricides. Despite its widespread occurrence in Kazakhstan, information on the resistance status of field populations and the underlying resistance mechanisms remains limited. This study aimed to assess phenotypic resistance in field populations of T. urticae from Kazakhstan and to screen selected target-site mutations associated with resistance. Three field populations collected in 2025 from southern and southeastern Kazakhstan were evaluated for susceptibility to abamectin, lambda-cyhalothrin, and chlorpyrifos using a leaf-dip bioassay. Median lethal concentrations (LC₅₀) and resistance factors (RF) were determined relative to a susceptible laboratory strain. Molecular analysis included screening of selected resistance-associated positions in five target-site genes: glutamate-gated chloride channel 1 (GluCl1), glutamate-gated chloride channel 3 (GluCl3), voltage-gated sodium channel (VGSC), acetylcholinesterase (Ace), and cytochrome b (Cytb). Field populations exhibited moderate resistance to abamectin (RF = 10.9-19.3) and chlorpyrifos (RF = 12.2-16.7), and high to very high resistance to lambda-cyhalothrin (RF = 73.7-293.8), with the highest RF recorded in the Zhetysai population. Among the resistance-associated positions examined, only the A1215D substitution in VGSC was detected. The target-site variation detected at the positions examined cannot fully account for the observed levels of phenotypic resistance. Other resistance-associated mutations not covered by the present study, as well as non-target-site mechanisms, including metabolic detoxification, may contribute to the observed resistance phenotypes. These findings highlight the importance of integrating phenotypic assays with broader molecular and biochemical approaches to better elucidate the mechanisms underlying resistance and to improve resistance monitoring and management.",
+    "species_latin": "Tetranychus urticae",
+    "species_en": "two-spotted spider mite",
+    "species_zh": "二斑叶螨",
+    "takeaway": "哈萨克斯坦二斑叶螨田间种群对三种药剂表现抗性，仅检出VGSC A1215D突变。",
+    "conclusion": "哈萨克斯坦南部和东南部三个二斑叶螨田间种群对阿维菌素和毒死蜱呈中等抗性，对高效氯氟氰菊酯呈高至极高抗性；所检靶标位点中仅发现VGSC A1215D突变，不足以解释表型抗性，提示其他靶标突变及代谢解毒等非靶标机制可能参与，需结合表型、分子与生化手段开展抗性监测。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "title-cytotoxiceffectsofmultiplepesticidesandtheirmixturesoncaco2c",
     "title": "Cytotoxic Effects of Multiple Pesticides and their Mixtures on Caco-2 Cells Evaluated by Using MTT and Trypan Blue Assays",
     "type": "paper",
@@ -48,7 +158,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -273,6 +383,32 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43106748",
+    "title": "The Two Tube Volatile Assay: a non-contact benchtop bioassay for monitoring susceptibility to transfluthrin",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Gates open research",
+    "authors": "Praulins G, Lewis A, Hill T, N'dombidje B, Milanoi S, Harvey G, McDermott D, Jones J, Abong'o B, Ochomo E, Ngufor C, Lees R.",
+    "publish_date": "2026-11-26",
+    "added_at": "2026-11-30",
+    "url": "https://europepmc.org/article/MED/43106748",
+    "doi": "10.12688/gatesopenres.16406.1",
+    "pmid": "43106748",
+    "abstract": "Spatial emanators release volatile insecticides, exposing mosquitoes by a route distinct from tarsal contact. Transfluthrin susceptibility is currently monitored using the WHO bottle bioassay, which combines contact and vapour exposure. We adapted the WHO tube bioassay for transfluthrin vapour exposure without mosquitoes contacting papers. Female Anopheles were exposed to control or transfluthrin papers at 0.005, 0.1 or 2 mg/paper. Knockdown was recorded over 60 minutes and mortality at 24 hours in three laboratories. Dose response models estimated EC₅₀ for knockdown (EC₅₀KD) and mortality (EC₅₀Mort). Resistance ratios (RR) were calculated against local susceptible references. In the WHO bottle bioassay, transfluthrin classification mirrored pyrethroid status. The Two Tube Volatile Assay (TTVA) generated concentration- and time-dependent responses. At LSTM, Kisumu gave EC₅₀KD 0.052 (95% CI 0.034-0.071) and EC₅₀Mort 0.054 (0.036-0.073) mg/paper; Siaya was comparable (RR 50KD 1.15, interval not estimable; RR 50Mort 0.89, (0.60-1.68)), whereas Tiassalé 13 and KDR showed reduced susceptibility (RR 50Mort 5.51, (3.71-10.72) and 6.58 (3.00-10.16); RR 50KD 2.41 and 2.79, intervals not estimable). At AIRID, Cové did not reach 50% knockdown or mortality. At KEMRI, Siaya showed reduced susceptibility (RR 50KD 3.39 (2.44-5.52); RR 50Mort 5.62 (3.95-9.70)). All three Kisumu colonies were highly susceptible, though absolute EC₅₀KD values varied up to 7.4-fold between sites, so strains were interpreted using resistance ratios. Strains uniformly classified as resistant in the bottle bioassay ranged in the TTVA from indistinguishable from Kisumu (LSTM/Siaya) to extremely resistant (Cové). The TTVA is a practical benchtop method using standard WHO hardware, resolving differences in transfluthrin response between strains at three sites. Twenty-four-hour mortality is the recommended endpoint; 60-minute knockdown may add information. Lower RRs than for solid-state pyrethroids suggest contact phenotypes may not predict vapour susceptibility. Whilst not yet formally validated, the TTVA offers non-contact transfluthrin susceptibility monitoring with potential for adaptation to other actives.",
+    "species_latin": "Anopheles sp.",
+    "species_en": "Anopheles mosquito",
+    "species_zh": "按蚊",
+    "takeaway": "两管挥发法用WHO标准器材实现无接触式反式氟氯氰菊酯药敏监测，可区分不同蚊株的蒸气抗性差异。",
+    "conclusion": "TTVA以24小时死亡率为推荐终点、60分钟击倒可补充信息，能在三地实验室区分蚊株对反式氟氯氰菊酯蒸气响应的差异；其抗性比值低于固体拟除虫菊酯，提示接触表型未必能预测蒸气药敏，但方法尚待正式验证。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -2690,6 +2826,32 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43092243",
+    "title": "Integrative Multi-Omics Reveals the Critical Divergence Point of Stamen and Pistil Differentiation and Candidate Diagnostic SNP Markers for Sex Differentiation in Kiwifruit",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "Plants (Basel, Switzerland)",
+    "authors": "Qu D, He X, Bai H, Dou J, Yang H, Geng C, Zhang Y.",
+    "publish_date": "2026-11-18",
+    "added_at": "2026-11-30",
+    "url": "https://europepmc.org/article/MED/43092243",
+    "doi": "10.3390/plants15223615",
+    "pmid": "43092243",
+    "abstract": "Dioecy and a prolonged juvenile phase of 3-5 years preclude early sex determination in kiwifruit ( Actinidia deliciosa ), creating a major bottleneck for rootstock screening and efficient breeding. Here, we defined the post meiotic phase of pollen mother cell meiosis (Stage 5b) as the critical transition for sex differentiation by floral bud cytomorphology. Integrative transcriptomic and proteomic analyses identified 80 core differentially expressed genes and proteins (cor-DEGs-DEPs, p < 0.05). Protein-protein interaction networks reveal type III polyketide synthase, acyl-CoA oxidase 2, and acetyl-CoA carboxylase as hub proteins that coordinate energy and carbon partitioning and reactive oxygen species (ROS) homeostasis, thereby promoting stamen tapetum degeneration while sustaining normal pistil development in female plants. Transcript-level SNP association identified six candidate cor-DEGs-DEPs-type III PKS, peroxidase, beta-D-glucosyl crocetin beta-1,6-glucosyltransferase, TEX2, thioredoxin, and expansin-that function in modulating intracellular ROS levels and pistil cell growth during sex differentiation. We integrated genotyping-by-sequencing of 179 hexaploid accessions and identified two candidate sex-associated SNP markers. These findings provide sex-specific diagnostic markers and a mechanistic framework for understanding sex differentiation in hexaploid kiwifruit, offering strategic targets for marker-assisted breeding.",
+    "species_latin": "Actinidia deliciosa",
+    "species_en": "Kiwifruit",
+    "species_zh": "美味猕猴桃",
+    "takeaway": "多组学锁定猕猴桃花粉母细胞减数分裂后为性别分化关键期，并筛出两个性别相关SNP标记。",
+    "conclusion": "研究确定减数分裂后阶段（Stage 5b）是猕猴桃雌雄分化的关键转折点；III型聚酮合酶、酰基辅酶A氧化酶2和乙酰辅酶A羧化酶等枢纽蛋白通过协调能量碳分配与活性氧稳态，促进雄性绒毡层退化并维持雌性雌蕊正常发育；基于179份六倍体材料的GBS分析获得两个候选性别诊断SNP标记，可用于分子标记辅助育种。",
+    "keywords": [
+      "昆虫性别决定演化机制"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43092240",
     "title": "Network and Matrix-Based Visualization of Plant-Derived Bioactive Compounds for Sustainable Management of Fall Armyworm and Related Pests",
     "type": "paper",
@@ -3175,6 +3337,32 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43107110",
+    "title": "Inhibitory effect of organophosphorus pesticide chlorpyrifos on human normal colon cell proliferation and transepithelial electrical resistance",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Toxicology reports",
+    "authors": "Surinlert P, Petmunee L, Siringoringo B, Bunnuang K, Huipao N, Khuituan P, Hayeewaema F, Hengpratom T, Tipbunjong C.",
+    "publish_date": "2026-11-17",
+    "added_at": "2026-11-30",
+    "url": "https://europepmc.org/article/MED/43107110",
+    "doi": "10.1016/j.toxrep.2026.102380",
+    "pmid": "43107110",
+    "abstract": "BACKGROUND: Chlorpyrifos (CPF) is a widely used pesticide for agriculture. Uncontrolled use pollutes agricultural products, raising consumer concern about potential adverse health effects. In addition, the toxicological evaluation of CPF remains incomplete. This study was conducted to investigate the effects of CPF on human colon cells. METHODS: Human normal colon cell lines were cultured and treated with CPF. Cell viability and proliferation were determined by MTT assay, flow cytometry, and immunostaining. Reactive oxygen species (ROS) production and relative gene and protein expression were examined using the H2DCFDA assay, real-time polymerase chain reaction (PCR), and western blotting. Cell permeability was tested via the Ussing method. RESULTS: Treatment with 50-100 µM CPF significantly decreased cell viability across 24-72 h of exposure. The treatment inhibited cell proliferation by stimulating cell accumulation in the subG0 and G0/G1 phases of the cell cycle. In addition, CPF significantly increased ROS production and modulated the expression of mitochondrial stress-related genes Mfn-1, Mfn-2, Drp-1, OPA-1, and Pink-1 by suppressing mTOR protein levels. Regarding the physiological response, CPF impaired transepithelial electrical resistance. Western blotting was performed to gain insight into the underlying mechanism, revealing that CPF significantly decreased ERK phosphorylation and significantly increased that of Akt, p38, and NF-κB. CONCLUSION: CPF induces adverse effects, including increased ROS production and cellular stress, leading to cytotoxicity, inhibition of cell proliferation, and reduced transepithelial electrical resistance. The potential underlying mechanism involves the modulation of Akt, ERK, p38, and NF-κB protein phosphorylation.",
+    "species_latin": "Homo sapiens",
+    "species_en": "human",
+    "species_zh": "人",
+    "takeaway": "毒死蜱抑制人正常结肠细胞增殖并降低跨上皮电阻，机制涉及ROS升高及Akt/ERK/p38/NF-κB通路调控",
+    "conclusion": "毒死蜱通过增加活性氧、引发线粒体应激并调控Akt、ERK、p38和NF-κB磷酸化，导致人正常结肠细胞毒性、增殖受抑及跨上皮电阻下降，提示其具有肠道毒性风险",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
@@ -32679,6 +32867,36 @@
     "via": "Google News:en",
     "link_kind": "doi",
     "journal": "Nature Communications",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20241026-6b7ad8f1ab",
+    "title": "Graph masked self-distillation learning for prediction of mutation impact on protein–protein interactions",
+    "type": "news",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Nature",
+    "authors": "",
+    "publish_date": "2024-10-26",
+    "added_at": "2026-11-30",
+    "url": "https://doi.org/10.1038/s42003-024-07066-9",
+    "doi": "10.1038/s42003-024-07066-9",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "提出图掩码自蒸馏学习框架，用于预测突变对蛋白质相互作用的影响。",
+    "conclusion": "该研究构建了图掩码自蒸馏学习方法，通过在图结构上掩码并自蒸馏学习表征，以预测突变如何影响蛋白质–蛋白质相互作用，为突变效应计算评估提供了新思路。",
+    "keywords": [
+      "蛋白互作预测",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "doi",
+    "journal": "Communications Biology",
     "llm_enhanced": true
   },
   {
