@@ -1,5 +1,408 @@
 [
   {
+    "id": "news-20261201-a214f323a5",
+    "title": "Amazon Grocery Commits to New Pesticide Policy",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Friends of the Earth",
+    "authors": "",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-01",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcWZMaWRxRlFienBMTGlvVjdDNEtGVkNWN1NXRVEySUo2dGdKTmgyU0lHOHhtaFpwRE1HcXMtajM5SG0yazVrbDl0OTVGSV9RTk9McFozTXpPcVBkamp6N0VWY21kVEEtTThaWnlmVE1MdHhBOWd2MVQ3ZEhhOFF1eVlMNGxsdw?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "亚马逊生鲜承诺实施新农药政策，但无摘要，具体内容未知。",
+    "conclusion": "该标题表明亚马逊生鲜作出新农药政策承诺，涉及农药使用管理；因缺少摘要，无法判断具体机制、范围或科学意义。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261201-5444ff5d9c",
+    "title": "A gapless genome assembly together with transcriptomics and metabolomics provide insights into melatonin-mediated mechanisms alleviating drought stress in paper mulberry ( Broussonetia papyrifera",
+    "type": "news",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Nature",
+    "authors": "",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-01",
+    "url": "https://doi.org/10.1038/s42003-026-11342-1",
+    "doi": "10.1038/s42003-026-11342-1",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "Broussonetia papyrifera",
+    "species_en": "paper mulberry",
+    "species_zh": "构树",
+    "takeaway": "构建构树无间隙基因组并结合转录组与代谢组，揭示褪黑素缓解干旱胁迫的机制",
+    "conclusion": "研究完成构树无间隙基因组组装，并整合转录组与代谢组分析，揭示褪黑素介导缓解干旱胁迫的分子机制，为构树抗逆性研究提供基因组基础。",
+    "keywords": [
+      "T2T 端粒到端粒基因组",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "doi",
+    "journal": "Communications Biology",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261201-1c23a9f261",
+    "title": "Taiwan intercepts 720 kg of New Zealand strawberries over pesticide residues",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Taiwan News",
+    "authors": "",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-01",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83U25OMU80cDlMbnpEaFpoeUE2YWJicWRYTjNFSGpDd0g1bDJ3dE8xbFFVT0Y5UEh4M3pBcVN6bVBRUXNaUU5BTnV3ODY1bTFTSlRFbEk4M2E?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "Fragaria × ananassa",
+    "species_en": "Strawberry",
+    "species_zh": "草莓",
+    "takeaway": "台湾因农药残留拦截720公斤新西兰草莓",
+    "conclusion": "台湾在边境检测中发现新西兰进口草莓农药残留超标，据此拦截720公斤相关货物，体现进口食品农药残留监管措施的执行。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261201-15b9970b6a",
+    "title": "Occupational Pesticide and Metal Exposures Linked to Altered Sex Hormones in Men",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Bioengineer.org",
+    "authors": "",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-01",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONVZTbVRfRVB3anEteDBsN21pODIyN09xSnFOd2J0cml4cnZNSUdmSUZuRml1LWxPYmVERUo0cjFTMzd6b09UQ1VqOHRpN3FtODRLQ3VoQUJCM0UwZmFEdklLck9EelhscGRzUndwMnBFazN4dE9DLVNIMGtyUjRGcW53bnh0NFJlOWhyMUY1eHV4Z1ZMUmgwdURYZ1A5ckJjQ2g1OGdsdk4?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "Homo sapiens",
+    "species_en": "human",
+    "species_zh": "人",
+    "takeaway": "研究提示职业性农药与金属暴露与男性性激素水平改变相关",
+    "conclusion": "标题表明职业环境中农药和金属暴露可能与男性性激素水平变化存在关联，提示这类职业暴露或干扰内分泌功能，但具体机制与因果方向需原文数据进一步验证。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43113613",
+    "title": "Complete and haplotype-resolved maps of genomic and epigenetic discordance in monozygotic twins",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Cell discovery",
+    "authors": "Lou T, Fang D, Lin G, Jia Z, Qin Y, Tian Y, Qiu L, Jin X, Zhou H, Zeng T, Cheng L, Wu D, Hu J, Zhang K, Yang C, Huang J.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-01",
+    "url": "https://europepmc.org/article/MED/43113613",
+    "doi": "10.1038/s41421-026-00940-2",
+    "pmid": "43113613",
+    "abstract": "Telomere-to-telomere (T2T) assemblies are indispensable for the accurate detection of genetic variation and for resolving complex repetitive regions. Monozygotic (MZ) twins provide a powerful model for studying de novo mutations (DNMs) and epigenetic variation; however, comprehensive haplotype-resolved analyses integrating structural variation, allele-specific methylation, and repeat architecture are limited. Here, we generated complete, haplotype-resolved T2T assemblies for two female MZ twins from a Han Chinese pedigree using PacBio HiFi, ONT ultra-long, and MGISEQ sequencing. The assemblies are gap-free across all 46 chromosomes, achieving quality values of 80.7 (maternal) and 75.4 (paternal) and Genome Continuity Inspector scores of 74.9-83.0. Comparative analysis revealed a ~800 kb maternal-specific inversion with low population concordance (3.33% in East Asians), divergent HLA organization, and ~7.6-7.8 Mb of novel sequences absent from pangenome references. Within centromeres, extensive haplotype-specific higher-order repeat (HOR) copy number variants (CNVs) included 402 CNVs on maternal chromosome 18 (~577 kb) and 152 CNVs on paternal chromosome 17 (~356 kb). Methylation profiling revealed allele-specific differentially methylated regions enriched in coding exons, stable imprinting, and centromeric DIP region methylation changes coupled to HOR structural variation. X-chromosome inactivation analysis revealed opposite inactivation choices, yielding 50 consensus escape genes and 40 variable escapees unique to one twin. The escape genes displayed promoter hypomethylation with gene-body hypermethylation, which is consistent with a boundary restricting X inactive specific transcript mediated silencing. DNM analysis revealed 50 shared single-nucleotide variants and 8 shared insertion/deletion variants alongside private mutations, with a shared de novo ZFHX3 variant colocalizing with the site of methylation loss. Our results advance the understanding of repeat dynamics, centromeric architecture, epigenetic variation, and the spectrum of human genomic variation at the single-base and structural levels.",
+    "species_latin": "Homo sapiens",
+    "species_en": "human",
+    "species_zh": "人",
+    "takeaway": "用T2T单倍型组装比较同卵双胞胎，揭示结构变异、重复序列与表观遗传差异",
+    "conclusion": "研究构建了两名女性同卵双胞胎的无间隙单倍型T2T基因组，发现母源特异性倒位、HLA组织差异、新序列及着丝粒重复拷贝数变异，并揭示等位基因特异甲基化、相反的X染色体失活选择及共享与私有新发突变，表明同卵双胞胎在基因组和表观遗传层面存在广泛不一致。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "OpenAlex;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43032903",
+    "title": "Designed multiple sequence alignments guide AlphaFold for improved modeling of loop-mediated protein-protein interactions",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Protein science : a publication of the Protein Society",
+    "authors": "Carcelén L, Casadesús A, Marcos E.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-01",
+    "url": "https://europepmc.org/article/MED/43032903",
+    "doi": "10.1002/pro.70882",
+    "pmid": "43032903",
+    "abstract": "Accurate modeling of synthetic protein-protein interactions is essential for designing therapeutics, diagnostics, and molecular imaging reagents. Although deep learning has transformed protein structure prediction, modeling heteromeric interactions mediated by flexible loops-as in antibodies, nanobodies, and monobodies-remains challenging due to weak coevolutionary signals at binding interfaces and substantial conformational variability. Here, we present a framework that guides AlphaFold predictions of loop-mediated interactions using synthetic multiple sequence alignments (MSAs) generated through ProteinMPNN interface design. Benchmarks across nanobody-, antibody-, and monobody-antigen complexes show that designed MSAs encode interface-specific contact information that can be leveraged in two complementary ways. First, AlphaFold2-Multimer and AlphaFold3 predictions conditioned on designed MSAs produce confident and accurate structures for compatible interfaces, while yielding low-confidence or structurally inconsistent predictions for incompatible sequences or docking poses, enabling improved evaluation of candidate protein-protein complex models-particularly relevant for protein design. Second, when applied to AlphaFold-predicted structures, designed MSAs guide structural refinement and reranking, enabling the development of a strategy that improves blind structure prediction in low-confidence cases without exhaustive sampling. Together, these results establish designed MSAs as controllable inputs for structure prediction, with applications in protein design and blind prediction of challenging protein-protein interactions.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "用ProteinMPNN设计合成MSA引导AlphaFold，提升纳米抗体、抗体和单体蛋白等环介导蛋白互作建模精度",
+    "conclusion": "设计MSA编码界面特异性接触信息，可区分兼容与不兼容界面，为候选复合物模型提供置信度评估；用于AlphaFold预测结构时能指导精修与重排序，在低置信度盲预测中无需穷举采样即可改善结果，为蛋白设计与困难蛋白互作预测提供可控输入。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-42900750",
+    "title": "Disrupting the PNPLA3-ABHD5 Interaction Stimulates Lipolysis and Improves PNPLA3-I148M-Associated Hepatic Steatosis",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Diabetes",
+    "authors": "Hoffman SS, Newman ET, Lin D, Chen M, Yang S, Cheng A, Rosahl TW, Zhou HH, Talukdar S, Zhou Y.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-01",
+    "url": "https://europepmc.org/article/MED/42900750",
+    "doi": "10.2337/db26-0108",
+    "pmid": "42900750",
+    "abstract": "People with an I148M mutation in the PNPLA3 protein are at high risk of developing hepatic steatosis and progressive liver disease. The PNPLA3-I148M mutant protein accumulates on the membrane of lipid droplets (LDs) where it can interfere with the function of adipose tissue triglyceride lipase (ATGL) by depleting their shared cofactor α/β-hydrolase domain-containing protein 5 (ABHD5). We hypothesized that restoring ABHD5 supply to ATGL by either ABHD5 overexpression or interruption of the protein-protein interaction (PPI) between ABHD5 and PNPLA3-I148M would recover lipolysis and ameliorate steatosis. In PNPLA3-I148M-expressing HuH7 cells and primary human hepatocytes homozygous for the PNPLA3-I148M mutation, overexpression of ABHD5 stimulated lipolysis and reduced LD accumulation. In PNPLA3-I148M knockin mice, adeno-associated virus-mediated overexpression of ABHD5 improved diet-induced hepatic steatosis. The amino acids (AAs) essential for the PPI between ABHD5 and PNPLA3 were identified using AlphaFold structural predictions, and AA substitutions (F17A/R120A) were verified to disrupt the PPI via competitive binding assay. Disruption of the PNPLA3-ABHD5 PPI reduced LD accumulation in HuH7 cells and improved hepatic steatosis in PNPLA3-I148M knockin mice. Together, our data support the hypothesis that PNPLA3-I148M causes hepatic steatosis via sequestration of ABHD5 from ATGL and that disruption of the PPI between ABHD5 and PNPLA3-I148M can resolve hepatic dysfunction. Article highlights We evaluate the importance of the protein-protein interaction (PPI) between PNPLA3-I148M and its cofactor α/β-hydrolase domain-containing protein 5 (ABHD5) in PNPLA3-I148M-mediated hepatic steatosis. We demonstrate that disrupting the PNPLA3-ABHD5 PPI improves I148M-associated steatosis and markers of liver injury. This work supports the development of therapies targeting the PNPLA3-ABHD5 PPI for the treatment of PNPLA3-I148M-associated metabolic dysfunction-associated steatotic liver disease.",
+    "species_latin": "Homo sapiens",
+    "species_en": "Human",
+    "species_zh": "人",
+    "takeaway": "研究揭示PNPLA3-I148M通过扣留ABHD5抑制脂解致脂肪肝，阻断两者互作可改善病情。",
+    "conclusion": "PNPLA3-I148M通过螯合ABHD5使其无法供给ATGL，从而抑制脂解、促进肝脂肪变性；过表达ABHD5或破坏PNPLA3-ABHD5蛋白互作均能恢复脂解、减少脂滴蓄积并改善小鼠肝脂肪变性，提示靶向该互作是治疗相关脂肪性肝病的潜在策略。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43107847",
+    "title": "Enantioselective Toxicity of Dinotefuran Against Spodoptera litura: Detoxification Enzyme Responses and Predicted Nicotinic Acetylcholine Receptor Binding",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Chirality",
+    "authors": "Guo H, Jiao J, Yu T, Niu Q.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-01",
+    "url": "https://europepmc.org/article/MED/43107847",
+    "doi": "10.1002/chir.70182",
+    "pmid": "43107847",
+    "abstract": "Dinotefuran (DIN) is a chiral neonicotinoid insecticide. To evaluate enantiomer-specific toxicity in a target lepidopteran pest, we compared the acute toxicity, sublethal physiological responses, locomotor effects, and predicted nAChR binding of DIN enantiomers in Spodoptera litura (S. litura). S. litura was adopted as the target test organism. Bioassay results indicated that S-DIN exhibited markedly higher acute toxicity than R-DIN. The 96-h LC 50 of S-DIN was 3.240 mg/kg, and S-DIN was over 300-fold more active than R-DIN. At sublethal dose exposure (0.8 mg/kg), S-DIN increased catalase (CAT) activity and reduced malondialdehyde (MDA) content, whereas R-DIN induced MDA accumulation. Detoxification enzyme activities also differed between enantiomer treatments: CYP450 activity increased more strongly after R-DIN exposure, whereas CarE activity increased more strongly after S-DIN exposure. Glutathione S-transferase activity decreased across all treatments. Behavioral assays showed stronger locomotor inhibition after S-DIN exposure than after R-DIN exposure. Induced-fit docking and MM/GBSA calculations further predicted a more favorable binding energy for S-DIN than for R-DIN. S-DIN was the principal active enantiomer of DIN against S. litura under laboratory diet-exposure conditions. The biological pattern is consistent with a more favorable predicted nAChR interaction for S-DIN, while enzyme assays indicated enantiomer-dependent detoxification and stress responses. These findings support the evaluation of individual pesticide enantiomers for more efficient pest management.",
+    "species_latin": "Spodoptera litura",
+    "species_en": "tobacco cutworm",
+    "species_zh": "斜纹夜蛾",
+    "takeaway": "S-DIN对斜纹夜蛾急性毒性和运动抑制远强于R-DIN，酶响应与nAChR结合预测支持其对映体选择性。",
+    "conclusion": "S-DIN是呋虫胺对斜纹夜蛾的主要活性对映体，其急性毒性超R-DIN逾300倍，并引起更强运动抑制；两者在解毒酶与氧化应激响应上存在差异，分子对接预测S-DIN与nAChR结合更有利，提示应针对单一对映体评估农药以实现更高效害虫治理。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43059137",
+    "title": "Protective Effects of N-Acetylcysteine and Coenzyme Q10 against Thiacloprid-Induced Hepatotoxicity: Modulation of Oxidative Stress, Inflammation, and Intrinsic Mitochondrial Apoptotic Pathway",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of biochemical and molecular toxicology",
+    "authors": "Babaahmadi BK, Dehkordi SB, Dehkordi RAF, Kaboutari J, Darvishani OM, Chaharmahali HF.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-01",
+    "url": "https://europepmc.org/article/MED/43059137",
+    "doi": "10.1002/jbt.71185",
+    "pmid": "43059137",
+    "abstract": "Thiacloprid (TCP) is a neonicotinoid insecticide with high insect toxicity but potential health risks for animals and humans. This study investigated the protective effects of coenzyme Q10 and N‑acetylcysteine (NAC) against TCP‑induced oxidative damage, inflammation, apoptosis, and histopathological alterations in the liver of male rats. Animals received TCP by gavage (65 mg/kg) alone or in combination with NAC (100 mg/kg), CoQ10 (10 mg/kg), or both for 42 consecutive days. TCP exposure resulted in decreases in body weight, liver weight, and liver index. It significantly increased ALT, AST, and ALP activities and decreased total protein, indicating hepatic dysfunction. Oxidative stress was evident, as indicated by increased 8-OHdG levels, decreased GSH content in liver homogenates, and elevated serum TOS and OSI levels. Moreover, hepatic caspase-3/7 activities and TNF-α, IL-6, and IL-1β levels were significantly increased. Bax and caspase-3 mRNA expressions were upregulated, while Bcl-2 mRNA expression was downregulated, with immunohistochemistry confirming similar changes at the protein level. These alterations were accompanied by marked histopathological and histomorphometric changes. Co-administration of CoQ10 and NAC returned liver enzyme activities, cytokine levels, oxidative stress markers, hepatic caspase-3/7 activity, and caspase-3 mRNA expression to near-normal levels. Moreover, Bax expression was significantly downregulated, whereas Bcl-2 expression, liver weight and index, total protein, TAC, and GSH levels were significantly increased, accompanied by marked improvements in histopathological alterations. Collectively, co-administration of CoQ10 and NAC markedly alleviated TCP-induced hepatotoxicity and provided superior hepatoprotection compared with either agent alone, likely through coordinated antioxidant, anti-inflammatory, and anti-apoptotic mechanisms.",
+    "species_latin": "Rattus norvegicus",
+    "species_en": "Rat",
+    "species_zh": "大鼠",
+    "takeaway": "N-乙酰半胱氨酸与辅酶Q10联用可显著减轻噻虫啉诱导的大鼠肝毒性。",
+    "conclusion": "噻虫啉通过氧化应激、炎症及线粒体凋亡通路损伤大鼠肝脏；NAC与CoQ10联合给药可恢复肝酶、降低细胞因子与氧化标志物、上调Bcl-2并下调Bax与caspase-3，改善组织病理，其保肝效果优于单药，机制涉及抗氧化、抗炎与抗凋亡的协同作用。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43006712",
+    "title": "New challenges in the management of insecticide resistance",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Medical and veterinary entomology",
+    "authors": "Pichler V, Perugini E, Pombi M.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-01",
+    "url": "https://europepmc.org/article/MED/43006712",
+    "doi": "10.1111/mve.70131",
+    "pmid": "43006712",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述杀虫剂抗性治理面临的新挑战，强调需更新抗性管理策略。",
+    "conclusion": "文章聚焦杀虫剂抗性治理的新挑战，提示既有抗性管理思路可能难以应对当前形势，需在策略层面作出调整；因无摘要，具体机制与案例不详。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43109614",
+    "title": "Mapping the GpsB interactome in &lt;i&gt;Streptococcus pneumoniae&lt;/i&gt;",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Microbiology spectrum",
+    "authors": "Kubeša B, Kupčík R, Keil J, Beneš T, Buriánková K, Ulrych A, Schwarz M, Massidda O, Branny P, Doubravová L.",
+    "publish_date": "2026-11-30",
+    "added_at": "2026-12-01",
+    "url": "https://europepmc.org/article/MED/43109614",
+    "doi": "10.1128/spectrum.02061-26",
+    "pmid": "43109614",
+    "abstract": "GpsB is an essential adaptor protein that coordinates cell division, peptidoglycan synthesis, and Ser/Thr kinase signaling in Streptococcus pneumoniae through interactions with multiple protein partners. Although numerous GpsB-binding proteins have been identified, the composition and functional diversity of the GpsB interaction network remain incompletely understood. Here, we combined affinity purification of chromosomally FLAG-tagged GpsB with quantitative label-free mass spectrometry to systematically define the GpsB interactome in pneumococcal cells. In addition to recovering most previously established GpsB partners, we identified multiple previously unrecognized GpsB-associated proteins belonging to diverse functional groups. Selected candidates were tested by bacterial adenylate cyclase two-hybrid assays, validating several novel direct GpsB interactors while indicating that others are likely associated with GpsB through larger protein assemblies. Sequence analysis identified a conserved Arg-rich GpsB-binding motif in a subset of newly identified partners. Mutational analysis of two representative proteins supported a role for this motif in GpsB recognition while also indicating that additional modes of interaction exist. Collectively, our findings substantially expand the functional landscape of the pneumococcal GpsB interaction network beyond cell division, identifying previously unrecognized associations with proteins involved in cell-envelope biogenesis, RNA metabolism, translation, nucleotide metabolism, DNA maintenance, and cellular signaling. Our study provides an expanded framework for investigating how GpsB integrates diverse cellular processes with pneumococcal growth and division.IMPORTANCE Streptococcus pneumoniae is a major opportunistic human pathogen that contributes substantially to global morbidity and mortality, particularly among young children, the elderly, and immunocompromised individuals. The continuing emergence of antibiotic resistance highlights the importance of understanding the cellular mechanisms supporting its growth and proliferation. GpsB is essential for pneumococcal growth and has primarily been studied as an adaptor coordinating cell division and cell wall synthesis. Our findings suggest a considerably broader role. The associations of GpsB with proteins spanning different functional categories place this adaptor at the intersection of multiple pathways linked to cell growth and division. This broader view of GpsB provides a foundation for understanding how cell-envelope growth is integrated with other essential cellular processes. As GpsB and several of its interacting partners are conserved among Gram-positive bacteria, the principles emerging from this study may extend beyond pneumococci to other pathogens within this group.",
+    "species_latin": "Streptococcus pneumoniae",
+    "species_en": "pneumococcus",
+    "species_zh": "肺炎链球菌",
+    "takeaway": "用亲和纯化结合定量质谱绘制肺炎链球菌GpsB互作组，发现其作用远超细胞分裂。",
+    "conclusion": "研究系统扩展了肺炎链球菌GpsB互作网络，除已知伙伴外还鉴定出参与细胞壁合成、RNA代谢、翻译、核苷酸代谢、DNA维持和信号传导的新互作蛋白，并发现部分伙伴含保守富精氨酸结合基序，表明GpsB整合多种细胞过程以协调细菌生长与分裂。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43114823",
+    "title": "Host-pathogen interactome mapping identifies candidate virulence-associated proteins of Mycoplasma hyopneumoniae",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Virulence",
+    "authors": "Qian Y, Yang L, Jiang S, Yang F, Li Z, Jia X, Ma H, Duan X, He X, Li X, Chen H, Dong W, Tan C.",
+    "publish_date": "2026-11-30",
+    "added_at": "2026-12-01",
+    "url": "https://europepmc.org/article/MED/43114823",
+    "doi": "10.1080/21505594.2026.2757963",
+    "pmid": "43114823",
+    "abstract": "Mycoplasma hyopneumoniae (Mhp) is the etiological agent of porcine enzootic pneumonia. However, the molecular mechanisms underlying Mhp infection and host-pathogen interactions remain poorly understood. In this study, we employed a recombination-based library-to-library yeast two-hybrid (RLL-Y2H) approach to systematically map protein-protein interactions (PPIs) between Mhp and host immune proteins, as well as within Mhp itself. A total of 9,109 putative Mhp-host protein interaction pairs and 6,777 Mhp-Mhp interaction pairs were identified. The network analysis revealed that Mhp proteins extensively interact with host proteins involved in immune signaling pathways, including the Th17 cell differentiation pathway, AMPK signaling pathway, and Toll-like receptor signaling pathway, suggesting a potential role in modulating host immune responses. Based on the network topology and differentially expressed proteins identified in the proteomic analysis, several candidate virulence-associated proteins were selected for preliminary functional characterization. Functional assays showed that rE5E95_01900 and rE5E95_03490 exhibited binding activity toward epithelial membrane components, rE5E95_01725 reduced the viability of porcine alveolar macrophage 3D4/21 cells, and rE5E95_01255 increased IL-1β and IL-8 transcript levels in 3D4/21 cells. These findings suggest that these proteins may participate in host-pathogen interactions through adhesion, cytotoxicity, or immune modulation, although further validation is needed. Overall, this study provides an interactome resource and highlights candidate virulence-associated proteins for further investigation of Mhp pathogenicity.",
+    "species_latin": "Mycoplasma hyopneumoniae",
+    "species_en": "Mycoplasma hyopneumoniae",
+    "species_zh": "猪肺炎支原体",
+    "takeaway": "用RLL-Y2H绘制猪肺炎支原体与宿主蛋白互作网络，筛出参与黏附、细胞毒性和免疫调节的候选毒力蛋白",
+    "conclusion": "研究构建了猪肺炎支原体-宿主及菌内蛋白互作图谱，发现其蛋白广泛靶向Th17分化、AMPK和Toll样受体等免疫信号通路；功能初筛显示rE5E95_01900和rE5E95_03490具上皮膜结合活性，rE5E95_01725降低巨噬细胞活力，rE5E95_01255上调IL-1β和IL-8，提示这些蛋白经黏附、细胞毒或免疫调控参与致病，为支原体致病机制研究提供资源。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43112841",
+    "title": "Rainbow Nucleus charts dynamic interactome of membrane-less organelles",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Molecular cell",
+    "authors": "Ye S, Benhamou Goldfajn N, So CL, Inoue T, Cai D.",
+    "publish_date": "2026-11-30",
+    "added_at": "2026-12-01",
+    "url": "https://europepmc.org/article/MED/43112841",
+    "doi": "10.1016/j.molcel.2026.11.008",
+    "pmid": "43112841",
+    "abstract": "Membrane-less organelles (MLOs) perform diverse cellular functions, but how they interact to coordinate these processes remains poorly understood. Here, we constructed a \"Rainbow Nucleus\" cell line derived from human HeLa cells to simultaneously visualize five nuclear MLOs using multi-spectral live-cell imaging. We find that MLO interactions are non-random: nuclear speckles serve as hubs, and functionally related MLOs interact more frequently than unrelated MLOs. While some interactions are stable, such as those between histone locus bodies and Cajal bodies, others are transient, such as those between PML nuclear bodies and Cajal bodies. Single-particle tracking revealed that stable contacts between Cajal bodies and nuclear speckles are functional, promoting outward trafficking of small nuclear ribonucleoproteins from Cajal bodies. Finally, RNA polymerase II-mediated transcription is required to organize the MLO interactome. Our study reveals a structured, transcription-dependent contact network among nuclear MLOs, laying the foundation for future cellular engineering efforts to modulate the MLO interactome.",
+    "species_latin": "Homo sapiens",
+    "species_en": "human",
+    "species_zh": "人",
+    "takeaway": "研究者用人类HeLa细胞构建“彩虹核”细胞系，同时活体成像五种核内无膜细胞器，发现其接触网络具有结构性且依赖转录。",
+    "conclusion": "核内无膜细胞器的相互作用并非随机：核斑充当枢纽，功能相关的细胞器接触更频繁；组蛋白位点体与Cajal体接触稳定，PML核体与Cajal体接触短暂；Cajal体与核斑的稳定接触可促进小核核糖核蛋白向外运输；RNA聚合酶II介导的转录是组织该接触网络所必需的。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43110029",
+    "title": "Non-target analysis and suspect screening of pesticides and other environmental contaminants in tap water, surface water, stormwater runoff and rainwater using high resolution mass spectrometry",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Environmental pollution (Barking, Essex : 1987)",
+    "authors": "Martinez-Moral MP, Li ZM, Kannan K.",
+    "publish_date": "2026-11-30",
+    "added_at": "2026-12-01",
+    "url": "https://europepmc.org/article/MED/43110029",
+    "doi": "10.1016/j.envpol.2026.129652",
+    "pmid": "43110029",
+    "abstract": "Aquatic pollution by synthetic chemicals continues to be a significant global concern. Characterizing the occurrence and distribution of organic chemicals across different water types is needed to understand potential pollution sources. In this study, 265 river water, lake water, rainwater, stormwater runoff, and tap water samples collected from various locations in New York State were analyzed using liquid chromatography-high resolution mass spectrometry to determine occurrence and distribution of environmental chemicals. Suspect screening analysis (SSA) focused on 1000 pesticides and pesticide metabolites detected 15 of them in 17-85% of the samples, with the highest detection frequency in urban stormwater. Atrazine and DEET were the most frequently detected pesticides. Non-targeted analysis (NTA) for unknown chemicals enabled identification of 667 compounds at a confidence level of 2-3 that included pesticides, pharmaceuticals, traffic related chemicals, plastic chemicals, biogenic compounds, industrial chemicals, and illicit drugs. The profiles of chemicals found in stormwater runoff, surface water and tap water differed, with stormwater containing up to 234 unique features. Our results highlight a wide range of environmental chemicals including illicit drugs in urban stormwater runoff and contribute to the contamination of surface waters. Efforts are needed to treat urban stormwater prior to discharge into surface waters.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "用高分辨质谱筛查纽约州多类水体，发现农药及667种未知化合物，城市雨水径流污染最突出。",
+    "conclusion": "研究通过疑似筛查与非靶向分析揭示了地表水、雨水径流和自来水中农药、药物、工业化学品及违禁药物等多类污染物；雨水径流化学特征独特且独有成分最多，提示需在排入地表水前对城市雨水进行处理。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43109124",
+    "title": "Methacrylated Carboxymethyl Cellulose as a Biobased Polymeric Emulsifier for Sustainable Pesticide Nanocapsule Formulation",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "ACS applied materials & interfaces",
+    "authors": "Chen L, Ren H, Li L, Tian H, Luo Y, Zuo J, Zeng Z, Zhou X, Zhou H.",
+    "publish_date": "2026-11-30",
+    "added_at": "2026-12-01",
+    "url": "https://europepmc.org/article/MED/43109124",
+    "doi": "10.1021/acsami.6c19561",
+    "pmid": "43109124",
+    "abstract": "Conventional pesticide formulations rely heavily on petroleum-derived adjuvants, raising growing concerns about their environmental persistence and toxicity to nontarget organisms. Herein, amphiphilic methacrylated carboxymethyl cellulose (CMC-MA) was developed as a biobased polymeric adjuvant for emulsion stabilization and pesticide nanocapsule formulation. Methacrylation tuned the hydrophilic-lipophilic balance of CMC, enhancing its interfacial affinity toward hydrophobic pesticides and producing a softer, more viscoelastic adsorption layer response. These interfacial properties contributed to enhanced oil-in-water (O/W) emulsion stability. The resulting CMC-MA-stabilized emulsions were used as templates for interfacial polymerization, producing pesticide nanocapsules with encapsulation efficiencies exceeding 95%, stable aqueous suspensions, and sustained-release characteristics. Natural outdoor exposure induced morphological changes in the nanocapsules, while ultraviolet irradiation resulted in changes in the chemical structure and thermal decomposition behavior of the composite shells. CMC-MA showed low cytotoxicity under the tested conditions, and the nanocapsules maintained insecticidal efficacy comparable to commercial microcapsules, with lower adverse effects observed in tests involving earthworms, cucumber seeds, and zebrafish. Collectively, these findings demonstrate the potential of CMC-MA as a biobased alternative to petroleum-derived surfactants and dispersants in pesticide formulations.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "甲基丙烯酰化羧甲基纤维素作生物基乳化剂，制得包封率超95%的农药纳米胶囊，药效相当且更环保。",
+    "conclusion": "通过甲基丙烯酰化调控羧甲基纤维素的亲水亲油平衡，增强其对疏水农药的界面亲和力并形成更柔软、黏弹的吸附层，从而稳定水包油乳液；以此为模板经界面聚合制得包封率超95%、可缓释的农药纳米胶囊，杀虫效果与商业微胶囊相当，对蚯蚓、黄瓜种子和斑马鱼的不良影响更低，表明其可替代石油基表面活性剂与分散剂。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261130-f6f5a0a36d",
     "title": "Sprayable RNA Pesticide Calantha's EPA Registration Expires December 31 as Biocontrol Summit Opens",
     "type": "news",
@@ -58,6 +461,58 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43110534",
+    "title": "Biphenyl-tetrazole carbonyl scaffolds as disruptors of the Skp2-Cks1 protein-protein interaction: In silico screening and biochemical validation",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Bioorganic chemistry",
+    "authors": "Kamel EM, Khadrawy SM, Allam AA, Othman SI, Aba Alkhayl FF, Lamsabhi AM.",
+    "publish_date": "2026-11-28",
+    "added_at": "2026-12-01",
+    "url": "https://europepmc.org/article/MED/43110534",
+    "doi": "10.1016/j.bioorg.2026.110828",
+    "pmid": "43110534",
+    "abstract": "The Skp2-Cks1 protein-protein interaction (PPI) is a key determinant of SCF Skp2 -mediated recognition and degradation of p27 Kip1 , making it an attractive target for anticancer drug discovery. In this study, we sought to identify small-molecule disruptors of the Skp2-Cks1 interface from a focused biphenyl-tetrazole carbonyl library. A hierarchical virtual-screening workflow was applied to 1760 compounds, incorporating drug-likeness and liability filtering, molecular docking, diversity and purchasability selection, short MD refinement, and MM/PBSA rescoring. Four final hits (C1-C4) were prioritized for detailed analysis alongside the reference compounds NSC681152 and NSC689857. Docking indicated favorable interfacial binding affinities of compared with the reference inhibitors NSC681152 and NSC689857. Long-timescale 1000 ns MD simulations, PPI disruption metrics, MM/PBSA calculations, and free energy landscape analysis showed that the compounds displayed distinct behaviors at the Skp2-Cks1 interface. In particular, C1 consistently emerged as the most credible newly identified hit among C1-C4, whereas C2 tended to stabilize the complex despite favorable binding energetics. In vitro HTRF evaluation demonstrated concentration-dependent reductions in the Skp2-Cks1 proximity signal, consistent with biochemical inhibition under the assay conditions, with IC₅₀ values of 5.73 ± 0.37 μM for C1, 11.77 ± 0.68 μM for C3, 43.26 ± 2.91 μM for C4, and 71.11 ± 5.92 μM for C2; the reference compounds showed IC₅₀ values of 2.92 ± 0.12 μM for NSC689857 and 51.74 ± 5.71 μM for NSC681152. In silico ADMET profiling further supported C1 as the most balanced lead in the series. Overall, this work identifies C1 as a plausible Skp2-Cks1 disruptive scaffold and a promising starting point for further orthogonal validation and medicinal-chemistry optimization.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "通过虚拟筛选与生化验证，从联苯四唑羰基化合物库中发现C1可破坏Skp2-Cks1相互作用，IC₅₀约5.73 μM。",
+    "conclusion": "分层虚拟筛选结合分子对接、长时程MD、MM/PBSA与HTRF实验表明，C1是C1-C4中最可信的Skp2-Cks1界面破坏剂，具浓度依赖性抑制活性（IC₅₀ 5.73 μM）及较均衡的ADMET特征，可作为后续药物化学优化的先导骨架；C2虽结合能有利却倾向稳定复合物。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43109957",
+    "title": "Rethinking biopesticides in sustainable agriculture: A systems-based framework for bridging the lab-to-field gap",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Bioresource technology",
+    "authors": "Fenibo EO, King Abia AL, Nkuna R, Tonderayi M.",
+    "publish_date": "2026-11-28",
+    "added_at": "2026-12-01",
+    "url": "https://europepmc.org/article/MED/43109957",
+    "doi": "10.1016/j.biortech.2026.136362",
+    "pmid": "43109957",
+    "abstract": "Biopesticide effectiveness remains difficult to predict because biological activity may not consistently translate into reliable pest regulation across diverse agroecosystems. Although biopesticides provide important alternatives to conventional pest-control approaches, their performance is shaped by interactions among intervention requirements, ecological conditions, evolutionary dynamics and management capacity. This review proposes the Ecological Alignment-Reliability-Precision (EARP) and Functional Diversity-Resilience (FDR) frameworks as an integrative diagnostic architecture for analysing variation in biopesticide performance. Through a mechanism-focused synthesis integrating ecological theory, evolutionary biology, and pest-management research, the framework conceptualises conditional effectiveness as the realised expression of biological capability when intervention requirements align with agroecosystem capacity. EARP evaluates whether ecological alignment, operational reliability, and precision support biological requirements. In contrast, FDR assesses whether agricultural systems possess sufficient functional diversity, functional redundancy and adaptive capacity to sustain regulation under disturbance and change. The framework also identifies trade-offs among precision, reliability, and resilience, recognising that optimising individual performance attributes may create vulnerabilities at the system level. Rather than replacing existing pest-management approaches or ranking technologies universally, EARP-FDR provides a complementary diagnostic structure for identifying sources of compatibility, constraint and adaptation across agricultural contexts. By shifting evaluation from product-level efficacy towards interaction-driven performance, EARP-FDR offers a systems perspective for understanding context-dependent biopesticide outcomes and supporting the development of resilient pest-regulation strategies.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "提出EARP-FDR系统框架，从生态匹配与功能多样性角度解释生物农药效果差异",
+    "conclusion": "生物农药的田间效果取决于生物活性与农业生态系统条件的匹配程度，而非单一产品效力。EARP评估生态匹配、操作可靠性与精准性，FDR评估功能多样性、冗余度与适应力，二者共同构成诊断架构，并揭示精准性、可靠性与韧性之间的权衡，为因地制宜的害虫调控策略提供系统视角。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43106568",
     "title": "The Near Telomere-to-Telomere Genome Assembly of Wild Passion Fruit Reveals the Genetic Mechanism Underlying Strong Stem Rot Resistance",
     "type": "paper",
@@ -80,7 +535,7 @@
     "keywords": [
       "T2T 端粒到端粒基因组"
     ],
-    "via": "EuropePMC;PubMed",
+    "via": "EuropePMC;OpenAlex;PubMed",
     "llm_enhanced": true
   },
   {
@@ -16242,7 +16697,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -19725,7 +20180,7 @@
     "added_at": "2026-09-27",
     "url": "https://doi.org/10.1016/j.abiote.2026.100091",
     "doi": "10.1016/j.abiote.2026.100091",
-    "pmid": "",
+    "pmid": "42834978",
     "abstract": "Peng F., Li X., Wei Z., Han G. & Wang X., A telomere-to-telomere assembly of the white mulberry (Morus alba) genome provides insights into karyotype evolution and the white-fruit phenotype in Morus, aBIOTECH, https://",
     "species_latin": "Morus alba",
     "species_en": "white mulberry",
@@ -19735,7 +20190,7 @@
     "keywords": [
       "T2T 端粒到端粒基因组"
     ],
-    "via": "OpenAlex",
+    "via": "OpenAlex;PubMed",
     "llm_enhanced": true
   },
   {
@@ -27196,13 +27651,13 @@
     "added_at": "2026-09-01",
     "url": "https://doi.org/10.1002/qub2.70051",
     "doi": "10.1002/qub2.70051",
-    "pmid": "",
+    "pmid": "42845716",
     "abstract": "Abstract Although long‐read sequencing enables comprehensive genomic analysis, its potential is hindered by its reliance on the incomplete GRCh38 reference genome. GRCh38’s unresolved bases, structural errors, and haplotype mosaics introduce reference biases, leading to missed variants and false-positive calls. This limitation creates a circular dependency because benchmarks derived from GRCh38 exclude about 15% of complex genomic regions, thereby restricting the training and evaluation of state-of-the-art variant callers. The complete telomere‐to‐telomere (T2T-CHM13) assembly resolves these gaps and provides an accurate genome-wide coordinate system. To bridge this transition, we present a variant training framework that integrates high-confidence variants from both GRCh38 and T2T-CHM13. Our hybrid training strategy combines rigorous variant filtering and multi-caller aggregation to produce more reliable variants for model training. This mixed-reference model demonstrates superior accuracy across sequencing technologies, coverage depths, and diverse samples. Notably, the model trained solely on a single CHM13-specific sample outperformed models trained on multiple GRCh38-specific samples on the Oxford Nanopore Technologies platform. Our findings not only confirm the advantages of complete reference genomes but also reveal new challenges and opportunities for variant discovery in complex genomic regions.",
     "keywords": [
       "T2T",
       "telomere-to-telomere"
     ],
-    "via": "OpenAlex",
+    "via": "OpenAlex;PubMed",
     "boards": [
       "t2t"
     ],
@@ -28762,6 +29217,32 @@
     "conclusion": "两亲性前药自组装纳米胶束无需佐剂即可形成，对蜜蜂毒性降低超50倍，溶解度提升68.4倍，并能在菜心植株内系统性分布，有望提高农药利用率并减少生态毒性。",
     "keywords": [
       "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-42503168",
+    "title": "Manipulating insect sex is a promising pest control strategy: from theory to application",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "Pest management science",
+    "authors": "Huang M, Gong RN, Smagghe G, Zang LS, Zou Y, Tang LD.",
+    "publish_date": "2026-07-26",
+    "added_at": "2026-12-01",
+    "url": "https://europepmc.org/article/MED/42503168",
+    "doi": "10.1002/ps.71150",
+    "pmid": "42503168",
+    "abstract": "BACKGROUND: Insect sex manipulation has emerged as a transformative approach in sustainable pest management. This review summarizes the molecular mechanisms underlying insect sex determination and their application in artificial sex manipulation, offering novel strategies for natural enemy breeding and pest control. RESULTS: We systematically examine key technologies enabling artificial sex manipulation, with a focus on the development of genetic sexing strains (GSS) through approaches such as the release of insects carrying dominant lethal genes (RIDL), RNA interference (RNAi), incompatible insect technique (IIT) and CRISPR/Cas9 gene editing. Through critical analysis of successful applications in controlling fruit flies and mosquitoes, we demonstrate the practical efficacy of these technologies, identify key research priorities, and propose strategic optimizations. CONCLUSION: These advancements pave the way for next-generation pest control strategies characterized by precision, efficiency, and ecological sustainability, marking a significant leap forward in integrated pest management (IPM). © 2026 Society of Chemical Industry.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述昆虫性别决定机制及遗传性别品系、RNAi、CRISPR等技术在害虫防控中的应用",
+    "conclusion": "昆虫性别操控技术（如RIDL、RNAi、IIT和CRISPR/Cas9）在果蝇和蚊虫防控中已显现实效，为精准、高效、生态可持续的新一代害虫综合治理策略奠定基础。",
+    "keywords": [
+      "昆虫性别决定演化机制"
     ],
     "via": "PubMed",
     "llm_enhanced": true
