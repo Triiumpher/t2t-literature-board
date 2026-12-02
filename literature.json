@@ -278,6 +278,35 @@
     "llm_enhanced": true
   },
   {
+    "id": "news-20261201-2afb5e37c6",
+    "title": "Taiwan Intercepts New Zealand Strawberries Over Pesticide",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Wisevoter",
+    "authors": "",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-03",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSWlIZTVTUW9uWUx3RmZlSkJxVHlWTUxjLUVWckd2cWJtb2pXZjh0R2RpeGJqeHgxMllnbTItV1dBdXkwRWh0eWtROGxxRHMzT1R5ZHQxODhjMXBtZW5vSERjTG5XZHR2OFhOeUowMGdnazFMcU1EdktEdmYzcHg2bHc2ZUlBZkY2VVRHOTkyZWJ1Zw?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "Fragaria × ananassa",
+    "species_en": "Strawberry",
+    "species_zh": "草莓",
+    "takeaway": "台湾因农药残留问题拦截新西兰草莓",
+    "conclusion": "台湾在新西兰草莓中检出农药残留超标并实施拦截，反映跨境农产品贸易中的食品安全监管机制。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261201-a214f323a5",
     "title": "Amazon Grocery Commits to New Pesticide Policy",
     "type": "news",
@@ -921,6 +950,36 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261127-7d26be8360",
+    "title": "Integrated general-specialized pesticide education for sustainable agriculture: a dual-track model in China",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Cambridge University Press & Assessment",
+    "authors": "",
+    "publish_date": "2026-11-27",
+    "added_at": "2026-12-03",
+    "url": "https://doi.org/10.1017/s1742170526100702",
+    "doi": "10.1017/s1742170526100702",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "提出面向可持续农业的通用与专门农药教育双轨模式，聚焦中国。",
+    "conclusion": "论文提出将通用农药教育与专门化农药教育相结合的双轨模式，以服务中国可持续农业发展；因无摘要，具体机制与实证结果无法确认。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "doi",
+    "journal": "Renewable Agriculture and Food Systems",
     "llm_enhanced": true
   },
   {
