@@ -1,5 +1,283 @@
 [
   {
+    "id": "news-20261202-cbcbe8f98c",
+    "title": "China Leads New Pesticide Discovery but Faces Commercial Hurdle",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Global Agriculture",
+    "authors": "",
+    "publish_date": "2026-12-02",
+    "added_at": "2026-12-03",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObU9lRTllZjFQMnlwZHZ6T3U0c2xUM1F1WGxCT2dlMDlNMmhrTzVNM2xJMWdrczJNbU9Sd1hpM1RmVzF3LXNJTE1VSzByc2lGYmRiTkNqU21Tbl9RbW50UEpKUFZQVVNmQml4OVBOMjBId2d5SEM5Qzd2SjFNVzV6TkZIak9SdlZIamRVLVNWeDZGOTk2SUhzaXVvbFR2Y29SdlVMQ1lMUGFtdWNqOXJ4MVFPZ3Jkdw?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "中国在新农药发现上领先，但面临商业化障碍",
+    "conclusion": "标题提示中国在新农药研发发现环节处于领先位置，然而从发现走向市场仍受商业化瓶颈制约；因无摘要，具体机制与品种不详。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261202-840ca8bf05",
+    "title": "Taiwan rejects 720 kg of New Zealand strawberries over pesticide residues",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Hortidaily",
+    "authors": "",
+    "publish_date": "2026-12-02",
+    "added_at": "2026-12-03",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM2JtLXFKcF9KVFhJdDNwUm9sMTV1bkVhYUd4angydmdDdGxpeDUzVU56cGhFNksxM2dwOXRJR3A0RlRxOUs3eHVNTkRxU29wLXNwYzludnZOdkJOdEhkWk4zYlZuM0NESW9vVXNpTkV1bnQ0enhjNlZwMnNzVEpLMU1zalBBSU9DZnFMWEdPOFlqLUl1S045Z2ZDWEZyd3Q4VnF1QldzRF9pdk9wZlFsUDZxZEotcHR2?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "Fragaria × ananassa",
+    "species_en": "strawberry",
+    "species_zh": "草莓",
+    "takeaway": "台湾因农药残留拒收720公斤新西兰草莓",
+    "conclusion": "台湾在边境检测中发现新西兰进口草莓农药残留超标，据此拒收720公斤货物，体现进口食品农药残留监管措施的执行。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43121113",
+    "title": "β-carbonic anhydrase as a conserved, cross-habitat target in <i>Anopheles</i> malaria vectors: a computational study of sulfonamide inhibition",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of biomolecular structure & dynamics",
+    "authors": "Rajeev R, Arokiyaraj C, Sudhakar DR, Keerthana P, Mahalakshmi R, Kumar A.",
+    "publish_date": "2026-12-02",
+    "added_at": "2026-12-03",
+    "url": "https://europepmc.org/article/MED/43121113",
+    "doi": "10.1080/07391102.2026.2767037",
+    "pmid": "43121113",
+    "abstract": "Insecticide resistance in Anopheles malaria vectors is undermining conventional vector control. Meanwhile, coastal habitat changes are expanding the range of brackish-water-tolerant vectors beyond the reach of freshwater-focused strategies. Beta-class carbonic anhydrase (β-CA), a zinc-dependent metalloenzyme absent from vertebrates and involved in larval ion regulation, is a potentially selective, underexplored insecticidal target. Structural data on β-CA in Anopheles spp. remain limited, and it is unknown whether sulfonamides bind equally well across ecologically divergent vectors. To address this, we modeled and validated β-CA from ten Anopheles spp. (five freshwater, five brackish-water). Zinc-aware docking of seven sulfonamides was followed by 200-ns molecular dynamics and binding free-energy calculation for the top-scoring complex. Sequence analysis revealed 97% mean pairwise identity among the nine 255-residue sequences. Only 16 of the 255 residue positions varied, none of which were located within 10 Å of the catalytic zinc. All 34 active-site residues were conserved; specifically, Cys39, His102, and Cys105 coordinated the zinc ion in every model. Mean docking affinities ranged from -4.09 (acetazolamide) to -5.74 kcal/mol (dorzolamide), with coefficients of variation below 10% for six of seven and no significant habitat-group difference after multiple-comparison correction. This ranking did not reproduce published An. gambiae β-CA inhibition constants (Spearman ρ = -0.57, p = 0.18), indicating pocket compatibility, not potency. Molecular dynamics of the An. epiroticus β-CA-dorzolamide complex supported stable binding (0.53 nm lower RMSD; ΔG -9.99 kcal/mol). These findings support β-CA as a conserved, habitat-independent target; experiments should include the most potent inhibitors (benzolamide, acetazolamide, brinzolamide) alongside dorzolamide.",
+    "species_latin": "Anopheles spp.",
+    "species_en": "malaria mosquito",
+    "species_zh": "按蚊",
+    "takeaway": "研究建模十种按蚊β-碳酸酐酶，发现其活性位点高度保守，磺胺类抑制剂结合不受栖息地类型影响。",
+    "conclusion": "十种淡水与咸水按蚊的β-CA序列与活性位点高度保守，锌配位残基一致；七种磺胺类药物的对接亲和力在栖息地组间无显著差异，分子动力学证实多佐胺结合稳定。β-CA可作为跨栖息地、选择性靶向蚊虫的保守杀虫靶点，后续实验应优先测试苯唑胺、乙酰唑胺、布林佐胺及多佐胺。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43122906",
+    "title": "Specialist-Driven Network Motif Reconfiguration and Functional Compensation Enhance Soil Microbial Resistance to Triadimefon",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of agricultural and food chemistry",
+    "authors": "Wang Z, Yin B, Liu L, Gao R, Nong C, Sun C.",
+    "publish_date": "2026-12-02",
+    "added_at": "2026-12-03",
+    "url": "https://europepmc.org/article/MED/43122906",
+    "doi": "10.1021/acs.jafc.6c12037",
+    "pmid": "43122906",
+    "abstract": "Triadimefon, a widely used triazole fungicide, is a pervasive soil contaminant that affects soil microbiomes. While pesticide impacts on microbial diversity and composition are well documented, how chemical stress reshapes microscale microbial association patterns remains poorly understood. Here, by integrating time-resolved co-occurrence networks with triadic motif analysis, we investigated the temporal dynamics of soil bacterial communities under triadimefon exposure. Although macrotopological properties (i.e., nodes, edges, clustering coefficient, and average degree) recovered to control levels after 60 days, substantial turnover of microbial taxa and network associations persisted. Meanwhile, motif profiles were markedly reorganized, with a decreased prevalence of facilitative configurations and an increased representation of motifs containing negative associations. Habitat specialists were preferentially associated with motif reorganization and contributed disproportionately to the predicted functional potential. These findings provide insights into how local network reorganization and specialist-associated responses contribute to the microbial community's resistance potential under xenobiotic disturbance.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "三唑酮胁迫下土壤细菌网络宏观指标虽恢复，但三分 motif 重组与专性类群补偿维持群落抗性。",
+    "conclusion": "三唑酮暴露60天后网络宏观拓扑虽回归对照水平，但类群更替与关联持续，motif谱显著重组：促进型构型减少、含负关联motif增多；生境专性类群主导motif重组并贡献主要功能潜力，构成群落抗性机制。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "manual-20261202-mz-twin-t2t",
+    "title": "单卵双胞胎完整且单倍型解析的端粒到端粒(T2T)图谱揭示基因组与表观遗传不一致及着丝粒重复序列动态",
+    "type": "wechat",
+    "boards": [
+      "t2t"
+    ],
+    "source": "生物通",
+    "authors": "",
+    "publish_date": "2026-12-02",
+    "added_at": "2026-12-02",
+    "url": "https://m.ebiotrade.com/newsf/2026-12/20261202000456751.htm",
+    "doi": "",
+    "pmid": "",
+    "abstract": "研究团队利用 PacBio HiFi、ONT 超长读长与 MGISEQ 测序，为一个中国汉族家系中的两名女性单卵（MZ）双胞胎构建了全部 46 条染色体无缺口、单倍型解析的 T2T 组装，质量值（QV）达 75.4–80.7。比较分析揭示约 800 kb 母源特异性倒位、HLA 组织分化、约 7.6–7.8 Mb 泛基因组缺失新序列，以及着丝粒内广泛的单倍型特异性高阶重复（HOR）拷贝数变异，并刻画了等位基因特异性甲基化、印记与 X 染色体失活逃逸及新生突变图谱。",
+    "species_latin": "Homo sapiens",
+    "species_en": "human",
+    "species_zh": "人",
+    "takeaway": "首个单卵双胞胎完整单倍型解析 T2T 图谱，在近乎一致的遗传背景下量化了基因组与表观遗传的合子后分歧。",
+    "conclusion": "双胞胎 46 条染色体及线粒体无缺口，QV 最高 80.7、GCI 评分 74.9–83.0；两者基因组与着丝粒大小高度相关，但着丝粒 HOR 阵列可在单代内快速扩张或收缩（如母源 18 号染色体 402 个 CNV、约 577 kb），CDR 甲基化变化与 HOR 结构变异耦合。研究识别 50 个共享 SNV、8 个共享 INDEL 及私有突变，并发现相反的 X 失活选择与逃逸基因，细化了对重复序列动态、着丝粒架构及人类基因组变异谱的理解。",
+    "keywords": [
+      "T2T",
+      "端粒到端粒",
+      "无间隙基因组",
+      "单倍型解析",
+      "单卵双胞胎",
+      "着丝粒",
+      "高阶重复",
+      "HOR",
+      "拷贝数变异",
+      "等位基因特异性甲基化",
+      "X染色体失活",
+      "新生突变",
+      "HiFi",
+      "超长读长",
+      "人类基因组"
+    ]
+  },
+  {
+    "id": "pmid-42506886",
+    "title": "Systematic Targeting of Protein Complexes with Molecular COUPLrs",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Cancer discovery",
+    "authors": "Yang D, Harry SA, Chong HB, Khandelwal N, Zhang E, Nordenfelt NS, Chen N, Lee C, Kaluziak ST, Codd EM, Trivedi S, Gohar M, McKnight G, Mitchell DR, Ge M, Gao C, Holmes Z, Yang W, Smith AE, Carlin AD, Lazarov MJ, Ibrahim SM, Takahashi M, Zhang S, Leong HXY, Luna HM, Stevens R, Mullin PS, Ignashkina A, Chearavanont Z, Emonds K, Popoola G, Barakat IA, Onozato ML, Mahamdeh M, Fujino T, Gerhartz J, Ackerman EE, Koh HY, Naranbhai V, Seo HS, Dhe-Paganon S, Sun ZJ, Heffron GJ, Hata AN, Soberman RJ, Nowak RP, Ott CJ, Liau BB, Iafrate AJ, Bar-Peled L.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-03",
+    "url": "https://europepmc.org/article/MED/42506886",
+    "doi": "10.1158/2159-8290.cd-25-2314",
+    "pmid": "42506886",
+    "abstract": "Small molecules that modulate protein complexes have transformed cell biology and oncology, yet few chemical starting points exist to probe protein-protein interactions. To expand this space, we developed molecular COvalent Protein Ligators (COUPLr), elaborated small molecules flanked by two cysteine-reactive warheads. Using COuplr NEtwork deteCTor (CONNECT), an integrated chemical proteomic platform that identifies proteins and complexes amenable to coupling, we revealed 171 targetable protein classes, including mutant-selective complexes and assemblies not traditionally addressed by small molecules. We then optimized a COUPLr against the oncogenic fusion EML4-ALK. This compound engages EML4-ALK by binding its EML4 domain, remodeling protein dynamics, disrupting downstream signaling, and inducing proteasome-mediated degradation of the fusion. Finally, we show that FDA-approved drugs can be converted into COUPLrs to degrade their targets, indicating that this modality can endow existing therapeutics with new functional properties. Overall, molecular COUPLrs offer an unbiased framework to discover, characterize, and pharmacologically exploit protein complexes. Significance Developing drugs against multi-protein complexes is traditionally challenging. In this study, we develop molecular COUPLrs, dual cysteine-reactive small molecules, that can engage complexes across the proteome. As proof of concept, we designed COUPLrs targeting EML4-ALK and show that COUPLrs can reshape protein dynamics, drive degradation, and reprogram approved drugs.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "开发双半胱氨酸反应弹头分子COUPLr，可靶向蛋白复合物并降解EML4-ALK融合蛋白。",
+    "conclusion": "COUPLr是一类双半胱氨酸反应性小分子，借助CONNECT平台可系统识别可耦合的蛋白及复合物，发现171类可靶向蛋白。针对EML4-ALK优化的COUPLr通过结合EML4结构域改变蛋白动态、阻断下游信号并诱导蛋白酶体降解；该策略还能将已批准药物改造为降解剂，为靶向蛋白复合物提供无偏框架。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43120810",
+    "title": "Dual-function pH-responsive rotenone nanodelivery system: enhanced nematicidal and antifungal efficacy",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pest management science",
+    "authors": "Zhao Z, Lian K, Zhang C, Chen J, Xie X, Li Y, Wu B, Ma L.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-03",
+    "url": "https://europepmc.org/article/MED/43120810",
+    "doi": "10.1002/ps.71539",
+    "pmid": "43120810",
+    "abstract": "Pine wilt disease, caused by the pine wood nematode (PWN), poses a serious threat to pine forests. However, the practical application of rotenone (Rot), a botanical pesticide with promising nematicidal activity, is limited by its low aqueous solubility, rapid photodegradation, and short residual activity. This study developed a zein-chitosan nanodelivery system to improve its stability, delivery performance, and controlled-release properties for the effective and sustainable pine wood nematode management. Rot-loaded zein-chitosan nanoparticles (Rot@Zein-CS NPs) had a mean diameter of 253.43 ± 4.84 nm and an encapsulation efficiency of 95.85%. After 24 h of UV exposure, Rot retention was 72.2 ± 3.3% in the NP dispersion and 32.7 ± 3.5% in Rot solution. The NPs improved wettability and rainfastness and released Rot more rapidly under acidic conditions. Fluorescence imaging showed labeled-carrier uptake by pine wood nematode and movement within pine tissues. At 96 h, LC₅₀ values against PWN were 0.803 and 1.758 μg mL-1 for the NPs and Rot solution, respectively. The NPs showed stronger in vitro inhibition of Diplodia sapinea and lower toxicity toward HepG2 cells and adult zebrafish under the tested conditions. This study developed a pH-responsive nanodelivery system that improved the stability, delivery performance, and biological efficacy of Rot while reducing its non-target toxicity. Rot@Zein-CS NPs therefore represent a promising platform for the sustainable management of pine wilt disease and related pine diseases. © 2026 Society of Chemical Industry.",
+    "species_latin": "Bursaphelenchus xylophilus",
+    "species_en": "pine wood nematode",
+    "species_zh": "松材线虫",
+    "takeaway": "玉米醇溶蛋白-壳聚糖纳米载体包载鱼藤酮，显著提升抗松材线虫和抗真菌效果并降低非靶标毒性",
+    "conclusion": "该pH响应型纳米递送系统提高了鱼藤酮的光稳定性、润湿性和耐雨冲刷性，并在酸性条件下加速释放；其对松材线虫的毒力约为游离鱼藤酮的两倍，同时增强对松球壳孢菌的抑制并降低对HepG2细胞和斑马鱼的毒性，为松材线虫病的可持续防控提供了有前景的平台。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43117622",
+    "title": "Identification, Molecular Cloning and Functional Characterization of Five New Recombinant Vip3Aa Proteins Against Four Major Economically Important Lepidopteran Insect Pests",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Applied biochemistry and biotechnology",
+    "authors": "Priyanka P, Akash CA, Diana M, Sreenivas AG, Hanchinal SG, Dasteger SG, Nalina M, Sushma J, Shashanka PK, Kalmath BS, Shreevani GN, Shivaleela G, Saroja RN, Manojkumar G, Lakshmikanth M.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-03",
+    "url": "https://europepmc.org/article/MED/43117622",
+    "doi": "10.1007/s12010-026-05966-6",
+    "pmid": "43117622",
+    "abstract": "Fourteen new Bacillus thuringiensis strains were isolated from native soil samples and screened for new vip3A genes, leading to the identification of five new vip3A variants. For functional characterization, the genes were cloned and sequenced, and bioinformatic analysis revealed several amino acid substitutions, indicating genetic diversity within the same geographical region. The five new vip3A genes were designated as Vip3Aa95, Vip3Aa96, Vip3Aa97, Vip3Aa98, and Vip3Aa99 according to the nomenclature guidelines of the Bacterial Pesticidal Protein Resource Center (BPPRC). Two to five amino acids were substituted compared to the reference Vip3A protein; notably, valine was substituted at positions 369 and 596 in all five proteins, replacing alanine and isoleucine, respectively, in the reference Vip3Aa1 sequence. For bioefficacy evaluation, the five new Vip3A recombinant proteins were expressed using the pET28a vector and purified by Ni-NTA affinity chromatography, which was confirmed by SDS-PAGE and Western blotting. Bioassays were conducted by diet-incorporation and leaf-dip methods against Pectinophora gossypiella, Spodoptera frugiperda, Helicoverpa armigera, and Plutella xylostella using purified recombinant proteins at concentrations ranging from 1 to 50 ppm. The Vip3Aa variants exhibited distinct insect- and protein-specific toxicity profiles. Against P. gossypiella, Vip3Aa95 and Vip3Aa97 showed LC₅₀ values of 2.47 and 3.60 ppm, respectively, and were statistically comparable based on pairwise LC₅₀-ratio analysis, whereas Vip3Aa99 was significantly less potent (LC₅₀ = 26.69 ppm). To the best of our knowledge, this is among the first reports from India to directly evaluate purified recombinant Vip3Aa proteins against P. gossypiella through dose-response bioassays and LC₅₀ estimation. Against S. frugiperda, Vip3Aa95, Vip3Aa96, and Vip3Aa97 exhibited LC₅₀ values of 1.25, 1.68, and 1.79 ppm, respectively, with no significant differences in potency among them, while Vip3Aa99 was significantly less potent (LC₅₀ = 5.94 ppm). Against H. armigera, Vip3Aa95 and Vip3Aa97 showed statistically comparable toxicity, with LC₅₀ values of 14.31 and 16.94 ppm, respectively, whereas Vip3Aa96 did not achieve 50% mortality within the tested concentration range. All five variants were active against P. xylostella, with LC₅₀ values ranging from 1.10 to 1.65 ppm, and pairwise analysis indicated no significant differences in potency among the variants. In addition to mortality, Vip3Aa treatments produced sublethal effects on larval growth and subsequent development, including larval and pupal abnormalities and reduced adult emergence, indicating broader effects on insect development beyond acute mortality.",
+    "species_latin": "Pectinophora gossypiella, Spodoptera frugiperda, Helicoverpa armigera, Plutella xylostella",
+    "species_en": "pink bollworm, fall armyworm, cotton bollworm, diamondback moth",
+    "species_zh": "棉红铃虫、草地贪夜蛾、棉铃虫、小菜蛾",
+    "takeaway": "从印度本土土壤分离的Bt菌株中克隆出5个新Vip3Aa蛋白，对四种重要鳞翅目害虫表现出差异明显的杀虫活性。",
+    "conclusion": "研究鉴定并命名了Vip3Aa95至Vip3Aa99五个新变体，其氨基酸替换体现同一地区的遗传多样性；纯化重组蛋白的生测显示杀虫谱与毒力因蛋白和靶标昆虫而异，其中Vip3Aa95、Vip3Aa97对棉红铃虫和草地贪夜蛾活性较强，为开发新型Bt杀虫蛋白提供了候选资源。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43116654",
+    "title": "Insect chemical sensory proteins as new targets for next-generation insecticides: theoretical and conceptual framework",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Biological reviews of the Cambridge Philosophical Society",
+    "authors": "Jia L, Bruce T, Skovmand O, Zhou JJ.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-03",
+    "url": "https://europepmc.org/article/MED/43116654",
+    "doi": "10.1002/brv.70222",
+    "pmid": "43116654",
+    "abstract": "There is increasing concern about off-target effects and environmental pollution from synthetic insecticides, as well as insect resistance, which limits insecticide effectiveness. Novel targets with increased specificity and novel modes of action are urgently needed to overcome these limitations. Most synthetic insecticides target proteins in the central nervous systems. In contrast, insect chemical sensory proteins (ICSPs) are olfactory components in the peripheral nervous systems. This review proposes for the first time a new classification for ICSPs to clarify the nomenclature confusion in previous studies. The unique biological and structural features of ICSPs are analysed based on previous studies. These analyses indicate significant differences in ICSPs between pests and beneficial insects, thus providing evidence of specificity. Furthermore, ICSPs provide new insecticidal targets for combating resistance and minimising environmental impacts. Finally, an insect olfaction-based pest control strategy is proposed to serve as a part of an alternative pest control strategy in integrated pest management (IPM).",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述提出昆虫化学感觉蛋白新分类，论证其作为新一代杀虫剂靶标的特异性与可行性",
+    "conclusion": "昆虫化学感觉蛋白属外周嗅觉系统，与害虫和益虫间存在显著差异，可提供高特异性、新作用机制的杀虫靶标，有助于克服抗性与环境问题，并据此提出基于嗅觉的害虫防治策略，纳入综合害虫管理",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43116569",
+    "title": "A review of environmental fate studies on PFAS-containing pesticides reveals novel insights into the formation of trifluoroacetate and rare cases of defluorination",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Environmental toxicology and chemistry",
+    "authors": "Van Hoewyk D.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-03",
+    "url": "https://europepmc.org/article/MED/43116569",
+    "doi": "10.1093/etojnl/vgag304",
+    "pmid": "43116569",
+    "abstract": "It has been more than a quarter of a century since fluorinated pesticides were revealed to be a source of trifluoroacetate (TFA) in the environment. It is now widely accepted that all pesticides with at least one C-CF3 moiety will degrade into TFA, even though this has not been experimentally validated for all pesticides. This review seeks to collate all documented cases of TFA formation from pesticidal active ingredients that are PFAS according to the Organization of Economic Cooperation and Development (OECD). Direct evidence for TFA formation was identified for 25 of the 74 pesticides that contain per- and polyfluoroalkyl substances (PFAS). Direct evidence was lacking for 40 PFAS pesticides yet was predicted based on structural similarity to other pesticides and degradants that likely yield TFA. This structural approach provides a robust justification for predicting if a PFAS pesticide will likely produce TFA. Degradants that retain the CF3-moiety are persistent, and soil structure can influence both the pool of these PFAS and rate of TFA formation. Additionally, three pesticides (e.g. chlorfenapyr, oxyfluorfen, and tralopyril) were identified that exhibit defluorination under natural conditions; this documents the first time a U.S. Environmental Protection Agency environmental fate study observed defluorinated metabolites from a pesticide containing PFAS, which challenges the assumption of a 1:1 molar conversation of fluorine into TFA. The analysis of US dockets reveals that the design of PFAS pesticides with a CF3 moiety on a pyrrole or pyrazole ring may provide the best opportunities for the natural defluorination of PFAS pesticides, which might divert the yield of TFA in the environment.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述74种PFAS农药环境归趋，25种有TFA生成直接证据，3种在自然条件下去氟。",
+    "conclusion": "含C-CF3的PFAS农药多可降解生成三氟乙酸（TFA），结构相似性可预测其生成潜力；保留CF3的降解物持久，土壤结构影响其库与TFA生成速率。首次发现氯虫腈、氟磺胺草醚和溴虫腈在自然条件下去氟，挑战氟1:1转化为TFA的假设；吡咯或吡唑环上带CF3的分子设计或可促进天然去氟、减少TFA生成。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261201-a214f323a5",
     "title": "Amazon Grocery Commits to New Pesticide Policy",
     "type": "news",
@@ -31,18 +309,18 @@
   {
     "id": "news-20261201-5444ff5d9c",
     "title": "A gapless genome assembly together with transcriptomics and metabolomics provide insights into melatonin-mediated mechanisms alleviating drought stress in paper mulberry ( Broussonetia papyrifera",
-    "type": "news",
+    "type": "paper",
     "boards": [
       "t2t"
     ],
     "source": "Nature",
-    "authors": "",
+    "authors": "Bo Chen, Qian Li, Ziyu Yang, Xiangxue Yu, Rui Ni, ChenJing Li, Guoqing Hou, Pengzhi Mao, Dongqing Fu, Fanfan Zhang, Li Zhang, Xinyong Guo",
     "publish_date": "2026-12-01",
     "added_at": "2026-12-01",
     "url": "https://doi.org/10.1038/s42003-026-11342-1",
     "doi": "10.1038/s42003-026-11342-1",
     "pmid": "",
-    "abstract": "",
+    "abstract": "Paper mulberry ( Broussonetia papyrifera ) is valued for its stress resistance and economic value, and is commonly used for soil remediation and paper production. However, research on the molecular mechanisms underlying drought resistance in paper mulberry has been limited by the absence of a publicly available genome assembly. Here, we assemble a high-quality, gapless telomere-to-telomere (T2T) genome sequence of 447.44 Mb, with a contig N50 of 34.69 Mb, and use it to explore the molecular mechanisms through which exogenous melatonin alleviates drought stress. Phenotypic and physiological analyses of paper mulberry seedlings reveal that exogenous melatonin alleviates drought stress by enhancing the activity of antioxidant enzymes and increasing the levels of osmotic adjustment substances. Subsequent integrated transcriptome and metabolome analyses suggest that amino acid biosynthesis, aromatic amino acid biosynthesis, and the metabolism of glycine, serine, and threonine form a network regulating melatonin-mediated alleviation of drought stress. Detailed analysis identifies that the genes Bpa10G018950 ( aroK ), Bpa07G003550 ( GGAT ), and Bpa01G012240 ( SHMT ), along with the metabolites L-glutamate and L-malic acid, form the core of this regulatory network. These findings provide insights into the mechanisms underlying drought resistance and offer theoretical guidance for utilizing melatonin to mitigate environmental stress in future agricultural and ecological applications.",
     "species_latin": "Broussonetia papyrifera",
     "species_en": "paper mulberry",
     "species_zh": "构树",
@@ -53,7 +331,7 @@
       "全球资讯",
       "en"
     ],
-    "via": "Google News:en",
+    "via": "Google News:en;OpenAlex",
     "link_kind": "doi",
     "journal": "Communications Biology",
     "llm_enhanced": true
@@ -139,7 +417,7 @@
     "keywords": [
       "T2T 端粒到端粒基因组"
     ],
-    "via": "OpenAlex;PubMed",
+    "via": "EuropePMC;OpenAlex;PubMed",
     "llm_enhanced": true
   },
   {
@@ -321,7 +599,7 @@
     "keywords": [
       "蛋白互作预测"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -347,7 +625,7 @@
     "keywords": [
       "蛋白互作预测"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -2414,6 +2692,32 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43116044",
+    "title": "HostSweep: a modular dual-pass workflow for reducing human read content in Illumina metagenomic data",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Bioinformatics advances",
+    "authors": "Mukhtar A, Tariq U, Abdul Khaliq A.",
+    "publish_date": "2026-11-21",
+    "added_at": "2026-12-03",
+    "url": "https://europepmc.org/article/MED/43116044",
+    "doi": "10.1093/bioadv/vbag349",
+    "pmid": "43116044",
+    "abstract": "SUMMARY: Human reads in metagenomic data distort taxonomic profiles and assemblies and complicate data sharing. HostSweep is a Python workflow that chains fastp, minimap2, Bowtie2 and BBDuk in a two-pass alignment against the telomere-to-telomere human reference genome (CHM13 version 2.0) and writes three outputs from one run: assembly-grade paired-end reads, profiling-grade single-end reads, and a high-stringency complexity- and length-filtered single-end set. On 12 synthetic libraries with known read origin, every tool tested removed at least 99.999% of human reads simulated from this reference. For reads from three independent donor assemblies, HostSweep removed 99.970% (KneadData 99.969%, BMTagger 99.946%, Hostile 99.867%) while losing 0.014% of microbial pairs (KneadData 0.43%; Hostile and BMTagger below 0.001%). HostSweep used the most memory and was the second-slowest tool after BMTagger (5.7 minutes and 11.4 gigabytes per 2 million read pairs). It lowers detectable human sequence but cannot prove that none remains or that the data meet legal, ethical or repository requirements. AVAILABILITY AND IMPLEMENTATION: HostSweep is written in Python, released under the MIT licence and available at https://github.com/Adeel2208/HostSweep; the release used here is archived at https://doi.org/10.5281/zenodo.23879431.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "HostSweep双通道流程去除宏基因组人源序列达99.970%，微生物损失仅0.014%",
+    "conclusion": "HostSweep通过两轮比对T2T-CHM13参考基因组，一次运行输出组装级、分析级和高严格过滤三类数据；在保持极低微生物丢失的同时高效去除人源序列，但无法保证完全清除或满足合规要求",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
@@ -13904,6 +14208,36 @@
       "新型杀虫剂"
     ],
     "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261015-d4d902ce72",
+    "title": "Hybrid modeling for improved structure prediction of large protein complexes",
+    "type": "news",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Nature",
+    "authors": "",
+    "publish_date": "2026-10-15",
+    "added_at": "2026-12-03",
+    "url": "https://doi.org/10.1038/s43588-026-01067-w",
+    "doi": "10.1038/s43588-026-01067-w",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "提出混合建模方法以提升大型蛋白复合物的结构预测效果",
+    "conclusion": "该研究聚焦大型蛋白复合物的结构预测难题，提出混合建模策略，有望弥补单一建模手段在复杂大体系中的不足，从而改善预测精度；具体机制与验证结果因摘要缺失无法确定。",
+    "keywords": [
+      "蛋白互作预测",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "doi",
+    "journal": "Nature Computational Science",
     "llm_enhanced": true
   },
   {
