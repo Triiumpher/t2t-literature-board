@@ -418,6 +418,32 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43119343",
+    "title": "Female weapon allometry and combat support social selection in a necrophagous dung beetle Coprophanaeus lancifer",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "Biology letters",
+    "authors": "Forsyth A, Ortiz-Pacheco J, Sevillano-Rios CS, Rivera EM, Jurado E, Chaboteaux E, Lopero-Toro A.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-04",
+    "url": "https://europepmc.org/article/MED/43119343",
+    "doi": "10.1098/rsbl.2026.0502",
+    "pmid": "43119343",
+    "abstract": "Weapons used in intraspecific combat are typically male-biased, yet females of the Amazonian dung beetle Coprophanaeus lancifer bear prominent cephalic horns used in contests over carrion and burial burrows. Using field observations of 95 contests involving 163 individually marked beetles at Los Amigos Biological Station, Peru, we tested whether body size and cephalic horn length were associated with contest outcome across male-male, female-female and mixed-sex contests. Larger bodied individuals with longer horns won most fights. Horn length exhibited positive allometry in both sexes, with no detectable difference in scaling relationships between males and females. Consistent with Emlen's burrow-defence hypothesis, 85.3% (81/95) of contests occurred within carrion-burial burrows. Females participated in contests at similar per capita rates to males, while female-female contests occurred more frequently than expected under random pairing given the observed contestant sex ratio. Together, our findings provide field evidence linking female weapon morphology and contest performance and are consistent with social selection acting through competition over limiting reproductive resources.",
+    "species_latin": "Coprophanaeus lancifer",
+    "species_en": "Amazonian dung beetle",
+    "species_zh": "兰西弗食尸蜣螂",
+    "takeaway": "雌性埋葬甲头部角具正异速生长，长角大体型个体在尸坑争斗中更易获胜，支持社会选择。",
+    "conclusion": "雌雄头角均呈正异速生长且比例关系无差异；85.3%争斗发生在埋尸坑内，雌性参与率与雄性相当且雌雌争斗多于随机预期，表明雌性武器形态与争斗表现相关，符合社会选择通过竞争有限繁殖资源起作用的假说。",
+    "keywords": [
+      "昆虫性别决定演化机制"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-42506886",
     "title": "Systematic Targeting of Protein Complexes with Molecular COUPLrs",
     "type": "paper",
