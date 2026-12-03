@@ -1,5 +1,249 @@
 [
   {
+    "id": "news-20261204-b61b6ae526",
+    "title": "T2T-CHM13 reference panel lowers phasing and imputation errors in human genomes",
+    "type": "news",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Bioengineer.org",
+    "authors": "",
+    "publish_date": "2026-12-04",
+    "added_at": "2026-12-04",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN3NuSnRIajlpU1c5MkZDUTBZcDI3SDVXelU2T3E5am1uQXRtWFd5bVIyeE1xaTJVVEdHV0xlMDBzNWNLUnlmVFR0bzhNRmZnRlFMeUJ3Q21GNnJ2V3BiUnJTS1VhYVAtVUtCS1d2M3p2U1VNQXJsZHpnRTE3VktSSHVPaUpsSHBsWmVJRGl1Yzg0SHlSZ2tVNnBJSGlUYm1NdktrOExnOA?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "Homo sapiens",
+    "species_en": "human",
+    "species_zh": "人",
+    "takeaway": "T2T-CHM13参考面板可降低人类基因组定相与填充错误",
+    "conclusion": "采用T2T-CHM13参考面板能减少人类基因组单倍型定相和基因型填充的错误，提示更完整的参考基因组有助于提升变异推断准确性。",
+    "keywords": [
+      "T2T 端粒到端粒基因组",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261203-7fc364fe9c",
+    "title": "The first near-complete telomere-to-telomere genome of Atlantic salmon (Salmo salar) provides insights for genetic diversity",
+    "type": "news",
+    "boards": [
+      "t2t"
+    ],
+    "source": "EurekAlert!",
+    "authors": "",
+    "publish_date": "2026-12-03",
+    "added_at": "2026-12-04",
+    "url": "https://doi.org/10.59717/j.xinn-life.2026.100236",
+    "doi": "10.59717/j.xinn-life.2026.100236",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "Salmo salar",
+    "species_en": "Atlantic salmon",
+    "species_zh": "大西洋鲑",
+    "takeaway": "研究完成大西洋鲑首个近端粒到端粒基因组组装，为遗传多样性分析提供参考。",
+    "conclusion": "该工作构建了大西洋鲑首个近完整的端粒到端粒基因组，填补了重复序列与端粒区域组装缺口，为解析其遗传多样性及基因组结构提供了高质量参考。",
+    "keywords": [
+      "T2T 端粒到端粒基因组",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "doi",
+    "journal": "The Innovation Life",
+    "llm_enhanced": true
+  },
+  {
+    "id": "title-neonicstewardshipformedbemisiatabacimanagementevaluatinginse",
+    "title": "Neonic stewardship for MED Bemisia tabaci management: evaluating insecticide alternatives and biological control compatibility in greenhouse ornamentals",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Frontiers in insect science",
+    "authors": "Jha V, Kakkar G, Dahal S, Osborne L, McKenzie C.",
+    "publish_date": "2026-12-03",
+    "added_at": "2026-12-04",
+    "url": "",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "Bemisia tabaci",
+    "species_en": "Mediterranean whitefly",
+    "species_zh": "烟粉虱MED隐种",
+    "takeaway": "针对MED烟粉虱的温室观赏植物治理，评估新烟碱类替代药剂与生物防治的兼容性",
+    "conclusion": "标题提示研究围绕MED烟粉虱的温室观赏植物管理，比较不同杀虫剂替代方案并考察其与生物防治手段的相容性，为新烟碱类药剂的审慎使用提供依据；因无摘要，具体药剂、防效与兼容性结果无法确定。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261202-54dd12fec1",
+    "title": "Greenpeace smuggle new exhibits into Natural History Museum highlighting British wildlife being wiped out by pesticides",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Greenpeace UK",
+    "authors": "",
+    "publish_date": "2026-12-02",
+    "added_at": "2026-12-04",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZG5QR1RORlZkQUF5a3psckJzSGtTNzBtLTVtOTBXYUZzbFlQclJFcHJJV1lrS1g3Z0VOTnM2MGZ4Nm16R09JNV9SazZUYjJhM01jUVFmSFJySFpFRlMtakhrWHlDSmdxTnpJY081NU5ERXFUaXlBSlFZSGxjakkwTHdzdzJCYmc3bm1OakkzSTRrQXg1Zk1nbENIaEtRbWkzQlR3M2gyWExSS0NvWFZKelNSMmt0aW9JSGM1RVhIcDVyY2xaUzZ5anlYT2hnYkVEdkF3dDZPWG1fNE5iczNmN21WazRGUTJDRTJB?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "绿色和平将新展品送入自然历史博物馆，警示英国野生动物正被农药消灭",
+    "conclusion": "该报道标题显示，绿色和平以向自然历史博物馆送入新展品的方式，突出英国野生动物因农药而大量消失的问题，意在引发公众对农药生态危害的关注；因无摘要，具体物种与机制不详。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43127913",
+    "title": "T2T assembly and genus-level pan-genome coupled with multi-omics reveal the regulatory landscape of walnut seed development and lipid metabolism evolution",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Plant communications",
+    "authors": "Zhou H, Liu H, Zhang Z, Ma J, Ye H, Ma Q, Gong Y, Woeste K, Pei D, Zhao P.",
+    "publish_date": "2026-12-02",
+    "added_at": "2026-12-04",
+    "url": "https://europepmc.org/article/MED/43127913",
+    "doi": "10.1016/j.xplc.2026.102211",
+    "pmid": "43127913",
+    "abstract": "Persian walnut (Juglans regia) seed oil is a global commodity, yet the genetic and regulatory basis of its seed fatty acid synthesis remains largely unexplored. Here, we generated a telomere-to-telomere (T2T) genome of walnut and constructed a genus-level pan-genome from 18 diverse assemblies and 1,517 accessions. The structural variations (SVs) data sets (N = 51 kb) include a 3.3 Mb inversion on Chr10 and 49 kb presence-absence variations (PAVs) cluster enriched lipid, defense, phenylpropanoid pathways. Using graph-based genome-wide association studies (GWAS) of 386 accessions, we identified 196 SNP and 31 SV hotspots associated with seven fatty-acid traits. Notably, a cluster of three tandem MYB35 paralogues and bHLH79 on chromosome 12 was associated with palmitic acid content. Transcriptomic and lipidomic analysis across 11 developmental stages of seed and transient transformation revealed that unsaturated fatty acids regulated by key transcription factors including JrABI3s, JrDOF4.6s, JrWRI1, JrNFYB9, and JrWRKYs. Spatial transcriptomics and single-nucleus RNA sequencing further localized these regulators to the most differently expressed genes (DEGs) were enriched in hormones, flavonoid, and fatty-acid pathways. Our study provides a comprehensive large-scale resource for understanding fatty acid diversity in walnuts and establishes a model for multi-omics dissection of complex metabolic traits in perennial crops.",
+    "species_latin": "Juglans regia",
+    "species_en": "Persian walnut",
+    "species_zh": "波斯核桃",
+    "takeaway": "构建核桃T2T基因组与属级泛基因组，结合多组学揭示种子发育及脂肪酸代谢调控机制",
+    "conclusion": "研究完成核桃端粒到端粒基因组组装并构建属级泛基因组，通过图泛基因组GWAS、转录组、脂质组、空间转录组和单核RNA测序，鉴定出MYB35、bHLH79、JrABI3s、JrWRI1等调控脂肪酸合成的关键因子，为多年生作物复杂代谢性状的多组学解析提供范式。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43124193",
+    "title": "Short tandem repeats facilitate local adaptation in bumblebee",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Science advances",
+    "authors": "Tan S, Zhao S, Jiang L, Chang Y, Xue Y, Lv J, Gao P, Feng Z, Tang J, Sang H, Yu X, Ge J, Su L, Zhai Y, Yang C, Wang B, Waterhouse RM, Zhou Z, Zhang A, Schaack S, Sun C.",
+    "publish_date": "2026-12-02",
+    "added_at": "2026-12-04",
+    "url": "https://europepmc.org/article/MED/43124193",
+    "doi": "10.1126/sciadv.aei2399",
+    "pmid": "43124193",
+    "abstract": "Understanding the mechanisms underlying how organisms rapidly adapt to diverse environments remains a central challenge in biology. Short tandem repeats (STRs; 1- to 6-base pair units repeated in tandem) are highly mutable and have been hypothesized to play a role in local adaptation, yet direct experimental evidence linking specific STR variants to adaptive phenotypes remains scarce. Here, we generated a telomere-to-telomere (T2T) genome assembly for the bumblebee Bombus pyrosoma and conducted population-scale whole-genome resequencing and RNA sequencing across its geographic range. We found that STRs exhibit ∼20-fold higher per-locus polymorphism than single-nucleotide polymorphisms and are major contributors to genomic divergence and gene expression variation among populations. We identified hundreds of expression-associated STRs (eSTRs), and through dual luciferase reporter assays, we validated cases where length variants modulate promoter activity. Notably, 96 of these eSTRs also correlate with environmental gradients, supporting their potential role in local adaptation. Functional validation using RNA interference demonstrated that length variation in an STR locus upstream of the ceramide synthase CERS6 gene could alter bumblebee cold tolerance by modulating CERS6 expression levels. Our findings establish STRs as an important evolutionary mechanism enabling rapid local adaptation in bumblebees.",
+    "species_latin": "Bombus pyrosoma",
+    "species_en": "Bumblebee",
+    "species_zh": "熊蜂",
+    "takeaway": "熊蜂T2T基因组与群体重测序揭示STR变异驱动基因表达分化并影响耐寒适应",
+    "conclusion": "短串联重复序列的突变率远高于单核苷酸多态性，是群体基因组分化与基因表达差异的重要来源；数百个表达相关STR与环境梯度相关，其中CERS6上游STR长度变异通过调控CERS6表达改变熊蜂耐寒性，表明STR是快速局部适应的重要演化机制。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43127967",
+    "title": "Conservation biological control of Phthorimaea absoluta: evaluation of non-crop solanaceous plants for the management of the larval parasitoid Pseudapanteles dignus",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "Pest management science",
+    "authors": "Peñalba JN, Gervassio NGS, Minardi GM, Roumec CN, Luna MG.",
+    "publish_date": "2026-12-02",
+    "added_at": "2026-12-04",
+    "url": "https://europepmc.org/article/MED/43127967",
+    "doi": "10.1002/ps.71490",
+    "pmid": "43127967",
+    "abstract": "Conservation biological control using banker plants can increase the efficacy of spontaneous natural enemies and reduce costs for growers. Previous studies identified the interaction of the South American tomato leafminer, Phthorimaea absoluta, and the larval endoparasitoid, Pseudapanteles dignus, in several solanaceous species, among them, the cultivated tomato Solanum lycopersicum and other three non-cultivated Nicotiana glauca, S. americanum and S. sisymbriifolium. Aimed at enhancing the action of P. dignus in tomato crops, this study examined various biological traits of this parasitoid on P. absoluta feeding on the non-cultivated species with potential as banker plants. Host acceptance followed the order: S. americanum = S. lycopersicum > N. glauca, while S. sisymbriifolium did not yield wasp progeny, and was discarded from further analyses. Pseudapanteles dignus development from egg to adult took 24.11 days in S. americanum, a longer period than in other solanaceous species. While sex ratio was consistently 1:1 in all plant species, parasitism rate was significantly higher in S. americanum. Wasps lived longer (~32 days) when hosts were fed on the latter plant species. Parasitoid realized fecundity and reproductive period in S. americanum reached values of 37.8 cocoons per female and 17.6 days, respectively. Realized fecundity curve showed a continuous, decreasing trend when tested on S. americanum, lower than S. lycopersicum. We suggest that S. americanum could be managed and/or conserved in horticultural farms since it can provide an in-situ rearing of P. dignus, hence contributing to longer-term and more economical P. absoluta management. © 2026 Society of Chemical Industry.",
+    "species_latin": "Phthorimaea absoluta; Solanum americanum; Pseudapanteles dignus",
+    "species_en": "South American tomato leafminer; black nightshade; larval parasitoid wasp",
+    "species_zh": "番茄潜叶蛾；龙葵；寄生蜂Pseudapanteles dignus",
+    "takeaway": "研究比较四种茄科植物对寄生蜂Pseudapanteles dignus的影响，发现龙葵最适合其繁殖与存活。",
+    "conclusion": "龙葵（S. americanum）能提高寄生蜂的寄生率、寿命和繁殖力，可作为银行植物在田间就地扩繁该蜂，从而为番茄潜叶蛾提供更持久、更经济的保护性生物防治。",
+    "keywords": [
+      "昆虫性别决定演化机制"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43127701",
+    "title": "Rapid discovery of guaiane-type sesquiterpenoids from Daphne aurantiaca and their antifeedant effects against Spodoptera litura",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pest management science",
+    "authors": "Duan ZK, Lian MY, Li RJ, Han JL, Zhang X, Bai M, Dong SH, Song SJ.",
+    "publish_date": "2026-12-02",
+    "added_at": "2026-12-04",
+    "url": "https://europepmc.org/article/MED/43127701",
+    "doi": "10.1002/ps.71520",
+    "pmid": "43127701",
+    "abstract": "Spodoptera litura (Fabricius) is a polyphagous agricultural pest that causes substantial losses in tobacco, tomato, cotton and soybean. Its control still relies heavily on synthetic insecticides, and the overuse of these chemicals has led to resistance and residue problems. Botanical antifeedants offer an alternative, but guaiane-type sesquiterpenoids from Daphne aurantiaca have not been systematically evaluated against S. litura. This study aimed to discover guaiane-type sesquiterpenoids from D. aurantiaca and to evaluate their antifeedant and insecticidal effects against S. litura under laboratory conditions. Guided by a bioactivity-guided approach and HSQC-based DeepSAT analysis, 27 guaiane-type sesquiterpenoids, including 13 undescribed compounds (dapiac A-M, 1-13), were targeted and isolated from D. aurantiaca. Their chemical structures and configurations were established via NMR spectroscopic analysis, computer-assisted structure elucidation, quantum chemical calculations, and single-crystal X-ray diffraction. All isolates were screened for antifeedant activity against third-instar larvae of Spodoptera litura. Compound 6 was the most potent insecticidal and was therefore further evaluated for antifeedant activity at sublethal concentrations; it exhibited a pronounced antifeedant effect, with an antifeedant index (AFI) > 80% at 100 μg mL-1. Compound 6 is a candidate antifeedant lead against S. litura. Field efficacy, non-target toxicity, formulation feasibility and target engagement remain to be investigated. © 2026 Society of Chemical Industry.",
+    "species_latin": "Spodoptera litura",
+    "species_en": "tobacco cutworm",
+    "species_zh": "斜纹夜蛾",
+    "takeaway": "从橙花瑞香中快速分离27个愈创木烷型倍半萜，其中化合物6对斜纹夜蛾幼虫拒食活性最强。",
+    "conclusion": "研究结合活性导向与HSQC-DeepSAT分析，从橙花瑞香中定向分离出27个愈创木烷型倍半萜（含13个新化合物），并完成结构鉴定；化合物6在100 μg/mL下拒食指数超过80%，是防治斜纹夜蛾的候选拒食先导，但田间效果与安全性仍需验证。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43127934",
+    "title": "From target to field: Frontiers of RNA interference in pest management",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Insect science",
+    "authors": "Song YL, Zhang FX, Du YX, Zhang SS, Li CC, Zhang HR, Xiao R, Liu TX.",
+    "publish_date": "2026-12-02",
+    "added_at": "2026-12-04",
+    "url": "https://europepmc.org/article/MED/43127934",
+    "doi": "10.1111/1744-7917.70399",
+    "pmid": "43127934",
+    "abstract": "Indiscriminate application of chemical pesticides has fueled pest resistance outbreaks and ecological risks, prompting a paradigm shift from broad-spectrum toxic management to precise intervention. Owing to its inherent sequence specificity and environmental compatibility, RNA interference (RNAi) is emerging as a transformative technology for next-generation pest management. This review systematically outlines the full translational pipeline spanning target identification to field deployment, encompassing several core themes: criteria for target-gene selection and key functional gene families uncovered via knowledge-driven and high-throughput screening; progress and inherent constraints of cross-kingdom RNAi, nanocarrier delivery, and microbial vector systems; the capacity of multi-target tactics to retard resistance evolution, alongside synergistic integration of RNAi technology with chemical and biocontrol agents under integrated pest management (IPM) frameworks; as well as off-target impacts, environmental fate, and associated ecological risk assessment. Notwithstanding enduring industrial bottlenecks, such as prohibitive production costs, insufficient molecular stability, and inconsistent global regulatory standards, AI-assisted target design, engineered symbiotic microbes, and intelligent nanocarriers offer promising avenues to address these obstacles.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述RNAi从靶基因筛选到田间应用的转化路径，指出其可精准防控害虫并延缓抗性。",
+    "conclusion": "RNAi凭借序列特异性与环境相容性，可成为下一代害虫精准防控技术；多靶标策略能延缓抗性演化，并与化学防治和生物防治协同纳入IPM框架；但生产成本高、分子稳定性不足及监管标准不一仍制约产业化，AI辅助靶标设计、工程共生微生物和智能纳米载体有望突破瓶颈。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261202-cbcbe8f98c",
     "title": "China Leads New Pesticide Discovery but Faces Commercial Hurdle",
     "type": "news",
@@ -106,7 +350,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -146,6 +390,32 @@
       "超长读长",
       "人类基因组"
     ]
+  },
+  {
+    "id": "title-p1552determiningthecompatibilityofanovelinsecticidewiththech",
+    "title": "P-1552. Determining the Compatibility of a Novel Insecticide with the Chicago North Shore Community",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Open forum infectious diseases",
+    "authors": "",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-04",
+    "url": "",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "评估一种新型杀虫剂在芝加哥北岸社区的适用性与兼容性。",
+    "conclusion": "该研究关注新型杀虫剂在芝加哥北岸社区场景下的兼容性评估，但缺少摘要，无法确认具体方法、结果与机制。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
   },
   {
     "id": "pmid-42506886",
@@ -768,6 +1038,32 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43124202",
+    "title": "Mechanistic Insights into the Interactions of Pea Protein Isolate with 1-Hexanethiol and Its Disulfide Derivatives for Flavor Quality Enhancement",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Journal of agricultural and food chemistry",
+    "authors": "Hu J, Huo J, Wang Z, Sun J, Li S, Ma L, Wang H.",
+    "publish_date": "2026-11-28",
+    "added_at": "2026-12-04",
+    "url": "https://europepmc.org/article/MED/43124202",
+    "doi": "10.1021/acs.jafc.6c14351",
+    "pmid": "43124202",
+    "abstract": "Pea protein isolate (PPI) exhibits pronounced beany off-odor and a limited capacity to retain volatile meaty aroma compounds in plant-based meat analogues. Using 1-hexanethiol (HT) and its disulfides MHDS and DHDS as model sulfur-containing compounds (SFCs), this study systematically investigated their binding to PPI and off-odor-masking potential. HS-SPME-GC-MS showed concentration-dependent binding with an affinity order of DHDS > MHDS > HT. Spectroscopic and thermodynamic analyses identified hydrophobic interactions as the dominant driving force (ΔH > 0, ΔS > 0). DSC/AFM and molecular simulations showed that DHDS formed the most stable complex in a shared hydrophobic pocket and most enhanced protein aggregation and thermal stability. Electronic nose and EEG analyses confirmed that HT, MHDS, and DHDS masked the composite beany off-odor at the sensory, volatile, and central olfactory levels. These findings provide a molecular basis for flavor regulation in plant-based meat products.",
+    "species_latin": "Pisum sativum",
+    "species_en": "Pea",
+    "species_zh": "豌豆",
+    "takeaway": "豌豆分离蛋白与三种含硫化合物结合亲和力为DHDS>MHDS>HT，疏水作用主导，可掩盖豆腥味。",
+    "conclusion": "疏水相互作用是豌豆分离蛋白结合1-己硫醇及其二硫化物衍生物的主要驱动力，DHDS形成最稳定复合物并增强蛋白聚集与热稳定性；三种化合物在感官、挥发物和中枢嗅觉层面均能掩盖复合豆腥味，为植物基肉制品风味调控提供分子依据。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43110534",
     "title": "Biphenyl-tetrazole carbonyl scaffolds as disruptors of the Skp2-Cks1 protein-protein interaction: In silico screening and biochemical validation",
     "type": "paper",
@@ -950,6 +1246,32 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43103852",
+    "title": "Themes in sex chromosome drive and suppression in Drosophila and mice",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "Trends in genetics : TIG",
+    "authors": "Vedanayagam J, Ellis PJI.",
+    "publish_date": "2026-11-27",
+    "added_at": "2026-12-04",
+    "url": "https://europepmc.org/article/MED/43103852",
+    "doi": "10.1016/j.tig.2026.10.012",
+    "pmid": "43103852",
+    "abstract": "Biased transmission of alleles/chromosomes violates Mendelian segregation and is one of the most striking examples of intragenomic conflict. In both Drosophila and mice, sex chromosome drive thwarts equal segregation of sex chromosomes, often resulting in sex ratio distortion and/or sterility. Despite the vast evolutionary divergence between these taxa, sex chromosome drivers exhibit remarkable parallels. These include (i) recurrent emergence of multicopy drive loci, (ii) signatures of rapid evolutionary divergence in drivers, and (iii) the evolution of suppression. In this review, we synthesize the current understanding of sex chromosome drive and its suppression strategies in Drosophila and mice. By contrasting the drivers that orchestrate conflicts in these taxa, we uncover conserved themes and unique strategies in the evolution and suppression of sex chromosome drive.",
+    "species_latin": "Drosophila melanogaster; Mus musculus",
+    "species_en": "fruit fly; mouse",
+    "species_zh": "黑腹果蝇；小鼠",
+    "takeaway": "综述果蝇与小鼠性染色体驱动及抑制机制，揭示多拷贝驱动位点反复出现、快速演化与抑制进化的共性。",
+    "conclusion": "果蝇和小鼠虽进化分歧巨大，其性染色体驱动均表现为多拷贝驱动位点的反复出现、驱动因子的快速演化以及抑制机制的进化，导致性别比例扭曲或不育；比较两类群揭示了基因组内冲突中保守与独特的演化策略。",
+    "keywords": [
+      "昆虫性别决定演化机制"
+    ],
+    "via": "EuropePMC",
     "llm_enhanced": true
   },
   {
@@ -1878,6 +2200,58 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43125289",
+    "title": "RNAi-Mediated Knockdown of CYP3A4 Enhances the Susceptibility of Aleuroglyphus ovatus to Peppermint Essential Oil",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of agricultural and food chemistry",
+    "authors": "Ai H, Wang X, Hu Y, Li Z, Xu M, Jiang L, Liao Z, Liu H, Xin T, Xia B, Zou Z.",
+    "publish_date": "2026-11-24",
+    "added_at": "2026-12-04",
+    "url": "https://europepmc.org/article/MED/43125289",
+    "doi": "10.1021/acs.jafc.6c13079",
+    "pmid": "43125289",
+    "abstract": "Aleuroglyphus ovatus is a major stored-product mite that threatens food security and human health, highlighting the need for effective, safer, and environmentally friendly alternatives to conventional chemical acaricides. This study evaluated seven plant essential oils for fumigant activity against adult mites and investigated AoCYP3A4-mediated tolerance to peppermint essential oil (PEO). PEO exhibited dose-dependent acaricidal activity and induced AoCYP3A4 expression approximately 2.3-fold, the strongest response among the tested P450 genes. PEO also elicited the greatest AoCYP3A4 induction among the seven oils. RNA interference (RNAi) reduced AoCYP3A4 transcript levels by 49.09%. Compared with dsGFP controls, knockdown significantly increased mortality from 10.42% to 34.96% without PEO and from 34.15% to 74.05% upon PEO exposure. PEO increased total P450 activity 5.7-fold, whereas AoCYP3A4 knockdown significantly attenuated this induction. These findings implicate AoCYP3A4 in basal survival and PEO tolerance, supporting its potential as an RNAi target for enhancing botanical acaricide efficacy against stored-product mites.",
+    "species_latin": "Aleuroglyphus ovatus",
+    "species_en": "mold mite",
+    "species_zh": "椭圆食粉螨",
+    "takeaway": "RNAi沉默AoCYP3A4使椭圆食粉螨对薄荷精油敏感性显著提高，死亡率由34.15%升至74.05%",
+    "conclusion": "AoCYP3A4参与椭圆食粉螨的基础生存与薄荷精油耐受，沉默该基因可显著削弱PEO诱导的P450活性并提高杀螨效果，提示其可作为RNAi靶标以增强植物源杀螨剂效力",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43125250",
+    "title": "Comprehensive Overview of GABA Channel Modulators as Insecticides",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of agricultural and food chemistry",
+    "authors": "Zhou J, Hu X, Du S.",
+    "publish_date": "2026-11-24",
+    "added_at": "2026-12-04",
+    "url": "https://europepmc.org/article/MED/43125250",
+    "doi": "10.1021/acs.jafc.6c14140",
+    "pmid": "43125250",
+    "abstract": "The increasing global population increases the requirement for food security. In parallel, the evolution of resistance in insect pests necessitates the development of novel insecticides. γ-Aminobutyric acid-gated chloride channels (GABA-Cl) serve as an important target for insecticide discovery, due to the distinct structural and functional differences between insect and mammalian GABA-Cl. Focusing on GABA-Cl as the target, this review summarizes the research progress of various GABA insecticides. The chemical structures, modes of action, and structure-activity relationships of these insecticides are described in detail. Meanwhile, this paper summarizes the structural-biological characteristics of GABA-Cl receptors and lists several representative resistance mechanisms to discuss strategies for resistance management. Finally, future research directions and strategies for GABA insecticides are proposed. The review will give a guide to the development of novel GABA insecticides with high activity, low resistance risk, and high selectivity.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述以昆虫GABA门控氯通道为靶标，梳理各类GABA杀虫剂的化学结构、作用方式与构效关系及抗性机制。",
+    "conclusion": "昆虫与哺乳动物GABA-Cl存在结构与功能差异，使其成为高选择性杀虫剂靶标；文章归纳该类杀虫剂构效关系与代表性抗性机制，并提出抗性治理及新型高效、低抗性风险、高选择性GABA杀虫剂的研发方向。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43095301",
     "title": "Toxicity-Weighted Pesticide Exposure in County-Level Cancer Models: Endpoint Matching, Spatial Dependence, and Geographic Validation",
     "type": "paper",
@@ -2320,6 +2694,32 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43115123",
+    "title": "The genome sequence of the Olive-shaded Bird-dropping Moth, &lt;i&gt;Tarachidia candefacta&lt;/i&gt; (Hübner, 1831) (Lepidoptera: Noctuidae)",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "Wellcome open research",
+    "authors": "Dincă V, Arumugaperumal A, Schmitz D, Wright CJ, Meier JI, Blaxter ML, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Project Psyche Community.",
+    "publish_date": "2026-11-23",
+    "added_at": "2026-12-04",
+    "url": "https://europepmc.org/article/MED/43115123",
+    "doi": "10.12688/wellcomeopenres.28496.1",
+    "pmid": "43115123",
+    "abstract": "We present a genome assembly from a male specimen of Tarachidia candefacta (Olive-shaded Bird-dropping Moth; Arthropoda; Insecta; Lepidoptera; Noctuidae). The assembly contains two haplotypes with total lengths of 412.33 megabases and 413.10 megabases. Most of the haplotype 1 assembly (99.93%) was scaffolded into 31 chromosomal pseudomolecules, including the Z sex chromosome. Haplotype 2 was assembled to scaffold level. The mitochondrial genome has also been assembled, with a length of 15.9 kilobases. This work is part of Project Psyche, a collaborative programme generating genomes for European butterflies and moths.",
+    "species_latin": "Tarachidia candefacta",
+    "species_en": "Olive-shaded Bird-dropping Moth",
+    "species_zh": "橄榄灰鸟粪蛾",
+    "takeaway": "首次公布橄榄灰鸟粪蛾雄性的双单倍型基因组组装，含31条染色体与线粒体基因组。",
+    "conclusion": "该研究完成Tarachidia candefacta雄性个体的基因组组装，两个单倍型总长约412.33和413.10兆碱基，单倍型1的99.93%序列锚定到31条染色体假分子（含Z性染色体），单倍型2仅达scaffold水平，另组装出15.9千碱基的线粒体基因组；成果属于Project Psyche计划，为欧洲蝶蛾基因组资源增添数据。",
+    "keywords": [
+      "昆虫性别决定演化机制"
+    ],
+    "via": "EuropePMC",
     "llm_enhanced": true
   },
   {
