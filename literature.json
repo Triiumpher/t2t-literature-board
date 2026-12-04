@@ -29,6 +29,61 @@
     "llm_enhanced": true
   },
   {
+    "id": "news-20261204-c45d7d4068",
+    "title": "Critical review finds pesticide detection alone cannot confirm postmortem poisoning",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Bioengineer.org",
+    "authors": "",
+    "publish_date": "2026-12-04",
+    "added_at": "2026-12-04",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPODh5SjA2M01zMFhDbFJHXzNDM2NPVGdHVDhfVDdtMXZpaC1SYkRmTFV0U2ZGLTBSRFd6QlNwTllicTV1ZTJZYWVfMlV2bWZoeGUwcktYOC0yRVc3RlI2eVpRWG5RSnQ0ODZkTUhSX3pTTklCTHRJNHhMcUhfMXg4b2laU1BWWnhja09xRW5ydk5qS1lUQjdVT1ZHbGtrZzJKbUZFdnYzX3lEaGxJ?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述指出仅靠农药检测无法确认死后中毒，需结合其他证据综合判断。",
+    "conclusion": "该评论强调，死后样本中检出农药并不足以证明中毒是死亡原因，需结合毒代动力学、样本来源与死后变化等因素综合评估，以避免误判。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43132742",
+    "title": "P-glycoprotein contributes to emamectin benzoate resistance in Spodoptera frugiperda",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Bulletin of entomological research",
+    "authors": "Wu Y, Yu Y, Fu H, Zeng L, Wang Q, Liu J, Li J, Luo X, Wang X, Xia B, Zou Z.",
+    "publish_date": "2026-12-04",
+    "added_at": "2026-12-04",
+    "url": "https://europepmc.org/article/MED/43132742",
+    "doi": "10.1017/s0007485326101503",
+    "pmid": "43132742",
+    "abstract": "The fall armyworm (FAW), Spodoptera frugiperda (Lepidoptera: Noctuidae), is a globally invasive pest causing severe agricultural losses. Emamectin benzoate (EB), a primary insecticide for FAW control, faces escalating resistance, yet the role of ATP-binding cassette (ABC) transporters like P-glycoprotein (Pgp) remains understudied. This study explored the involvement of SfPgp in EB resistance and characterised differences in SfPgp expression among the field populations sampled. Full-length SfPgp cDNA was cloned and phylogenetically characterised, revealing high conservation with lepidopteran orthologs. SfPgp overexpression (up to 6.42 times) in field populations was demonstrated by RT-qPCR, showing a general tendency that requires cautious interpretation with respect to EB resistance levels. Sublethal exposure (LC30) induced 5.5 times SfPgp upregulation by 48 h, indicating transcriptional activation at sublethal doses. RNA interference (RNAi)-mediated silencing of SfPgp led to an 80% reduction in transcript levels and a relative 49.42% elevation in larval mortality under LC30 EB treatment, with an absolute mortality increase of 16.9 percentage points. These results suggest SfPgp as a potential diagnostic biomarker and propose RNAi-based countermeasures targeting field-evolved resistance mechanisms in agricultural pest management. This work provides actionable insights for precision pest management in FAW-invaded regions.",
+    "species_latin": "Spodoptera frugiperda",
+    "species_en": "fall armyworm",
+    "species_zh": "草地贪夜蛾",
+    "takeaway": "草地贪夜蛾田间种群SfPgp表达升高，沉默该基因可显著提高甲维盐处理下的幼虫死亡率。",
+    "conclusion": "SfPgp在草地贪夜蛾甲维盐抗性中起作用：田间种群存在SfPgp过表达，亚致死剂量可诱导其转录上调，RNAi沉默SfPgp后LC30甲维盐处理下幼虫死亡率相对提高49.42%。SfPgp可作为抗性诊断标志，并提示以RNAi靶向该转运蛋白的精准害虫治理策略。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261203-7fc364fe9c",
     "title": "The first near-complete telomere-to-telomere genome of Atlantic salmon (Salmo salar) provides insights for genetic diversity",
     "type": "news",
@@ -82,6 +137,84 @@
       "新型杀虫剂"
     ],
     "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43132868",
+    "title": "A T2T-CHM13 recombination map and globally diverse haplotype reference panel improve phasing and imputation",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Nature genetics",
+    "authors": "Lalli JL, Bortvin AN, McCoy RC, Werling DM.",
+    "publish_date": "2026-12-03",
+    "added_at": "2026-12-04",
+    "url": "https://europepmc.org/article/MED/43132868",
+    "doi": "10.1038/s41588-026-02860-z",
+    "pmid": "43132868",
+    "abstract": "The T2T-CHM13 complete human reference genome contains ~200 megabases of previously unresolved sequence, improving read mapping and variant calling compared with GRCh38. However, the benefits of T2T-CHM13 for phasing and imputation remain unclear. Here we present a reference T2T-CHM13 recombination map and phased haplotype panel derived from 3,202 samples from the 1000 Genomes Project (1KGP). Using published long-read-based assemblies as ground truth, we compared our T2T-CHM13 panel with the previously released GRCh38 1KGP panel. We found that alignment to T2T-CHM13 reduced genotyping errors by 38% and phasing switch errors by 16%, with the most pronounced improvements on thes X chromosome and at loci flanking disease-associated copy number variants. For downsampled genomes from the Simons Genome Diversity Project, SNP imputation accuracy increased by 6.3% when using the T2T-CHM13 panel versus the GRCh38 1KGP panel. Our study demonstrates that T2T-CHM13-derived resources improve statistical phasing and imputation for samples from diverse human populations.",
+    "species_latin": "Homo sapiens",
+    "species_en": "Human",
+    "species_zh": "智人",
+    "takeaway": "基于T2T-CHM13构建重组图谱与单倍型面板，显著降低基因分型与定相错误并提升SNP填补精度",
+    "conclusion": "利用1000基因组计划3202份样本构建T2T-CHM13重组图谱和定相单倍型参考面板，与GRCh38面板相比，比对至T2T-CHM13使基因分型错误减少38%、定相切换错误减少16%，X染色体及疾病相关拷贝数变异侧翼区域改善最明显；对Simons基因组多样性计划样本，SNP填补准确率提升6.3%，表明T2T-CHM13资源可改善多人群统计定相与填补。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "OpenAlex;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43131207",
+    "title": "Limited ovarian colonization and failed vertical transmission of Wolbachia wFur in naturally uninfected Ostrinia furnacalis following artificial transinfection",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "PloS one",
+    "authors": "Gazali A, Owashi Y, Watanabe K, Sugimoto TN, Kobayashi I, Kageyama D.",
+    "publish_date": "2026-12-03",
+    "added_at": "2026-12-04",
+    "url": "https://europepmc.org/article/MED/43131207",
+    "doi": "10.1371/journal.pone.0363889",
+    "pmid": "43131207",
+    "abstract": "Wolbachia, an intracellular α-proteobacterium that infects a wide range of insects, has attracted considerable attention for its ability to manipulate host reproduction in diverse ways. Although artificial transfer of Wolbachia between different hosts provides a powerful approach for dissecting these mechanisms, infection is not always successfully established in new hosts. Here, we conducted an intraspecific transfer experiment by injecting the cultured Wolbachia strain wFur, originally isolated from the moth Ostrinia furnacalis, into larvae of an uninfected O. furnacalis line. In somatic tissues, wFur was undetectable at day 0 and day 2 after molting to fifth-instar, but became detectable by day 4 and day 6 and persisted into adulthood. In adult somatic tissues, most individuals showed low wFur densities, whereas some exhibited densities are comparable to those in naturally infected individuals. By contrast, wFur was not detected in the ovaries of fifth-instar larvae and was detected only at low levels in adult ovaries. Although wFur appear to increase over time in somatic tissue, its densities in ovaries remained substantially lower than those observed in naturally infected individuals, indicating insufficient ovarian tissue density. Consistent with this pattern, wFur was not detected in the subsequent generation, demonstrating a failure of vertical transmission. In naturally infected O. furnacalis, wFur densities during the fifth-instar larval stage were markedly higher in ovary than in somatic tissues, with clear evidence of proliferation in the ovaries but not in the somatic tissues. Together, these results suggest the presence of an uncharacterized mechanism that restricts Wolbachia invasion or proliferation in the ovaries while permitting its establishment in somatic tissues.",
+    "species_latin": "Ostrinia furnacalis",
+    "species_en": "Asian corn borer",
+    "species_zh": "亚洲玉米螟",
+    "takeaway": "将wFur注入未感染玉米螟幼虫后，体细胞可检出并维持该菌，但卵巢定殖不足且不能经卵传给下一代。",
+    "conclusion": "wFur在玉米螟体细胞中能够建立并持续感染，但在卵巢中定殖水平极低，导致垂直传播失败；自然感染个体卵巢内该菌明显增殖，提示宿主存在限制Wolbachia侵入或增殖于卵巢的未知机制。",
+    "keywords": [
+      "昆虫性别决定演化机制"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43132181",
+    "title": "Phenotypic Pyrethroid Resistance and Sequence-Based Detection of the VGSC F1534C Substitution in Aedes aegypti from Bandar Abbas, Iran",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Acta tropica",
+    "authors": "Dehkordi AS, Moshavernia S, Han Q, Dabaghmanesh S, Abadi YS, Soleimani-Ahmadi M, Paksa A.",
+    "publish_date": "2026-12-03",
+    "added_at": "2026-12-04",
+    "url": "https://europepmc.org/article/MED/43132181",
+    "doi": "10.1016/j.actatropica.2026.108438",
+    "pmid": "43132181",
+    "abstract": "The recent establishment of Aedes aegypti in southern Iran has raised concerns regarding arbovirus transmission and the effectiveness of insecticide-based vector control. This study characterized phenotypic responses to three pyrethroid insecticides and examined resistance-associated sequence variation within the voltage-gated sodium channel (VGSC) domain IIIS6 region, with particular emphasis on F1534C, in an Ae. aegypti population from Bandar Abbas, Iran. Eggs were collected using ovitraps from 11 urban localities between May and September 2025. Non-blood-fed female mosquitoes aged 3-5 days were evaluated using tube bioassays based on WHO procedures with insecticide-impregnated papers containing permethrin (0.75%), deltamethrin (0.05%), and lambda-cyhalothrin (0.05%). Individual phenotyped mosquitoes selected for molecular analysis underwent PCR amplification of a 635-bp VGSC domain IIIS6 fragment followed by bidirectional Sanger sequencing. Specimen identity and individual bioassay outcome were maintained throughout the molecular workflow, allowing each retained molecular observation to be linked to the corresponding mosquito phenotype. Mortality rates were 33%, 55%, and 64% following exposure to permethrin, deltamethrin, and lambda-cyhalothrin, respectively, providing strong phenotypic evidence of reduced pyrethroid susceptibility at the test concentrations used. Chromatograms with mixed, ambiguous, or otherwise unresolved nucleotide signals at codon 1534 were excluded from quantitative analysis and were not classified according to the dominant nucleotide peak. The final analytical dataset comprised 168 specimens with unambiguous codon 1534 consensus sequence calls, including 126 C1534 calls (75.0%) and 42 F1534 calls (25.0%). Because direct Sanger sequencing did not permit reliable resolution of diploid FF, FC, and CC genotypes, these observations were treated as specimen-level consensus sequence calls rather than conventional genotypes or allele counts. T1520I and F1534L were not detected among evaluable sequences, whereas V410L, S989P, and V1016G/I were outside the amplified region and were not assessed. The study therefore provides individually linked phenotypic and sequence-based molecular information for the retained specimens while avoiding genotype-specific or causal inference that cannot be supported without definitive heterozygote resolution.",
+    "species_latin": "Aedes aegypti",
+    "species_en": "Yellow fever mosquito",
+    "species_zh": "埃及伊蚊",
+    "takeaway": "伊朗阿巴斯港埃及伊蚊对三种拟除虫菊酯死亡率33%-64%，VGSC 1534位点以C为主(75%)。",
+    "conclusion": "该种群对苄氯菊酯、溴氰菊酯和高效氯氟氰菊酯均表现敏感性下降，提示表型抗性；个体关联测序显示VGSC 1534位点C共识序列占75%，但Sanger测序无法可靠区分FF/FC/CC基因型，故仅作样本级序列判定，未检出T1520I与F1534L。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
@@ -162,7 +295,7 @@
     "keywords": [
       "T2T 端粒到端粒基因组"
     ],
-    "via": "EuropePMC;PubMed",
+    "via": "EuropePMC;OpenAlex;PubMed",
     "llm_enhanced": true
   },
   {
@@ -241,6 +374,58 @@
       "新型杀虫剂"
     ],
     "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "doi-10.1093/hr/uhag508",
+    "title": "A telomere-to-telomere genome assembly of Glehnia littoralis integrated with multi-omics analyses provides insights into coastal adaptation, coumarin biosynthesis, and jasmonate regulation",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Horticulture Research",
+    "authors": "Yuwen Li, Ran Du, Haidong Chen, Meifeng Su, Peiran Yu, Liwen Wu, Yujuan Pang, Lixia Li, Yu-Lan Peng, Jianbin Yan, Fuhua Bian",
+    "publish_date": "2026-12-02",
+    "added_at": "2026-12-04",
+    "url": "https://doi.org/10.1093/hr/uhag508",
+    "doi": "10.1093/hr/uhag508",
+    "pmid": "",
+    "abstract": "Glehnia littoralis, an endangered plant with ecological and pharmacological significance, is predominantly distributed along the seashores and accumulates multiple bioactive ingredients with coumarins as the signature components. However, the mechanism of coastal adaptation, coumarin biosynthesis and regulation is largely unknown. To address this, a telomere-to-telomere genome assembly of G. littoralis integrated with multi-omics analyses were conducted. This study reported a gap-free genome assembly of G. littoralis, revealing that gene expansion and duplication were strongly associated with stress response and phenylpropanoid biosynthesis. The majority of bioactive ingredients including coumarins and flavonoids were abundant in aerial organs, particularly in seeds. We predict the coumarin biosynthetic pathway and transcriptional regulatory networks in G. littoralis. Notably, a linear furanocoumarin biosynthetic gene cluster consisting of GlC2’H1/2/3 and GlPT3b/3c was identified, yet the cyclase GlDC3 contributes to linear furanocoumarins biosynthesis independently of this cluster. Furthermore, Exogenous MeJA activated the expression of genes involved in linear furanocoumarin (GlC2’H1/2/3, GlPT3b/3c, GlDC3 etc.) and jasmonate (GlLOXs, GlAOS, GlAOCs, and GlJAR1) biosynthesis, accompanied by elevated accumulation of demethylsuberosin, psoralen, bergapten, xanthotoxin, isopimpinellin, JA and JA-Ile. The bHLH transcription factors were associated with jasmonate and coumarin biosynthesis, among which GlMYC2a was identified to activate GlPT3c promoter activity and upregulate its transcription. Moreover, MeJA induced key genes responsible for reactive oxygen species scavenging and stress tolerance. Collectively, our findings elucidate the genetic basis of coumarin biosynthesis and stress adaptation in G. littoralis, providing candidate genes for molecular breeding and advancing our understanding of genome evolution and ecological adaptability within the Apiaceae.",
+    "species_latin": "Glehnia littoralis",
+    "species_en": "Glehnia",
+    "species_zh": "珊瑚菜",
+    "takeaway": "研究完成珊瑚菜端粒到端粒无间隙基因组，结合多组学揭示香豆素合成与茉莉酸调控机制",
+    "conclusion": "该研究获得珊瑚菜无间隙基因组，发现基因扩张与重复同胁迫响应和苯丙烷合成相关，预测了香豆素合成通路及调控网络，鉴定出含GlC2'H1/2/3与GlPT3b/3c的线性呋喃香豆素基因簇，且GlDC3独立于该簇发挥作用；外源MeJA可激活香豆素与茉莉酸合成基因并提升相关代谢物积累，bHLH因子GlMYC2a直接激活GlPT3c，为分子育种与伞形科生态适应性研究提供依据",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "OpenAlex",
+    "llm_enhanced": true
+  },
+  {
+    "id": "doi-10.1093/hr/uhag518",
+    "title": "Structural variation in Solanaceae pangenomics: from trait discovery to breeding and pan-metabolome prospects",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Horticulture Research",
+    "authors": "Sana Ullah, Javaria Tabusum, Asad Riaz, 守创 王, Farah Kanwal, Jie Yang",
+    "publish_date": "2026-12-02",
+    "added_at": "2026-12-04",
+    "url": "https://doi.org/10.1093/hr/uhag518",
+    "doi": "10.1093/hr/uhag518",
+    "pmid": "",
+    "abstract": "Whole-genome reference sequences underpin crop genetics. Yet a single linear genome suffers from reference bias, systematically overlooking the structural variation (SV) that underlies many agronomic traits. Pangenomes can reduce this bias. Graph and telomere-to-telomere (T2T) super-pangenomes provide more complete references with reduced reference bias, and here we use SV as a connecting thread to review their impact on three Solanaceae horticultural crops: tomato, potato, and pepper. Complementary advances in gene-content discovery, graph representation, and assembly completeness have expanded SV catalogues. These advances have exposed the signatures of domestication and the largely untapped diversity of crop wild relatives, surfaced new candidate genes for fruit quality, yield, and disease resistance, and recovered missing heritability, raising the estimated heritability of molecular traits in tomato by 24%. These resources are beginning to translate into practice, through SV-aware markers, genomic selection, and pangenome-guided variety design, including the transition of potato breeding toward a diploid hybrid system. Realizing their full potential will require advances in annotation, standardized and interoperable pipelines, and machine-learning tools for SV interpretation, and we outline a prospective framework integrating standardized metabolomics with pangenome-resolved structural variation. Graph and T2T super-pangenomes represent the most complete genome references currently available for capturing the structural basis of agronomic traits and accelerating horticultural crop improvement.",
+    "species_latin": "Solanum lycopersicum, Solanum tuberosum, Capsicum annuum",
+    "species_en": "tomato, potato, pepper",
+    "species_zh": "番茄、马铃薯、辣椒",
+    "takeaway": "综述茄科泛基因组结构变异研究，指出图泛基因组与T2T超级泛基因组可降低参考偏差并助力育种。",
+    "conclusion": "图泛基因组和T2T超级泛基因组是目前最完整的基因组参考，能更全面捕获农艺性状的结构变异基础；其应用已揭示驯化印记、挖掘野生近缘种多样性、发现果实品质、产量和抗病新候选基因，并使番茄分子性状遗传力估计提高24%，正通过SV标记、基因组选择和泛基因组指导设计走向实践，未来需完善注释、标准化流程与机器学习工具，并整合标准化代谢组学。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "OpenAlex",
     "llm_enhanced": true
   },
   {
