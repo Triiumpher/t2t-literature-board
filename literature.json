@@ -81,6 +81,58 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43139218",
+    "title": "Off-target pesticide contamination at public sites used by children across Swiss agricultural landscapes: Spatial patterns and landscape associations",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Environmental pollution (Barking, Essex : 1987)",
+    "authors": "Linhart C, Romanotto A, Hertoge K, Clausing P, Laubscher B, Mitchell EAD.",
+    "publish_date": "2026-12-04",
+    "added_at": "2026-12-05",
+    "url": "https://europepmc.org/article/MED/43139218",
+    "doi": "10.1016/j.envpol.2026.129688",
+    "pmid": "43139218",
+    "abstract": "Pesticide residues have been detected at public sites in agricultural areas, while their spatial determinants and toxicological context remain poorly characterized. We assessed off-target contamination during 2022-2024 at 114 sites across four Swiss agricultural regions, including 92 child-relevant public sites. Mixed wild vegetation served as an integrative sentinel matrix and was screened for 764 analytical parameters using gas and liquid chromatography-tandem mass spectrometry (GC-MS/MS and LC-MS/MS). Fifty-four substances were detected, including 51 at child-relevant sites. Contamination occurred at least once at 79.7% of lowland sites and even at 38.5% in the alpine reference region. The vineyard-dominated region had the greatest residue richness and summed residue concentration, with multiple residues detected at 93.8% of sites versus 7.7% in the alpine region. Repeated-measures source-context models linked pesticide detection, residue richness, and summed residue concentration to agricultural proximity and landscape structure. Lower pesticide burdens were associated with greater distances from vineyards and agricultural fields and with greater cover of trees and hedges. Complete barriers were associated with lower detection probability and richness, whereas orchard cover was associated with higher richness and concentrations. Using the highest Swiss maximum residue level (MRL) across six leafy commodities as a permissive concentration benchmark, exceedances were identified for 19 substances, affecting 37.0% of child-relevant sites. Hypothetical dietary screening (10-kg child, 240 g/day) identified 20 acceptable daily intake (ADI) and five acute reference dose (ARfD) exceedance detections, predominantly involving folpet. These screening comparisons contextualize measured concentrations without implying regulatory non-compliance, dietary exposure, or health risk. Repeated monitoring and spatial modelling identified contamination hotspots and landscape features associated with pesticide burden, highlighting vegetation as a sentinel for off-target contamination and informing monitoring and mitigation priorities.",
+    "species_latin": "Swiss maximum",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "瑞士农业区儿童活动公共场所植被检出54种农药残留，葡萄园邻近区污染最重，树篱与完整屏障可降低污染。",
+    "conclusion": "2022—2024年对瑞士四个农业区114个站点（含92个儿童相关公共场所）的混合野生植被监测显示，农药非靶标污染广泛存在，低地站点检出率达79.7%，葡萄园主导区残留种类与浓度最高；污染与距葡萄园和农田距离、景观结构相关，树木和树篱覆盖及完整屏障与较低污染负担相关。以最高MRL及假设膳食筛查为参照，部分物质超标，但作者强调这仅用于浓度背景化，不代表违规或健康风险。植被可作为非靶标污染哨兵，为监测与缓解提供依据。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43139187",
+    "title": "Electrocardiographic and metabolic effects of a commercial amitraz formulation in the amazonian fish Colossoma macropomum with complementary molecular modeling",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Comparative biochemistry and physiology. Toxicology & pharmacology : CBP",
+    "authors": "Cruz JN, Lins A, Eiró-Quirino L, Farias RAF, Bittencourt DR, da Silva Coutinho AP, de Almeida Cardoso E, Duarte LC, Guimarães LRS, de Freitas SHR, Hamoy M.",
+    "publish_date": "2026-12-04",
+    "added_at": "2026-12-05",
+    "url": "https://europepmc.org/article/MED/43139187",
+    "doi": "10.1016/j.cbpc.2026.110764",
+    "pmid": "43139187",
+    "abstract": "Pesticide contamination in aquatic ecosystems represents a growing ecotoxicological concern, particularly for native species of ecological and economic relevance. Amitraz, a formamidine acaricide widely used in veterinary and agricultural practices, acts as an α₂-adrenergic agonist and may trigger cardiovascular and metabolic disturbances in non-target aquatic organisms. This study evaluated the acute effects of a commercial Amitraz formulation (Triatox®) on electrocardiographic and glycemic parameters in juvenile Colossoma macropomum, integrating molecular docking, molecular dynamics simulations, and MM-GBSA calculations to investigate the active ingredient's predicted interactions with the human α₂A-adrenergic receptor. Fifty-four juvenile tambaqui (20-22 g) were exposed by immersion bath to two concentration-time protocols: 5000 and 10,000 μg·L-1 for 5 min, and 500 and 1000 μg·L-1 for 30 min. Electrocardiographic recordings, heart rate, QRS amplitude, RR interval, PQ interval, QRS duration, ST interval, and blood glucose levels measured 30 min after exposure were analyzed. Amitraz exposure was associated with marked bradycardia, with heart rate reductions greater than 70% relative to controls. At the highest concentration, an ECG pattern compatible with atrioventricular block accompanied prolongation of PQ, QRS, and ST intervals and lower mean ECG spectral power. Exposure also promoted pronounced hyperglycemia, reaching 468.8 mg·dL-1 in the 30-min protocol. Because the protocols used different concentrations, an independent effect of exposure duration could not be established. Molecular analyses predicted structural and energetic compatibility of Amitraz with the human α₂A-adrenergic binding pocket, providing complementary molecular plausibility for an α₂-adrenergic interpretation of the observed cardiometabolic responses. These findings identify sublethal cardiometabolic effects associated with exposure to the commercial Amitraz formulation in C. macropomum. The contribution of coformulants could not be excluded because no matched formulation control was included.",
+    "species_latin": "Colossoma macropomum",
+    "species_en": "Tambaqui",
+    "species_zh": "大盖巨脂鲤（淡水白鲳）",
+    "takeaway": "商业双甲脒制剂使幼鱼心率骤降并出现高血糖，分子模拟提示其与α₂A肾上腺素受体结合。",
+    "conclusion": "双甲脒制剂暴露可致大盖巨脂鲤幼鱼严重心动过缓、房室传导阻滞样心电图改变及明显高血糖；分子对接与动力学模拟提示其与α₂A肾上腺素受体结合口袋相容，为α₂肾上腺素能机制提供佐证，但辅料作用不能排除。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261204-b61b6ae526",
     "title": "T2T-CHM13 reference panel lowers phasing and imputation errors in human genomes",
     "type": "news",
@@ -162,6 +214,32 @@
       "新型杀虫剂"
     ],
     "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43139034",
+    "title": "Pedigree T2T genomes reveal stability and epigenetic plasticity of human centromeres",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Cell",
+    "authors": "Dong S, Xing X, Cechova M, Loucks H, Vijayalingam S, Neilson A, Sentmanat M, Zhang L, Tufan T, Markovic C, Macias-Velasco JF, Seng C, Liu T, Dong Z, Miao B, Zhang W, Tomlinson C, Schmidt H, Shang R, Belter EA, Hu M, Li D, Fronick C, Fulton R, McNeill H, Shen M, Cui X, Stitziel NO, Miga KH, Wang T.",
+    "publish_date": "2026-12-03",
+    "added_at": "2026-12-05",
+    "url": "https://europepmc.org/article/MED/43139034",
+    "doi": "10.1016/j.cell.2026.11.010",
+    "pmid": "43139034",
+    "abstract": "Centromeres are essential for faithful chromosome segregation yet remain among the least characterized regions of the human genome because of their repetitive sequence architecture. Here, we integrate fully phased telomere-to-telomere diploid assemblies from a three-generation pedigree with long-read epigenomic profiling of matched peripheral blood mononuclear cells, induced pluripotent stem cells (iPSCs), and differentiated cell types to generate allele-resolved maps of centromere organization across inheritance, reprogramming, and differentiation. We show that centromeric dip regions (CDRs) maintain stable positions but undergo extensive epigenetic remodeling. Reprogramming markedly attenuates CDR hypomethylation, whereas differentiation restores CDR methylation architecture together with chromatin accessibility, nucleosome organization, and CENP-A occupancy. Centromeric remodeling is largely insulated from the X chromosome epigenetic state, and de novo variants detected in iPSC genomes are enriched in centromeric satellite DNA but depleted from functional centromere cores. Together, our study establishes a haplotype-resolved framework for investigating human centromere epigenome dynamics.",
+    "species_latin": "Homo sapiens",
+    "species_en": "human",
+    "species_zh": "人类",
+    "takeaway": "利用三代家系T2T二倍体基因组与长读长表观组，揭示人类着丝粒位置稳定但表观遗传可塑。",
+    "conclusion": "着丝粒二倍体区域位置在遗传、重编程和分化中保持稳定，但DNA甲基化等表观特征经历广泛重塑：重编程削弱低甲基化，分化则恢复甲基化、染色质可及性、核小体排布及CENP-A占据；该重塑基本不受X染色体表观状态影响，iPSC新发变异富集于卫星DNA而少见于功能核心，建立了单倍型分辨的着丝粒表观动态研究框架。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
