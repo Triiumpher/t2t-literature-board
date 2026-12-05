@@ -1,5 +1,86 @@
 [
   {
+    "id": "news-20261204-12a7d74417",
+    "title": "Four Rajshahi studies highlight pesticide, food and biodiversity risks",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "The Climate Watch",
+    "authors": "",
+    "publish_date": "2026-12-04",
+    "added_at": "2026-12-05",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdVh5YXVBNUVuNm1ZRGljYWtVd3VfeDZ0cDlacHlxMzhjMVRMSDZqd25nOTlVTFNQeXFjM0lFVS1GdlVZanVjMk0tczRLLU9jNnNGMmxONDFTVW1BMlpmWUtvX3kwWkhBRWlfaE91N2lfOThHNTZoS01udmQzMHdVZk4tTlN4cExPTGhSRzIyRlNUeVV6TmktSGtkc1h6X3c?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "四项拉杰沙希研究提示农药、食品与生物多样性风险",
+    "conclusion": "基于标题可谨慎推断，系列研究聚焦孟加拉国拉杰沙希地区，揭示农药使用、食品安全与生物多样性面临的风险及其关联，但缺乏摘要细节，具体机制与物种结论无法确定。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43138383",
+    "title": "A transcriptional control model for Doublesex-dependent sex differentiation in Nasonia wasps",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "PLoS genetics",
+    "authors": "Guerra F, Rougeot J, Verhulst EC.",
+    "publish_date": "2026-12-04",
+    "added_at": "2026-12-05",
+    "url": "https://europepmc.org/article/MED/43138383",
+    "doi": "10.1371/journal.pgen.1012397",
+    "pmid": "43138383",
+    "abstract": "The transcription factor Doublesex (DSX) orchestrates the sexual development of all insect species so far investigated. DSX affects Drosophila melanogaster male and female transcriptomes, yet how DSX regulates gene expression in other species is poorly understood. This knowledge gap has become more pressing with recent studies highlighting that the ancestral role of DSX was limited to masculinisation, a role that seems to be conserved in most insect orders. To advance our understanding of sexual development, we studied DSX-dependent transcriptomic regulation in the parasitoid wasp Nasonia vitripennis. First, we investigated sex-biased gene expression during the wasp's development, finding that more than three-quarters of its genes are sex-biased in at least one developmental stage. Next, we transiently knocked down dsx expression at several time points to infer its role in sex-specific transcriptome regulation, revealing thousands of affected genes in males and a more subtle effect in females. Finally, we performed an in vitro DNA-protein interaction assay to identify DSX binding sites on the genome and potential direct DSX target genes. By integrating these three datasets, we defined DSX's regulatory function for all genes in N. vitripennis, revealing that DSX acts mainly in males as either an activator or a repressor. These results provide a model for sexual differentiation of insect species in which DSX has a predominant masculinising function.",
+    "species_latin": "Nasonia vitripennis",
+    "species_en": "parasitoid wasp",
+    "species_zh": "丽蝇蛹集金小蜂",
+    "takeaway": "研究寄生蜂Nasonia vitripennis中DSX的转录调控，发现其主要在雄性中激活或抑制基因表达。",
+    "conclusion": "DSX在Nasonia vitripennis中主要于雄性发挥激活或抑制靶基因的作用，对雌性影响较弱；这支持了DSX祖先功能以雄性化为主的观点，并为以雄性化为主的昆虫性别分化提供了转录调控模型。",
+    "keywords": [
+      "昆虫性别决定演化机制"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43137801",
+    "title": "Histopathological, ultrastructural and antioxidant response dynamics of sub-lethal flubendiamide exposure on benthic freshwater sludge worm, Tubifex tubifex",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Ecotoxicology (London, England)",
+    "authors": "Roy T, Ghosh S, Bag S, Sadhu A, Nayak S, Paria DS, Chatterjee S, Saha NC, Pastorino P, Saha S.",
+    "publish_date": "2026-12-04",
+    "added_at": "2026-12-05",
+    "url": "https://europepmc.org/article/MED/43137801",
+    "doi": "10.1007/s10646-026-03197-3",
+    "pmid": "43137801",
+    "abstract": "Flubendiamide (FBD), a phthalic acid diamide insecticide widely used in agriculture, has the potential to adversely affect non-target aquatic organisms. The present study investigated the acute and sublethal toxicity of FBD in the freshwater oligochaete Tubifex tubifex, an important sediment-dwelling bioindicator species. Acute toxicity assays revealed a clear time-dependent increase in toxicity, with 24, 48, 72, and 96 h LC50 values of 62.063, 47.715, 34.428, and 28.169 mg/L, respectively. Survival analysis demonstrated significant dose- and time-dependent reductions in worm survival. Exposure also induced marked behavioural alterations, including hyperactivity, mucus secretion, wrinkling, reduced clumping tendency, and increased autotomy. Sublethal exposure to 10% and 20% of the 96 h LC50 significantly decreased total protein content and increased catalase, superoxide dismutase, glutathione S-transferase, and malondialdehyde levels, indicating oxidative stress and lipid peroxidation. Integrated biomarker response and correlation analyses confirmed a concentration-dependent stress response, identifying catalase and superoxide dismutase as particularly sensitive biomarkers. Molecular docking further suggested stable interactions of FBD with these antioxidant enzymes. Histological and ultrastructural analyses revealed pronounced tissue degeneration and surface damage in exposed worms. Overall, these findings demonstrate that FBD poses substantial ecotoxicological risk to T. tubifex and support the use of this species in freshwater toxicity assessment.",
+    "species_latin": "Tubifex tubifex",
+    "species_en": "sludge worm",
+    "species_zh": "淡水污泥蠕虫",
+    "takeaway": "氟苯虫酰胺对淡水污泥蠕虫具时间依赖性急性毒性，亚致死暴露引发氧化应激与组织损伤。",
+    "conclusion": "氟苯虫酰胺对Tubifex tubifex的96h LC50为28.169 mg/L，亚致死浓度降低蛋白含量、升高抗氧化酶与丙二醛水平，表明氧化应激和脂质过氧化；组织与超微结构损伤明显，提示该农药对沉积物栖息生物具显著生态毒理风险。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261204-b61b6ae526",
     "title": "T2T-CHM13 reference panel lowers phasing and imputation errors in human genomes",
     "type": "news",
@@ -80,7 +161,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -162,7 +243,7 @@
     "keywords": [
       "T2T 端粒到端粒基因组"
     ],
-    "via": "OpenAlex;PubMed",
+    "via": "EuropePMC;OpenAlex;PubMed",
     "llm_enhanced": true
   },
   {
@@ -214,7 +295,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -373,7 +454,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -575,6 +656,32 @@
       "超长读长",
       "人类基因组"
     ]
+  },
+  {
+    "id": "pmid-43136836",
+    "title": "Abstract Supplement: Basic Science and Pathogenesis",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "authors": "Erguder MF, Reyes-Dumeyer D, Piriz AL, Mejia DR, Medrano M, Lantigua RA, Dalgard CL, Mayeux R, Zody M, Vardarajan B.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-05",
+    "url": "https://europepmc.org/article/MED/43136836",
+    "doi": "10.1002/alz71965_005612",
+    "pmid": "43136836",
+    "abstract": "BACKGROUND: Structural variants (SVs) are increasingly implicated in Alzheimer's disease (AD) risk and progression, yet remain poorly characterized due to limitations of short-read sequencing (SRS) and incomplete reference genomes. While recent SV truth sets and population databases have improved benchmarking, they remain biased toward variants detectable with short reads and GRCh38-based analyses. Long-read sequencing (LRS), particularly when combined with telomere-to-telomere (T2T) reference genomes, offers the opportunity to uncover previously inaccessible AD-relevant SV. METHODS: We performed long-read sequencing (LRS) on 49 participants (51% AD patients) using Oxford Nanopore Technology. Basecalling was conducted with Dorado v0.8.3, followed by alignment to GRCh38 and the T2T-CHM13 reference. Structural variants were identified using CuteSV v2.1.1. All individuals also had 150 bp Illumina NovaSeq data with SVs called using short-read pipelines, enabling direct cross-platform comparisons. SVs were evaluated for concordance with short-read calls, overlap with public SV truth sets and population databases, and intersection with genes at established AD GWAS loci. RESULTS: At ∼30× coverage, LRS achieved a mean read length of 7.3 kb and an N50 of 11.8 kb. SRS identified 34,148 SVs, while long-read alignment detected 61,286 SVs on GRCh38 and 107,282 SVs on T2T-CHM13. Concordance between platforms was asymmetric: 64.3% of short-read SVs overlapped long-read calls, whereas only 37.8% of long-read SVs were detected by short reads on GRCh38, underscoring the discovery gap of SRS. A large fraction of LRS-identified SVs were absent from existing SV truth sets and population databases, particularly insertions and complex variants resolved only in the T2T reference. We identified 48 novel SVs overlapping genes at known AD GWAS loci, including SORL1, ABCA7, and APP, none of which were detected by SRS or represented in current truth-set resources. CONCLUSION: LRS, especially when paired with T2T reference genomes, reveals a substantial burden of novel SV at AD-relevant loci systematically missed by SRS and existing SV truth sets. These findings highlight the need for disease-focused long-read reference panels to capture AD-relevant genomic variation and improve downstream association, functional annotation, and imputation. Ongoing expansion to ∼400 long-read genomes will further refine SV discovery and enable population-scale analyses of SVs in Alzheimer's disease.",
+    "species_latin": "Homo sapiens",
+    "species_en": "Human",
+    "species_zh": "人类",
+    "takeaway": "用长读长测序结合T2T参考基因组，在AD相关基因位点发现短读长测序系统性漏检的新型结构变异。",
+    "conclusion": "长读长测序（尤其结合T2T-CHM13参考基因组）能揭示大量短读长测序和现有结构变异真值集遗漏的阿尔茨海默病相关位点结构变异，包括SORL1、ABCA7、APP等基因上的48个新变异，说明现有短读长流程严重低估了AD相关结构变异负荷，需采用长读长与完整参考基因组策略。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
   },
   {
     "id": "title-p1552determiningthecompatibilityofanovelinsecticidewiththech",
@@ -2401,6 +2508,35 @@
     "species_zh": "",
     "takeaway": "巴西释放携带沃尔巴克氏体的蚊子后，病毒感染病例下降68%。",
     "conclusion": "通过释放携带沃尔巴克氏体的蚊子进行生物防控，可显著降低巴西的病毒感染发生率，提示该策略在蚊媒疾病防控中具有应用潜力。",
+    "keywords": [
+      "昆虫性别决定演化机制",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261124-d0c25499a2",
+    "title": "Project Wolbachia: Aedes mosquito suppression strategy",
+    "type": "news",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "National Environment Agency (NEA) | Singapore",
+    "authors": "",
+    "publish_date": "2026-11-24",
+    "added_at": "2026-12-05",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNEU5X0hJRTdQZ0o5LTZjMkNjblFkTlRfUlo5TVVMaHBDSTBuMU5vSExucU4ya3RxbjNlTzBwMXB2RUkydUZRektwTWdNSWp0b0hwa2NUcTRNQWtuSkhXWUNNMzc4Y05Qbl9UalJ6b3dmbVg3Yk1Ud3pMRERRZ1hPLWQ3SEJqeW9UTW9HMkpn?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "Aedes",
+    "species_en": "Aedes mosquito",
+    "species_zh": "伊蚊",
+    "takeaway": "沃尔巴克氏体项目利用该共生菌抑制伊蚊种群，是蚊媒防控策略。",
+    "conclusion": "标题表明该研究聚焦“沃尔巴克氏体项目”，即以沃尔巴克氏体共生菌为手段的伊蚊抑制策略，属于蚊媒种群控制与疾病传播阻断方向；因无摘要，具体机制与效果无法确认。",
     "keywords": [
       "昆虫性别决定演化机制",
       "全球资讯",
@@ -16118,6 +16254,32 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43135749",
+    "title": "The tortured past and present of young polymorphic neo-sex chromosomes of the mountain pine beetle",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "Evolution letters",
+    "authors": "Lagunas-Robles G, Bentz BJ, Verma M, Vandygriff J, Hansen M, Simmonds T, Corpuz R, Kauwe A, Geib S, Bracewell RR.",
+    "publish_date": "2026-10-12",
+    "added_at": "2026-12-05",
+    "url": "https://europepmc.org/article/MED/43135749",
+    "doi": "10.1093/evlett/qrag040",
+    "pmid": "43135749",
+    "abstract": "Neo-sex chromosomes have proven powerful for studying the early stages of sex chromosome evolution and differentiation, yet if these dynamic processes could contribute to the emergence of new species remains unclear. The mountain pine beetle (Dendroctonus ponderosae), a major forest pest, is suspected of harboring neo-Y diversity that contributes to cryptic species boundaries. Here, we generated six chromosome-level assemblies (male and female from the three neo-Y populations) to examine the evolutionary processes contributing to differences between, and within, the neo-X and neo-Y chromosomes. Using comparative genomics approaches, we find the large sex chromosomes formed through sequential fusions with three large autosomes, with recombination cessation occurring between the neo-X and neo-Y at multiple distinct time points (~4.3 to ~8.6 MYA). Comparative analyses reveal that while the neo-X chromosomes remain largely collinear across populations, only ~65% of the highly rearranged neo-Y can be aligned to the neo-X. We find dramatic structural divergence between the three neo-Ys which likely contributes to the extensive degeneration despite only moderate accumulation of repeats. All populations retain a single pseudoautosomal region (PAR), though PAR size and gene content also vary due to neo-Y specific rearrangements. We document a pattern of rapid, ongoing, and variable gene loss across neo-Y chromosomes in the mountain pine beetle. Some genes undergoing degeneration are associated with early-stage reproductive isolation phenotypes previously characterized in crossing experiments. Together, these results highlight how rapid genome restructuring through chromosomal fusions and Y chromosome degeneration can occur at evolutionary time scales relevant to the evolution of new species.",
+    "species_latin": "Dendroctonus ponderosae",
+    "species_en": "mountain pine beetle",
+    "species_zh": "山松甲虫",
+    "takeaway": "山松甲虫新性染色体由三次融合形成，新Y高度重排且快速退化，或与物种形成相关。",
+    "conclusion": "山松甲虫的大性染色体由三条大常染色体依次融合而成，新X与新Y在约430万至860万年前多个时间点停止重组；新Y仅约65%可与新X比对，三个新Y群体间结构差异显著，虽重复序列积累不多却发生广泛退化，并保留一个假常染色体区但大小和基因内容各异。新Y上持续快速的基因丢失中，部分基因与早期生殖隔离表型相关，说明染色体融合与Y退化可在与物种形成相关的演化时间尺度上迅速发生。",
+    "keywords": [
+      "昆虫性别决定演化机制"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261012-e83f44ad06",
     "title": "Earn pesticide, education credits through new MSU Pesticide Safety Webinar Series",
     "type": "news",
@@ -29023,6 +29185,32 @@
       "协同进化",
       "PPI"
     ]
+  },
+  {
+    "id": "pmid-43135254",
+    "title": "Bombus terrestris complementary sex determiner (BtCSD) is a conserved hymenopteran sex determination region: evolution, breeding, and conservation implications",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "Evolution letters",
+    "authors": "Leung K, Becker F, Šima P, Kreskóci R, Geuverink E, Groot TVM, Pannebakker BA, van den Heuvel J.",
+    "publish_date": "2026-08-12",
+    "added_at": "2026-12-05",
+    "url": "https://europepmc.org/article/MED/43135254",
+    "doi": "10.1093/evlett/qrag034",
+    "pmid": "43135254",
+    "abstract": "All Hymenoptera (bees, sawflies, ants, and wasps) are haplodiploid. Haploid males develop from unfertilized eggs and diploid females from fertilized eggs. Many species also have single locus complementary sex determination (sl-CSD): hemizygosity of a CSD gene results in normal males and heterozygosity in normal females, but homozygosity typically yields sterile diploid males. Populations that lose CSD allelic diversity to below a critical level, increasingly produce detrimental diploid males. Emblematic of this problem are the bumblebees. Bumblebees are one of the fastest declining animal groups worldwide, with CSD diversity loss playing a likely role, especially in isolated populations. Presently utilized and potential future species in agriculture are also challenged by the production of diploid males. Population management of both requires exact knowledge of the CSD locus. Here, we report upon the genomic architecture of Bombus terrestris CSD, a bumblebee model that is also a major commercial pollinator. As CSD must be reciprocally homozygous in diploid males and heterozygous in diploid females, we whole-genome-sequenced these for four colonies. From this, we localized B. terrestris CSD (BtCSD) to Chromosome 2: a 26-kb region with a long noncoding RNA region (lncRNA) and a proximate hypervariable region. Comparative analyses indicated conservation of this region across infraorder Aculeata, including other bumblebees, mason bees, and ants. This supports a deep-rooted ancestral origin for BtCSD despite a lack of homology with con-familial honey bee csd and rapid evolutionary divergence of primary signals in insect sex determination cascades. Our analyses do not support the lncRNA region implicated as functional CSD because of inadequate variation to constitute distinct alleles. Rather, a downstream region is noted for its massive structural variation, suggestive of ability to support a heterozygosity-dependent mechanism, and candidate coding genes. We discuss how this identification of BtCSD has critical implications for hymenopteran evolution and bumblebee population management.",
+    "species_latin": "Bombus terrestris",
+    "species_en": "Buff-tailed bumblebee",
+    "species_zh": "欧洲熊蜂",
+    "takeaway": "全基因组测序将熊蜂CSD定位于2号染色体26kb区域，该区域在针尾部昆虫中保守。",
+    "conclusion": "研究把熊蜂的互补性别决定位点BtCSD定位到2号染色体一个约26kb的区域，并发现该区域在针尾部昆虫中高度保守，提示其起源古老；lncRNA区变异不足，难以构成不同等位基因，而下游结构变异丰富的区域更可能承载杂合依赖的性别决定机制。该发现对理解膜翅目性别决定演化及熊蜂种群管理具有重要意义。",
+    "keywords": [
+      "昆虫性别决定演化机制"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
   },
   {
     "id": "news-20260812-ebd80caa02",
