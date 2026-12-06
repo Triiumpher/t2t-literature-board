@@ -1,5 +1,35 @@
 [
   {
+    "id": "news-20261205-cc58006e74",
+    "title": "A telomere-to-telomere genome assembly and 99.8% complete genome annotation of Sparus aurata",
+    "type": "news",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Nature",
+    "authors": "",
+    "publish_date": "2026-12-05",
+    "added_at": "2026-12-06",
+    "url": "https://doi.org/10.1038/s41597-026-08862-0",
+    "doi": "10.1038/s41597-026-08862-0",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "Sparus aurata",
+    "species_en": "Gilthead seabream",
+    "species_zh": "金头鲷",
+    "takeaway": "研究完成金头鲷端粒到端粒基因组组装，并实现99.8%完整度的基因组注释。",
+    "conclusion": "该工作构建了金头鲷端粒到端粒无间隙基因组，并达到99.8%的注释完整度，为鲷科鱼类基因组学、比较基因组与育种研究提供高质量参考基因组资源。",
+    "keywords": [
+      "T2T 端粒到端粒基因组",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "doi",
+    "journal": "Scientific Data",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43137928",
     "title": "House Mouse Behavior and Population Dynamics Under Intensive Treatment in Two Apartment Buildings in New Jersey",
     "type": "paper",
