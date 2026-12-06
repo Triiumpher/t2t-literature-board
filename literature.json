@@ -1,5 +1,31 @@
 [
   {
+    "id": "pmid-43137928",
+    "title": "House Mouse Behavior and Population Dynamics Under Intensive Treatment in Two Apartment Buildings in New Jersey",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Integrative zoology",
+    "authors": "Pan X, Yu JJ, Wang C.",
+    "publish_date": "2026-12-04",
+    "added_at": "2026-12-06",
+    "url": "https://europepmc.org/article/MED/43137928",
+    "doi": "10.1111/1749-4877.70247",
+    "pmid": "43137928",
+    "abstract": "Many types of devices are available for monitoring and controlling the house mouse (Mus musculus), a very common urban pest in residential buildings. To understand the house mouse population dynamics under intensive control and the effectiveness of various control tools in residential buildings, we initially deployed 12 glue boards, 49 mouse snap traps, 13 mouse bait stations with rodenticides, and 15 multi-catch live mouse traps in common areas located on the first floor of two apartment buildings (A and B) located in Bayonne, New Jersey, USA. The existing pest control contractor also placed 10 glue boards, 43 snap traps, and 55 bait stations to control rodents. Trail cameras were placed near selected devices to monitor mouse activity and their interactions with various control devices. Traps and cameras were checked, reset, or replaced after 1, 2, 3, 4, and 8 weeks. Additional devices were deployed if mouse activity was detected in new areas during each visit. The number of captured or dead house mice declined 89% and 77% from Week 1 to Week 4 in Buildings A and B, respectively. When a multi-catch live mouse trap, mouse bait station, snap trap, and glue board were present simultaneously, house mice interacted significantly less with the glue board compared to the other three devices. When a mouse bait station, multi-catch trap, and snap trap were present simultaneously, the number of mouse-device interactions was mouse bait station > snap trap > multi-catch live mouse trap.",
+    "species_latin": "Mus musculus",
+    "species_en": "House mouse",
+    "species_zh": "小家鼠",
+    "takeaway": "在纽约两栋公寓楼高强度灭鼠下，小家鼠捕获量四周内下降77%–89%，且对粘鼠板互动最少。",
+    "conclusion": "强化布放多种器械可快速压低公寓楼小家鼠数量；小鼠对粘鼠板互动显著少于捕鼠笼、毒饵站和夹鼠板，同时存在时毒饵站互动最多、夹鼠板次之、多捕获活捕笼最少，提示器械组合与偏好影响防控效果。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261204-12a7d74417",
     "title": "Four Rajshahi studies highlight pesticide, food and biodiversity risks",
     "type": "news",
@@ -51,7 +77,7 @@
     "keywords": [
       "昆虫性别决定演化机制"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;OpenAlex;PubMed",
     "llm_enhanced": true
   },
   {
@@ -77,7 +103,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -103,7 +129,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -129,7 +155,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -239,7 +265,7 @@
     "keywords": [
       "T2T 端粒到端粒基因组"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -758,7 +784,7 @@
     "keywords": [
       "T2T 端粒到端粒基因组"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -29071,6 +29097,32 @@
       "生物农药",
       "工程菌"
     ]
+  },
+  {
+    "id": "pmid-42612289",
+    "title": "Integrated experimental and computational investigation of sophoridine derivatives reveals antitumor potential and Topo I-associated mechanisms",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "European journal of medicinal chemistry",
+    "authors": "Zhang YK, Tong JB, Zhang HY, Qin ZP, Tan CJ.",
+    "publish_date": "2026-08-15",
+    "added_at": "2026-12-06",
+    "url": "https://europepmc.org/article/MED/42612289",
+    "doi": "10.1016/j.ejmech.2026.119232",
+    "pmid": "42612289",
+    "abstract": "Sophoridine is a quinolizidine-type natural alkaloid with favorable structural modifiability and diverse biological activities. However, the pharmacological potential of sophoridine derivatives originally optimized for insecticidal activity remains largely unexplored. Here, a bioactivity repurposing strategy was applied to investigate the antitumor potential of these derivatives. Screening across multiple cancer cell models identified A549 cells as a sensitive model, and compounds 5 and 9 were selected as active candidates with IC50 values of 0.124 μM and 1.396 μM, respectively. Topo I-mediated DNA relaxation assays showed that both compounds interfered with the activity of the Topo I-DNA catalytic system in a concentration-dependent manner. Molecular docking, molecular dynamics simulations, and PMF analyses characterized their potential interactions within the Topo I-DNA complex. Preliminary in vivo evaluation suggested inhibitory effects on tumor growth accompanied by tumor tissue necrotic changes following treatment with compounds 5 and 9. Collectively, these findings highlight the antitumor potential of sophoridine derivatives and suggest that modulation of the Topo I-DNA system may represent one potential mechanism contributing to their biological effects, providing preliminary insights for the further development of sophoridine-based anticancer candidates.",
+    "species_latin": "Homo sapiens",
+    "species_en": "human non-small cell lung cancer cells",
+    "species_zh": "人非小细胞肺癌细胞",
+    "takeaway": "槐定碱衍生物经筛选在A549细胞中显示抗肿瘤活性，化合物5和9可能通过干扰Topo I-DNA系统发挥作用。",
+    "conclusion": "研究将原本针对杀虫活性优化的槐定碱衍生物重新用于抗肿瘤评价，发现化合物5和9对A549细胞敏感，IC50分别为0.124 μM和1.396 μM，二者以浓度依赖方式干扰Topo I介导的DNA松弛，分子对接与动力学模拟提示其作用于Topo I-DNA复合物，体内实验初步显示抑瘤及肿瘤坏死改变，提示调控Topo I-DNA系统可能是其抗肿瘤机制之一。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
   },
   {
     "id": "pmid-42612540",
