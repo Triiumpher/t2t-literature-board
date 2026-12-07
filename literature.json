@@ -33053,6 +33053,35 @@
     "llm_enhanced": true
   },
   {
+    "id": "news-20260427-6fbb1e6322",
+    "title": "S’pore man kills 25 mosquitoes in minutes amid Project Wolbachia rollout, says insect numbers up but ",
+    "type": "news",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "Must Share News",
+    "authors": "",
+    "publish_date": "2026-04-27",
+    "added_at": "2026-12-07",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lRFZSRmp3ZHRmV1ZjdXVXYUs3clNBUHhiU0EtTm5Ocm84LXJESHpZYWVtcmJsR3hBQWxpazU0bnhzXzNyZ3BZN3BHTGVDakpMSTNlUW1EYVdPWEJBM1RSNtIBZkFVX3lxTE9rUnAyN21waWx6dGZ1eVU4aXJHeEpNQ0VDR1NCRDIwdm9vS3VUak5fWHk3TUNocl9pQjl4WmdwbmVJWUJkeUxDcEpxQ2VuR0FXN3pLdUYwa2psd2t0eE1tTDZ5TWp2UQ?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "新加坡男子在沃尔巴克氏体项目推广期间数分钟内灭蚊25只，称蚊虫数量上升",
+    "conclusion": "标题仅报道个人灭蚊经历与沃尔巴克氏体项目推广背景下的蚊虫数量感知上升，未提供机制或科学数据，无法得出实质科学结论。",
+    "keywords": [
+      "昆虫性别决定演化机制",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-42689311",
     "title": "Telomere-to-telomere genome of Phoebe chekiangensis reveals that age-dependent CHG hypomethylation promotes floral transition via MADS-box gene activation",
     "type": "paper",
