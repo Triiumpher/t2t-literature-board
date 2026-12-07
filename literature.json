@@ -1,5 +1,87 @@
 [
   {
+    "id": "news-20261207-49673a1d7e",
+    "title": "A near telomere-to-telomere genome assembly of a male minipig ( Sus scrofa Guanzhuanghua pig)",
+    "type": "news",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Nature",
+    "authors": "",
+    "publish_date": "2026-12-07",
+    "added_at": "2026-12-07",
+    "url": "https://doi.org/10.1038/s41597-026-08980-9",
+    "doi": "10.1038/s41597-026-08980-9",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "Sus scrofa",
+    "species_en": "Guanzhuanghua pig",
+    "species_zh": "官庄花猪",
+    "takeaway": "研究完成雄性小型猪近端粒到端粒基因组组装，为猪基因组研究提供高质量参考。",
+    "conclusion": "该研究构建了雄性官庄花猪的近端粒到端粒基因组组装，获得高度完整、连续的基因组序列，有助于完善猪参考基因组、支撑遗传变异与性状研究。",
+    "keywords": [
+      "T2T 端粒到端粒基因组",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "doi",
+    "journal": "Scientific Data",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43143313",
+    "title": "Characterization of dense granule proteins linked to Neospora caninum fitness: from functional validation to interactome mapping",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Microbial pathogenesis",
+    "authors": "Aguillón Torres JD, Chern JH, Awoyinka RO, de Lima BL, Gonçalves APN, Sha J, Wohlschlegel J, Bradley PJ, Mineo TWP.",
+    "publish_date": "2026-12-05",
+    "added_at": "2026-12-07",
+    "url": "https://europepmc.org/article/MED/43143313",
+    "doi": "10.1016/j.micpath.2026.108955",
+    "pmid": "43143313",
+    "abstract": "Neospora caninum is an apicomplexan parasite closely related to Toxoplasma gondii. Like other apicomplexans, it relies on a specialized secretory machinery involving microneme (MIC), rhoptry (ROP), and dense granule (GRA) proteins to invade host cells and establish a replicative niche. GRAs are crucial for parasitophorous vacuole (PV) formation and facilitate diverse functions such as nutrient acquisition and host cell modulation; however, their roles in N. caninum remain poorly characterized. Here, we investigated the subcellular localization and functional roles of GRA48, GRA62, GRA83, GRA84, and the Neospora-specific protein NSG1 in parasite replication in vitro and infection dynamics in vivo. All five proteins were localized to the parasitophorous vacuole, while GRA84 was additionally detected in the host cell nucleus. Functional analyses revealed that GRA48, GRA62, GRA83, and GRA84 contribute to parasite replication in vitro and influence parasite burden during experimental infection in vivo, whereas NSG1 disruption did not produce comparable phenotypic alterations. To further investigate the molecular environment associated with GRA48, TurboID-based proximity labeling was performed, identifying host proteins associated with cellular organization, protein complex assembly, cytoskeletal dynamics, and cell adhesion-related pathways. Parasite proteomic analysis identified 182 enriched proteins, including 31 candidates classified as dense granule proteins based on the predicted subcellular localization of their orthologs in T. gondii. Among these, NCLIV_060220, here designated GRA89, was experimentally characterized as a dense granule protein. Together, these findings expand our understanding of GRA-mediated functions in N. caninum and highlight the potential of proximity proteomics to identify previously uncharacterized parasite proteins involved in host-parasite interactions.",
+    "species_latin": "Neospora caninum",
+    "species_en": "Neospora caninum",
+    "species_zh": "新孢子虫",
+    "takeaway": "研究新孢子虫五种致密颗粒蛋白，发现GRA48/62/83/84影响虫体复制与体内负荷，并用TurboID绘制互作图谱。",
+    "conclusion": "GRA48、GRA62、GRA83和GRA84定位于纳虫泡并促进体外复制及体内感染负荷，而NSG1缺失无明显表型；TurboID邻近标记揭示GRA48相关宿主蛋白涉及细胞组织、骨架与黏附通路，寄生虫蛋白组富集182个蛋白并鉴定GRA89为新致密颗粒蛋白，拓展了对新孢子虫GRA功能及宿主-寄生虫互作的认识。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43143031",
+    "title": "Sublethal effect of pyrethroid insecticides on parasitic ability of Encarsia formosa (Hymenoptera: Aphelinidae)",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Ecotoxicology and environmental safety",
+    "authors": "Wang W, An Y, Gao Y, Liu L, Cai B, Ding L, Gao Y, Zhang X, Chen A, Liu J, Yang S.",
+    "publish_date": "2026-12-05",
+    "added_at": "2026-12-07",
+    "url": "https://europepmc.org/article/MED/43143031",
+    "doi": "10.1016/j.ecoenv.2026.121151",
+    "pmid": "43143031",
+    "abstract": "Insecticide residues at sublethal concentrations in the environment can negatively affect the pest control effectiveness of natural enemies. This study aimed to scientifically evaluate the impacts of pyrethroid insecticides on the natural enemy Encarsia formosa in the integrated management of Bemisia tabaci by utilizing laboratory toxicity bioassays and modeling the parasitism functional response. The estimated LC 50 values of both insecticides were numerically higher for E. formosa than for B. tabaci, with STR values slightly > 1, suggesting they exhibit marginal numerical selective toxicity. However, safety factor analysis showed that bifenthrin posed a high risk and deltamethrin a moderate risk to E. formosa at recommended field concentrations. When exposed to various sublethal concentrations, the parasitism of E. formosa on B. tabaci nymphs followed a Holling type II functional response. Importantly, the instantaneous attack rate of E. formosa increased with increasing bifenthrin concentration, whereas under deltamethrin exposure it peaked at LC 25 and declined at LC 50 ; in contrast, parasitism efficiency and searching efficiency decreased with increasing insecticide concentration. At LC 5 , the maximum parasitism (N a max) of E. formosa was recorded at 52.632 for bifenthrin and 50.000 for deltamethrin, with corresponding parasitism efficiencies of 53.000 and 51.750. However, at LC 50 , N a max sharply decreased to 20.408 for bifenthrin and 22.727 for deltamethrin, and parasitism efficiency fell to 31.674 and 30.545, respectively. All these values at LC 50 were lower than those observed in the control group. These findings demonstrate that sublethal residual concentrations of both bifenthrin and deltamethrin hinder the parasitic performance of E. formosa, thereby posing potential risks to biological control efforts under laboratory conditions. Consequently, careful consideration and further field validation are recommended when incorporating these pyrethroids into integrated pest management (IPM) programs aimed at controlling B. tabaci.",
+    "species_latin": "Encarsia formosa",
+    "species_en": "whitefly parasitoid wasp",
+    "species_zh": "丽蚜小蜂",
+    "takeaway": "亚致死浓度联苯菊酯和溴氰菊酯会削弱丽蚜小蜂对烟粉虱若虫的寄生能力与搜寻效率。",
+    "conclusion": "两种菊酯类杀虫剂在亚致死浓度下均降低丽蚜小蜂的寄生量和寄生效率，且浓度越高抑制越强；尽管对丽蚜小蜂的LC50略高于烟粉虱、具边际选择性，但推荐田间浓度下联苯菊酯风险高、溴氰菊酯风险中等，提示将其纳入烟粉虱IPM需谨慎并开展田间验证。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261205-cc58006e74",
     "title": "A telomere-to-telomere genome assembly and 99.8% complete genome annotation of Sparus aurata",
     "type": "news",
