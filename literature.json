@@ -155,7 +155,36 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261207-68d7aad9f9",
+    "title": "Bengal tea exports to Europe fall 30%, industry seeks new pesticide approvals",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "The Statesman",
+    "authors": "",
+    "publish_date": "2026-12-07",
+    "added_at": "2026-12-08",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQVdzX1ZUNEJlVEJKbzRCS09OVGoxaDl2UXBHQUxXYzJ0ODNNdTZ2d3Naak9wTllXUzFWNzdsQUwyWmdHSHBJeGM5MWFGM3hBeEdjUl9XTlZZNHpzalhYNl9YdEFfRDZkOE56OHZWV3FkUkxIeHNFSUpkS21ZWVduc0hPT0J6eG5ibW5mUWpDRnEzemNQUmRhWFJ5M2V0OU9VTGlpWjdOZjd6WjJIZFV6YkdnXzktclhZSVYtUlNsMDZ0RExqdjFTQkRlYkM4Zzlj0gHWAUFVX3lxTFA4MXdhbVNoVDhRaF91ODcxaWNiQVNhVllRcndCTU1wbHllZ3E1SzJOVHRjUVU2cDNYYTJQaUJURHhfVE5ycTJDQW1KNi1pM2lQVl83OGROaF82ckZtUHZBSUctMWtTZWlDRHo0MHRVdGhrQ2NsNlJVcUxRcG5YT2hBa3J6Ti1VeWtBQWM5em1qSUV6bTRJOUtDcmlrSDQtVjN2TnFyclMwcjlYZzZqTFlwUkxFM3YtMkpHYVdTNmhTZVdvRnJvTl8wZHVXRUgzcXRJbEUtMnc?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "Camellia sinensis",
+    "species_en": "Tea plant",
+    "species_zh": "茶树",
+    "takeaway": "孟加拉茶叶对欧出口下降三成，业界寻求新农药审批",
+    "conclusion": "孟加拉对欧洲茶叶出口量下滑约30%，行业因此推动新农药登记审批，以应对出口受阻问题。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
     "llm_enhanced": true
   },
   {
@@ -237,7 +266,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -263,7 +292,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -427,6 +456,32 @@
       "新型杀虫剂"
     ],
     "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43141113",
+    "title": "Toxicological profiling of widely used insecticides (BHC, fenthion oxon, permethrin, deltamethrin, dichlorvos, propoxur, and fenitrothion): an assessment of carbamates, pyrethroids, organochlorines, and organophosphates",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "RSC advances",
+    "authors": "Fardin F, Hasan MR, Akter S, Barua S, Jahan R, Sakib SMS, Uzzaman M.",
+    "publish_date": "2026-12-04",
+    "added_at": "2026-12-08",
+    "url": "https://europepmc.org/article/MED/43141113",
+    "doi": "10.1039/d6ra07969e",
+    "pmid": "43141113",
+    "abstract": "Insecticides are essential in modern agriculture, protecting crops from insect infestations while improving agricultural productivity. However, their substantial and widespread usage has led to growing concern about potential environmental pollution and detrimental impacts on human health. This study investigates several widely used insecticides, including BHC, fenthion oxon (FNO; the oxidative degradation product of fenthion), permethrin (PMT), deltamethrin (DMT), dichlorvos (DCV), propoxur (PPX), and fenitrothion (FTT). This study examined the physicochemical properties, electronic features, and toxicological risks of these substances using quantum mechanical methods, specifically density functional theory (DFT) and time-dependent density functional theory (TD-DFT). Thermodynamic parameters, frontier molecular orbital features, and electronic transition properties have been examined to reveal their inherent reactive potential, stability, and spectral features. Moreover, a molecular docking study was conducted against the estrogen-related receptor gamma ligand-binding domain (2E2R) and BRAF-V600E kinase domain (4MNF). Pharmacokinetic and toxicological properties were predicted using ADMET and PASS analyses, whereas molecular docking and non-bonding interaction analyses were used to evaluate receptor-binding behavior. Deltamethrin (DMT) showed the highest predicted binding affinity against 4MNF, whereas permethrin (PMT) showed the highest predicted binding affinity against 2E2R among the analyzed chemicals. The ADMET and PASS predictions suggested multiple toxicity-related endpoints among the studied insecticides, including reproductive toxicity, miotic effects, nephrotoxicity, endocrine disruption potential, and hERG inhibitory activity. The findings collectively provide molecular-level insights into the potential toxicological consequences linked to extensively applied insecticides and may support future experimental risk assessment. This integrated computational toxicology approach could be useful in identifying ecologically hazardous chemicals and facilitating future experimental risk assessments.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "用DFT与分子对接评估七种杀虫剂，发现溴氰菊酯和氯菊酯分别对4MNF与2E2R结合最强，并预测多种毒性终点。",
+    "conclusion": "量子化学计算与ADMET/PASS预测显示，所测氨基甲酸酯、拟除虫菊酯、有机氯和有机磷杀虫剂具有不同反应活性与稳定性，并可结合雌激素相关受体γ和BRAF-V600E；预测存在生殖毒性、缩瞳、肾毒性、内分泌干扰及hERG抑制等风险，为生态危害识别与实验风险评估提供分子层面依据。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
     "llm_enhanced": true
   },
   {
@@ -2124,6 +2179,32 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43145575",
+    "title": "Green-synthesized Metal-based Nanoparticles from Medicinal Plants and Algae: Biosynthetic Mechanisms, Physicochemical Characteristics, Biological Activities, and Environmental Applications",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Mini reviews in medicinal chemistry",
+    "authors": "Kushwa V, Rani L, Mathur P, Mishra AK, Goel B.",
+    "publish_date": "2026-11-27",
+    "added_at": "2026-12-08",
+    "url": "https://europepmc.org/article/MED/43145575",
+    "doi": "10.2174/0113895575518803261118094850",
+    "pmid": "43145575",
+    "abstract": "The green synthesis of metal nanoparticles using medicinal plants and algae has emerged as an alternative to physicochemical synthesis owing to the use of phytochemicals and biomolecules of plants and algae as reducing, capping, and stabilizing agents. The literature is still divided on the connection between biological origin, synthesis pathways, physicochemical characteristics, biological activity and environmental applications, and considerable concerns remain regarding reproducibility, safety, scalability and translation. The current review critically examines recent literature on plant- and algae-mediated synthesis of metal and metal-oxide nanoparticles with emphasis on biosynthetic mechanisms, the effects of synthesis parameters, physicochemical properties and functional applications. The influences of pH, temperature, reaction time, precursor concentration, extract composition, nucleation, growth and stabilization on nanoparticle size, morphology, crystallinity, surface chemistry and stability are discussed. Major characterization techniques, such as UV- Visible spectroscopy, FTIR, XRD, SEM, TEM, EDX, DLS, zeta potential, surface and thermal analyses, are discussed, and their merits and limitations are highlighted. Biomedical applications such as antimicrobial, anticancer, antioxidant, anti-inflammatory, wound-healing, biosensing, and drug-delivery applications are reviewed, together with agricultural, insecticidal, photocatalytic, and environmental-remediation applications. Recent studies show that functional activity depends not only on nanoparticle composition and size but also on additional factors, such as surface phytochemicals, aggregation, dissolution, ion release, and biological context. The review emphasizes the importance of standardized synthesis and reporting, thorough physicochemical characterization, mechanistic toxicity testing, stability and ion-release testing, scale-up, and systematic in vivo and environmental-fate testing. These priorities are crucial for developing reproducible, safe, application- specific green nanomaterials and for advancing their practical use in biomedical, agricultural, and environmental applications.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述植物与藻类绿色合成金属纳米颗粒的机制、表征与多领域应用，强调标准化与安全性评估。",
+    "conclusion": "植物和藻类中的植物化学物与生物分子可充当还原、包覆和稳定剂，合成参数与提取物组成共同决定纳米颗粒的尺寸、形貌、晶型和表面化学，进而影响其抗菌、抗癌、杀虫、光催化及环境修复等功能；功能活性还受表面植物化学物、聚集、溶解和离子释放等因素调控，因此需建立标准化合成与报告规范，并开展机理毒理、稳定性、规模化及体内与环境归趋测试。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
@@ -35211,6 +35292,35 @@
     "via": "Google News:en",
     "link_kind": "doi",
     "journal": "Communications Biology",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20241024-0910df5a68",
+    "title": "Effects of Mutations on Protein-Protein Interactions Predicted by New AI Tool",
+    "type": "news",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Genetic Engineering and Biotechnology News",
+    "authors": "",
+    "publish_date": "2024-10-24",
+    "added_at": "2026-12-08",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV1ZLUEd3aTFyUFBCTXBFdTlVWXZKdUVydjJGZ1VPRFdkUllIUjh4ZHcyWExRanF4Z0s5TXNZMUxLZWFkcVlQaVNfMXI1T05JNHV5NTRXYi1QcmVFZ3ZpY2wtZkVXQk1TUGJueHZXMDBKQ3lfR1BtaThGZXVTZFZraU9SR1VaQ0tnYllXMmhWTG5DYUN6UnZ0U0k2YTFlU3pBaFA1ZzhWOU5wZkhaNU50OGljNGJKQTVMLWJhLW9vNVhNWDVVcHZSZkVTdzdLeTB4X2c?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "新AI工具可预测突变对蛋白质相互作用的影响。",
+    "conclusion": "标题提示一种新型人工智能工具被用于预测基因突变如何改变蛋白质间的相互作用，为评估突变的功能后果提供了计算手段，但具体方法、验证结果与生物学意义需见正文。",
+    "keywords": [
+      "蛋白互作预测",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
     "llm_enhanced": true
   },
   {
