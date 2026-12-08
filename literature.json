@@ -1,5 +1,164 @@
 [
   {
+    "id": "news-20261208-701b9c353a",
+    "title": "Agrochemical industry seeks five-year data protection for new molecule under Pesticides Bill",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "The Week",
+    "authors": "",
+    "publish_date": "2026-12-08",
+    "added_at": "2026-12-08",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYmFSaTNoN1RSYmVid1Vqcndfd2I3UDJnZlVuYl9hTFhKQWY2MDNGRVh6bFdXNjF1elVTNDRTVzBJaW9uY3c0NHhHYWlTZXRQWFpBbjgzUjJvWXN4dGEwWG5CeE1rRTQ3MWp0MGZzNlhCbTVSM3BmTGJYeVRhV1dEejR1VW9sLXdpanRUU0JON0pZRlZ3VWxBWWZRVW1rYllaYTdTM2JQTnl1MHNKZkxUZGdkZ2ZmNXA0Y292VUxDTkE0UTVuN1RXSFkxTG1LVC1xbmpnWnp6dVd1N2Z0UHJnTXBLMXdDQjVu0gHuAUFVX3lxTE9qUklaYkVzR1d4cTNZRUFJd1lNV0JUV1JUWTRBMUVXN1Rib2VYVWwwQ0l5X3BTZUNteXc0eFl3QmFUcEZUc09fYkdqWTZIaU9IZ1puSUZ0X3RhMG1kdjhVc04zaktPNzNHeFB2OVEzbWZTampMN3NBbzJzRVNhUHJPT21TQlNPa0pYV00tRHVuV3htMFN6dU5WZjNNX0xoNGZqVGdTZEhQWm1OVHMwanNJMEpjcEVnU1VGYUQ5dnhoV1NtZGJqU2dRbGVxaEtpbzl4eThsYllNUEpROVFKdGJYbXZzb0ZKbndFZHBOUHc?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "农药行业依据农药法案为新分子申请五年数据保护",
+    "conclusion": "标题显示农药行业正推动在农药法案下对新分子给予五年数据保护，以延长监管数据独占期；摘要缺失，具体机制与影响无法确认。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43146396",
+    "title": "Karyotype evolution of angel insects (Zoraptera)",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "Insect molecular biology",
+    "authors": "Jankásek M, Kočárková I, Kočárek P, Št'áhlavský F.",
+    "publish_date": "2026-12-07",
+    "added_at": "2026-12-08",
+    "url": "https://europepmc.org/article/MED/43146396",
+    "doi": "10.1111/imb.70083",
+    "pmid": "43146396",
+    "abstract": "Our study provides the first comprehensive karyotype evolution analysis of the insect order Zoraptera. We present karyotypic descriptions of seven species across two families: Zorotypidae (Usazoros hubbardi and two Zorotypus spp.) and Spiralizoridae (Centrozoros gurneyi, Spiralizoros magnicaudelli and two Spiralizoros spp.). These results provide a critical evaluation of existing cytogenetic knowledge for Zoraptera and the evolution of karyotypic traits across Polyneoptera. Most notably, we refute the presence of holocentric chromosomes in Zoraptera. Also, we show that the XY sex chromosome system is prevalent and likely ancestral within the order. Furthermore, by integrating the chromosome numbers of the studied species with a dated molecular phylogeny of Zoraptera, we provide the first estimation of the model of chromosome number evolution for this group. Finally, standard karyotypic features (2n, chromosome morphology and size) and the distribution of 18S rDNA and (TTAGG)n telomeric motif clusters, detected by fluorescence in situ hybridization, reveal highly differentiated karyotypes and genomic structures. This genetic diversity contrasts sharply with the recognized morphological uniformity of Zoraptera.",
+    "species_latin": "Usazoros hubbardi",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "首次系统分析缺翅虫目核型，否定全着丝粒染色体，确认XY性别决定系统普遍且可能祖先，揭示核型高度分化。",
+    "conclusion": "研究整合染色体数目与分子系统发育，重建缺翅虫目染色体数目演化模型；发现XY性别决定系统在该目普遍且可能为祖先特征，否定全着丝粒染色体假说；18S rDNA与端粒重复序列分布显示核型与基因组结构高度分化，与形态保守形成鲜明反差。",
+    "keywords": [
+      "昆虫性别决定演化机制"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43149525",
+    "title": "Computational biology for plant immunity: from structure prediction and protein-protein interactions to bioengineered disease resistance",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "The New phytologist",
+    "authors": "Kourelis J, Bentham A, Bozkurt T.",
+    "publish_date": "2026-12-07",
+    "added_at": "2026-12-08",
+    "url": "https://europepmc.org/article/MED/43149525",
+    "doi": "10.1111/nph.71772",
+    "pmid": "43149525",
+    "abstract": "Plant immunity relies on pattern recognition receptors (PRRs) and intracellular nucleotide-binding leucine-rich repeat receptors (NLRs) that detect pathogen-derived molecules and effectors to trigger disease resistance. Transferring these receptors into crops is effective but constrained by a limited receptor repertoire, rapid pathogen evolution and incomplete knowledge of required ancillary components. Engineering synthetic receptors with novel recognition specificities offers an alternative, yet progress has been hampered by insufficient structural insight into activation mechanisms. Advances in artificial intelligence (AI), particularly protein structure-prediction tools, are transforming how we understand and manipulate plant immunity. These tools enable rapid in silico modelling of immune receptors, effectors and their complexes, generating structural hypotheses that guide rational protein design. This Tansley review synthesises progress in three interconnected areas: AI-driven structure prediction, protein-protein interaction modelling and computational protein design for plant immunity. We discuss how these approaches enable discovery of cognate receptor-effector pairs, inference of activation mechanisms and rational bioengineering of receptors and their targets. Beyond mutagenesis of existing recognition surfaces, we discuss emerging strategies, including de novo synthetic binders for NLR integrated domains, molecular decoys as effector traps and PROTAC-inspired effector degradation. Finally, we outline community reporting standards and open-source tools to ensure reproducibility.",
+    "species_latin": "Beyond mutagenesis",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述AI蛋白结构预测与互作建模如何助力植物免疫受体改造与抗病生物工程",
+    "conclusion": "AI结构预测与蛋白互作建模可快速模拟植物免疫受体、效应子及其复合物，帮助发现受体-效应子配对、推断激活机制，并指导受体靶标的理性改造；除改造现有识别界面外，还可设计NLR整合结构域的新型结合蛋白、分子诱饵和类PROTAC效应子降解策略，同时需建立报告标准与开源工具以保证可重复性。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43146938",
+    "title": "A closed-form theory of charge-regulated electrostatic interactions between anisotropically charged spheres",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "The Journal of chemical physics",
+    "authors": "Božič A.",
+    "publish_date": "2026-12-07",
+    "added_at": "2026-12-08",
+    "url": "https://europepmc.org/article/MED/43146938",
+    "doi": "10.1063/5.0358670",
+    "pmid": "43146938",
+    "abstract": "Proteins and many other colloids carry ionizable surface groups that are both spatially inhomogeneous (patchy) and pH-responsive (charge-regulating). In the description of the electrostatic interactions between such particles, these two aspects are often treated separately, especially from a theoretical perspective. We present a unified, closed-form theory that unites charge regulation and patchiness within the linearized Poisson-Boltzmann approximation. For spherical particles with anisotropic distributions of titratable sites, we derive both the leading-order mean-field interaction energy as well as the Kirkwood-Shumaker fluctuation interaction. The theory exposes a qualitatively new effect between two electroneutral anisotropic particles: proximity-induced charge regulation generates a net monopole and splits orientational branches that are mirror-symmetric in any linear fixed-charge model. The accompanying correction to the interaction energy has no fixed sign-it weakens like-charge repulsion but can deepen an existing attraction or create one where fixed charge predicts none. We benchmark three components of the theory against published results, as no existing simulation probes their combination, which would capture the central prediction of the theory. Finally, we apply the theory to two proteins-lysozyme and α-chymotrypsinogen A-and show that it not only reproduces the general trends of the measured second virial coefficients but also predicts how charge regulation expands the range of pH and screening strength where the protein-protein interaction is attractive.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "提出统一闭式理论，将电荷调节与表面斑块性结合，揭示电中性各向异性颗粒间邻近诱导电荷调节产生新效应。",
+    "conclusion": "在线性化Poisson-Boltzmann近似下统一电荷调节与斑块性，发现两个电中性各向异性颗粒靠近时电荷调节产生净单极并分裂镜像对称取向分支，该修正无固定符号，可削弱同号排斥或增强/产生吸引；应用于溶菌酶和α-糜蛋白酶原A，重现第二维里系数趋势并预测电荷调节扩大吸引的pH与屏蔽范围。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43148503",
+    "title": "Using thyme essential oil for on-host control of northern fowl mites",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of economic entomology",
+    "authors": "Murillo AC, Hubbard CB, Felix D, Mauck KE.",
+    "publish_date": "2026-12-07",
+    "added_at": "2026-12-08",
+    "url": "https://europepmc.org/article/MED/43148503",
+    "doi": "10.1093/jee/toag360",
+    "pmid": "43148503",
+    "abstract": "The northern fowl mite [NFM, Ornithonyssus sylviarum (Canestrini and Fanzago) (Acari: Macronyssidae)] is a poultry ectoparasite that causes irritation, anemia, and reduced egg production. NFM control is complicated by increasing acaricide resistance and cage-free housing that limits spray applications. Alternative options are needed to control mites in all production settings. Here, we investigated efficacy of thyme essential oil (EO) from Thymus satureioides (Coss.) for on-bird NFM control. We conducted field trials to test acaricidal effects of 2 topical applications of EO (high, at 0.84 mg/cm2 and low, at 0.21 mg/cm2) when applied to the bird's vent region. We also quantified the persistence of EO on feathers, bird welfare metrics, and egg production/quality. Finally, we tested whether EO could persist on dust bath substrates (diatomaceous earth and sand) to determine if self-administration of EO via dust bathing could be a viable treatment in cage-free systems. We found that the high EO dose significantly reduced NFM populations to near economic thresholds and facilitated healing of skin lesions caused by mite feeding. EO treatments had no impact on bird welfare or egg quality. EO retention on feathers was initially low but increased following a second application. Sand retained and re-emitted EO compounds more consistently, and for a longer duration (up to 14 days), relative to diatomaceous earth. Our results demonstrate potential for thyme EO use as an effective and safe acaricide for NFM management, and sand-based dust baths could be a promising, labor-efficient mite control strategy for poultry in cage-free settings.",
+    "species_latin": "Ornithonyssus sylviarum",
+    "species_en": "northern fowl mite",
+    "species_zh": "北方禽螨",
+    "takeaway": "高剂量百里香精油局部施用可显著压低北方禽螨种群并促进皮肤愈合，沙浴可延长其持效。",
+    "conclusion": "百里香精油（Thymus satureioides）高剂量两次施用于鸡泄殖腔区可将北方禽螨数量降至接近经济阈值，并促进螨害皮损愈合，且不影响鸡只福利与蛋品质；羽毛持留量初次较低、二次施用后升高，沙比硅藻土更能持久保留并释放精油成分（可达14天），提示沙浴自施药是无笼饲养下省工可行的控螨策略。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43145161",
+    "title": "Isolation, Characterization, and In Vitro Acaricidal Evaluation of Karanjin Against Human Scabies Mites: A Comparative Study with Permethrin",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Acta parasitologica",
+    "authors": "Shiven A, Alam A, Shanker V, Dewangan HK, Sharma N, Kapoor DN.",
+    "publish_date": "2026-12-07",
+    "added_at": "2026-12-08",
+    "url": "https://europepmc.org/article/MED/43145161",
+    "doi": "10.1007/s11686-026-01455-2",
+    "pmid": "43145161",
+    "abstract": "INTRODUCTION AND OBJECTIVES: Scabies is a very contagious disease that involves skin infestations with the parasite Sarcoptes scabiei var. hominis. Even though permethrin is the most popular topical treatment drug against scabies, reports of drug inefficiency and drug resistance in some cases have stimulated searches for other drugs that could be used for this purpose. The oil from Pongamia pinnata (L.) Pierre seeds has been traditionally used for treating skin diseases, including scabies, and consists of karanjin, which is a furanoflavonoid compound with insecticidal properties. This paper seeks to purify and characterize the karanjin from P. pinnata seed oil and assess its acaricidal activity against human scabies mites in vitro compared with permethrin. MATERIALS AND METHODS: The isolated karanjin was characterized ​using Fourier-transform infrared spectroscopy, nuclear magnetic resonance spectroscopy, and electrospray ionization mass spectrometry. Acaricidal activity was screened through the mite migration test in vitro, and the cytotoxicity and hemocompatibility tests were conducted on the basis of MTT test on HaCaT cells and hemolysis assay, respectively. RESULTS: The isolated karanjin had a yield of 0.1% (in the isolation process). There was a dose-dependent inhibition on the mite migration in vitro, which showed that 5% (w/v) karanjin had more inhibitory effect than 5% permethrin in the tested conditions. The HaCaT cytotoxicity and hemolysis results also gave some preliminary data on the safety of karanjin. CONCLUSION: Karanjin demonstrated promising in vitro acaricidal activity against human scabies mites and may represent a potential alternative candidate for further investigation in scabies treatment. However, additional studies are required to establish its safety, efficacy, and therapeutic potential.",
+    "species_latin": "Sarcoptes scabiei",
+    "species_en": "Human scabies mite",
+    "species_zh": "人疥螨",
+    "takeaway": "从水黄皮籽油分离的karanjin在体外抑制人疥螨迁移，5%浓度效果优于同浓度氯菊酯。",
+    "conclusion": "Karanjin对疥螨具剂量依赖性体外杀螨活性，5%时强于氯菊酯，且HaCaT细胞毒性与溶血试验初步提示安全性，有望成为疥疮治疗替代候选物，但需进一步验证安全性、疗效与治疗潜力。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261207-49673a1d7e",
     "title": "A near telomere-to-telomere genome assembly of a male minipig ( Sus scrofa Guanzhuanghua pig)",
     "type": "news",
@@ -27,6 +186,139 @@
     "via": "Google News:en",
     "link_kind": "doi",
     "journal": "Scientific Data",
+    "llm_enhanced": true
+  },
+  {
+    "id": "doi-10.1016/j.indcrop.2026.124933",
+    "title": "Telomere-to-telomere genome assembly and population resequencing reveal the history of sour orange diversification and the selection during domestication of Citrus aurantium 'Changshanyoucheng'",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Industrial Crops and Products",
+    "authors": "Yalu Ru, Menglan Shen, Sha Liu, Kaohua Liu, Xingyuan Fang, Ying Xiang, Shangrui Xie, 张巧艳, Luping Qin, Qiming Zhao",
+    "publish_date": "2026-12-06",
+    "added_at": "2026-12-08",
+    "url": "https://doi.org/10.1016/j.indcrop.2026.124933",
+    "doi": "10.1016/j.indcrop.2026.124933",
+    "pmid": "",
+    "abstract": "As a widely grown industrial crop, sour orange ( Citrus aurantium L.) occupies a pivotal phylogenetic position within the comple x hybridization network of Citrus species. However, its polyphyletic origins, historical dynamics, and extensive phenotypic diversification remain poorly understood. Moreover, the role of domestication in shaping phenotypic variations of the important economic variety C. aurantium 'Changshanyoucheng' (CSYC) has hardly been investigated. This article accomplished comparative and population genomic analyses to elucidate the evolutionary and domestication history of this taxon. A de novo near-telomere-to-telomere (near-T2T) genome assembly of CSYC was generated for the first time, and compared with the genome of another representative variety C. aurantium 'ZGSC'. Our analyses suggested that different sour orange varieties originated from independent hybridization events between distinct mandarin and pummelo types, and retained parental traits from different progenitors, thereby contributing to substantial phenotypic divergence. Population-scale genome resequencing revealed a clonal expansion pattern in sour orange, characterized by strong clonal signatures within each variety, high genetic differentiation among varieties, and negligible gene flow among them. Selective sweep analysis further indicated that the domestication process of CSYC involved 975 selected genes associated with desirable agronomic traits, including increased sweetness, thinner pericarp, and fewer seeds. Collectively, our findings not only provide evidence for the complex evolutionary trajectory of sour orange, but also offer invaluable genomic resources and a genetic basis for future marker-assisted breeding and genetic improvement.",
+    "species_latin": "Citrus aurantium",
+    "species_en": "Sour orange",
+    "species_zh": "酸橙",
+    "takeaway": "首个近T2T酸橙基因组组装结合群体重测序，揭示酸橙多系杂交起源及常山柚橙驯化选择机制",
+    "conclusion": "不同酸橙品种源自不同柑橘与柚类的独立杂交事件，保留各自亲本性状导致表型分化；酸橙呈克隆扩张，品种内克隆特征强、品种间分化高且基因流极低；常山柚橙驯化涉及975个受选择基因，关联增甜、薄皮、少籽等优良农艺性状，为分子标记辅助育种提供基因组资源与遗传基础",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "OpenAlex",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43145693",
+    "title": "A three-dimensional confined polymeric assembly for enhancing pesticide deposition on hydrophobic foliage via synergistic pinning and energy dissipation",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pest management science",
+    "authors": "Cheng X, Feng Y, Chen S, Huang G, Kou J, Chen D, Li J, Gao X, Chang W, Liu L, Li J.",
+    "publish_date": "2026-12-06",
+    "added_at": "2026-12-08",
+    "url": "https://europepmc.org/article/MED/43145693",
+    "doi": "10.1002/ps.71545",
+    "pmid": "43145693",
+    "abstract": "BACKGROUND: The precise and targeted application of pesticides is severely hindered by droplet bounce, splash, and roll-off on hydrophobic foliage surfaces. Herein, we report a three-dimensional confined polymeric assembly constructed via dynamic crosslinking of diethylenetriamine (DETA) with an amphiphilic graft block copolymer (PNIPAM-b-PSMA-g-MPEG). RESULTS: This assembly effectively suppressed droplet rebound and fragmentation on impact on hydrophobic barnyardgrass leaves through a synergistic mechanism: (i) its low surface tension enabled droplet penetration into leaf micro-/nanostructures, creating strong pinning; (ii) its high molecular weight and three-dimensional network dissipated kinetic energy via viscoelastic deformation. Moreover, the assembly significantly reduced the dynamic, advancing, and receding contact angles of droplets, driven by its low surface tension. At only 0.1 wt%, this assembly enabled the droplet to achieve a sliding angle exceeding 90° on barnyardgrass leaves, increased the maximum stable retention to 9.02 times that of water, enhanced the fresh-weight control effect of glyphosate against barnyardgrass by 24.38-26.26%, and reduced the required pesticide dosage by more than 50%. Biosafety assessments further confirmed its low environmental toxicity, with a 96 h LC₅₀ value exceeding 100 mg L-1 in zebrafish. CONCLUSION: This eco-friendly assembly offers new insights into enhancing pesticide deposition on hydrophobic foliage, contributing to improved pesticide utilization and the advancement of sustainable agriculture. © 2026 Society of Chemical Industry.",
+    "species_latin": "Echinochloa crus-galli",
+    "species_en": "Barnyardgrass",
+    "species_zh": "稗草",
+    "takeaway": "三维受限聚合物组装体通过钉扎与能量耗散协同作用，显著提升农药在疏水叶面的沉积与药效。",
+    "conclusion": "该组装体利用低表面张力使液滴渗入叶面微纳结构实现强钉扎，并借高分子量与三维网络以黏弹形变耗散动能，从而抑制液滴反弹破碎；仅0.1 wt%即可大幅提高持留量、增强草甘膦防效并减药过半，且对斑马鱼毒性低，为疏水叶面农药高效沉积提供绿色方案。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43144716",
+    "title": "Impact of Long-Lasting Insecticidal Nets on Survival, Blood Feeding and Reproduction of Rhodnius robustus Larrousse, 1927, a Chagas Disease Vector from the Amazon Region",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Acta tropica",
+    "authors": "Bonfim do Nascimento E, de Castro DP, Albuquerque E Silva R.",
+    "publish_date": "2026-12-06",
+    "added_at": "2026-12-08",
+    "url": "https://europepmc.org/article/MED/43144716",
+    "doi": "10.1016/j.actatropica.2026.108439",
+    "pmid": "43144716",
+    "abstract": "Chagas disease remains a significant public health concern in Latin America, particularly within the Amazon region. In this region, triatomine vectors frequently invade domestic environments adjacent to sylvatic areas, and effective vector control strategies specially designed for Amazonian transmission settings remain limited. Therefore, this study evaluated the efficacy of two types of long-lasting insecticidal nets (LLINs), Interceptor® 100 (I1) and Interceptor® G2 (I2), used in malaria control, on the mortality, feeding, and oviposition of Rhodnius robustus, a vector of Chagas disease. Using a WHO-based cone bioassay adapted for triatomines, the effects of I1 and I2 were evaluated and mortality was significantly higher with I1 (87.5%) than with I2 (30%) (p < 0.0001). Triatomines exposed to I1 showed lower weight gain (7.59 mg) than control group (114.1 mg) and I2 (73.94 mg) (p<0.0001). The oviposition was significantly lower in the exposed groups: with I1 resulting in 2.75 eggs/female and I2 in 3.37 eggs/female, compared to control with 11.82 eggs/female, respectively (p<0.0001). The results indicate that both LLINs are effective in inducing mortality and reducing the feeding and oviposition capacity of R. robustus, with I1 showing higher efficacy. These findings support the potential incorporation of LLINs into integrated vector management programs, where they may simultaneously contribute to the prevention of Chagas disease and other vector-borne diseases, particularly in Amazonian settings where malaria control interventions are already established.",
+    "species_latin": "Rhodnius robustus",
+    "species_en": "Triatomine bug",
+    "species_zh": "强壮红猎蝽",
+    "takeaway": "用WHO锥形生物测定比较两种长效杀虫蚊帐对亚马逊恰加斯病媒介Rhodnius robustus的作用，I1杀虫与抑制摄食产卵效果更强。",
+    "conclusion": "两种长效杀虫蚊帐均能提高R. robustus死亡率并降低其吸血增重和产卵量，其中I1效果显著优于I2，提示可将此类蚊帐纳入综合媒介管理，在亚马逊地区兼顾恰加斯病与疟疾等虫媒病防控。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261205-08a97904d7",
+    "title": "Explainer: New drone protocols for pesticide spraying",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "The Tribune",
+    "authors": "",
+    "publish_date": "2026-12-05",
+    "added_at": "2026-12-08",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRzRRVmJIN1c5c2dqWXVPdFppZGVqQkR5V3VlV0Y4ZV84SEVYS0t2SGlrVmhLbTlndER3bm1iX0lHMFd3eXhaYnZzOHlXc0RYZjVmUFdfb2xLRFNpMHpWYXNrNTJwb1k0cEh1YmJEMlo3YTZnaHFlNG53eEhXQXZlR09Fc3hkdFJSX2IwZ3BxTk81dE1vNVpkSGdKcFF0QzDSAaMBQVVfeXFMT2h2Q2VMTkV3NTBzQmxnSUwtX0lwdlBxaTF0UzBDeXVtd3JFQ0lqczEtbU10cmwtd2xnMHYzYlZ6bC1NZjUwMWRXQWd0RXNLckRqZ2RWRXFRMlFNQUZ4MUNnejhud1RGTnJUcy14U2taTUs3QWN6Q2hHSzlYTEJ5dDc5VkVvNW50NUdYS3dYeEV0c2xWRmVBQklBczM1SlRHNVMyRQ?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "介绍面向农药喷洒的新无人机作业规程，属技术规范说明而非研究。",
+    "conclusion": "该文为解释性文章，围绕农药喷洒无人机的新操作规程展开，旨在规范施药作业流程；因无摘要，未涉及具体实验数据、机制或验证结论。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43144668",
+    "title": "Dual-network of metal coordination and hydrogen bond driven coconut protein complex particles for stabilizing high internal phase Pickering emulsions: Structural optimization, interfacial remodeling, and stabilization mechanism",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Food chemistry",
+    "authors": "Lou X, Wen L, Yu Q, Zhang H, Theng D, Ghamry M, Guo Z, Wang Z, Jiang L, Wang L, Huang Z.",
+    "publish_date": "2026-12-05",
+    "added_at": "2026-12-08",
+    "url": "https://europepmc.org/article/MED/43144668",
+    "doi": "10.1016/j.foodchem.2026.152533",
+    "pmid": "43144668",
+    "abstract": "To improve the interfacial stability of coconut protein complex particles and broaden the applications of high internal phase pickering emulsions (HIPPEs), this study employed metal polyphenol coordination and hydrogen bonding dual-network modification of the particle structure to investigate its advantages over single-network modifications. The results showed that the dual-network modified complex particles (MPG) had a higher absolute value of potential, which inhibited particle aggregation, reduced particle size and improved uniformity. The dual-network promoted the change of protein secondary structure and tertiary structure by wrapping on the surface of the complex particles. The results of interfacial adsorption kinetics and swelling rheology showed that the structural optimization of MPG could promote the adsorption of particles at the oil-water interface and form a high-strength interface layer by non-covalent interactions. MPG-stabilized HIPPEs showed more uniform oil-water distribution, smaller droplets, better centrifugal stability, superior viscoelasticity and formability, with 3D printing precision (97.08%) and stability (98.68%).",
+    "species_latin": "Cocos nucifera",
+    "species_en": "Coconut",
+    "species_zh": "椰子",
+    "takeaway": "金属配位与氢键双网络改性椰蛋白复合颗粒，显著提升高内相Pickering乳液稳定性与3D打印精度。",
+    "conclusion": "双网络改性通过优化颗粒结构与界面吸附，形成高强度界面层，使乳液液滴更小更均匀、离心稳定性与粘弹性更佳，3D打印精度达97.08%、稳定性达98.68%，优于单网络改性。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -109,6 +401,32 @@
     "via": "Google News:en",
     "link_kind": "doi",
     "journal": "Scientific Data",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43148383",
+    "title": "Triazole-pyrazole acrylamide hybrids as new insecticidal scaffolds: Structure-activity relationships and molecular insights into AChE and GST interactions",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Bioorganic chemistry",
+    "authors": "Shaker N, Abdel-Ghani GE, El-Rokh AR, El-Sayed AF, El-Bana GG.",
+    "publish_date": "2026-12-04",
+    "added_at": "2026-12-08",
+    "url": "https://europepmc.org/article/MED/43148383",
+    "doi": "10.1016/j.bioorg.2026.110848",
+    "pmid": "43148383",
+    "abstract": "Developing novel heterocyclic scaffolds with well-characterized molecular interactions remains important for crop-protection research. Here, a series of 1,2,3-triazole-pyrazole acrylamide hybrids (5a-d, 6a-d, and 7a-d) was synthesized and evaluated against Spodoptera littoralis and Aphis gossypii using an integrated experimental and computational approach. The derivatives displayed substituent-dependent insecticidal trends, with 6d and 7d showing the highest activity against S. littoralis (LC50 = 178.37 and 160.58 μg/mL, respectively), while 7d, 6d, and 7c were the most active against A. gossypii (LC50 = 16.31, 37.75, and 68.42 μg/mL, respectively). Based on numerical ranking within each species-specific assay, 7d was the most active synthesized analog against both pests, though less potent than the standard acetamiprid. In vivo biochemical assays in S. littoralis revealed significant modulation of ALT, AST, GST, and acetylcholinesterase (AChE) activities, reflecting physiological and detoxification responses to exposure, with 7d causing the sharpest AChE reduction. Preliminary structure-activity relationship trends require validation in an expanded analog series. Density functional theory (DFT) calculations characterized the electronic descriptors of 6d, 7c, and 7d (HOMO-LUMO gaps = 2.267-2.355 eV; ω = 9.241 and 9.072 eV for 7c and 7d), while molecular docking and 100 ns molecular dynamics simulations indicated favorable active-site interactions and conformational stability for 7d with S. littoralis AChE and GST. Overall, 7d serves as an initial structural starting point requiring potency optimization and experimental evaluation of predicted mutagenicity and aquatic toxicity alerts.",
+    "species_latin": "Spodoptera littoralis, Aphis gossypii",
+    "species_en": "Egyptian cotton leafworm, cotton aphid",
+    "species_zh": "斜纹夜蛾、棉蚜",
+    "takeaway": "合成三唑-吡唑丙烯酰胺杂合体，7d对两种害虫活性最强，并经AChE与GST分子模拟验证。",
+    "conclusion": "系列杂合体对斜纹夜蛾和棉蚜表现出取代基依赖的杀虫活性，7d活性最优但弱于啶虫脒；体内生化测定显示其显著抑制AChE并调节解毒酶，分子对接与动力学模拟支持7d与AChE、GST活性位点稳定结合，可作为后续优化的先导结构。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
@@ -872,6 +1190,32 @@
       "超长读长",
       "人类基因组"
     ]
+  },
+  {
+    "id": "pmid-43148208",
+    "title": "Fluopyram-induced phytotoxicity in cucumber plants: Physio-biochemical mechanisms and mitigation strategies",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of hazardous materials",
+    "authors": "Zhu J, Ma D, Sun W, Yang L, Sun Q, Zou N, Mu W, Li Y, Dong H, Liu F.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-08",
+    "url": "https://europepmc.org/article/MED/43148208",
+    "doi": "10.1016/j.jhazmat.2026.144425",
+    "pmid": "43148208",
+    "abstract": "Pesticide-induced phytotoxicity severely limits the safe application of agrochemicals and crop productivity, yet the underlying physio-biochemical mechanisms remain poorly characterized. Here, we illustrate how the lipophilic pesticide fluopyram damages plants and develop a targeted mitigation strategy. When applied at the field-recommended dose (15 mg/plant), fluopyram reduces root activity and triggers leaf necrosis in cucumber. Upon soil absorption, fluopyram preferentially accumulates in root tissues with a low translocation factor (root/leaf, 0.2-0.4), thereby disrupting root energy metabolism and inducing oxidative damage. Biochemical assays reveal significant decreases in succinate dehydrogenase activity (31.5%) and ATP content (34.9%), alongside a 108.5% increase in malondialdehyde (MDA) levels caused by fluopyram (15 mg/plant). The compromised root function further suppresses the uptake of essential nutrients (nitrogen, phosphorus, magnesium, and iron) by 9.6-26.9%, ultimately impairing leaf photosynthetic performance. Split-root experiments validate this root-to-leaf phytotoxicity, which differs fundamentally from the damage induced by water-soluble pesticides. Furthermore, grafting cucumber onto fluopyram-tolerant pumpkin rootstocks effectively alleviates phytotoxic symptoms, representing a facile and reliable strategy to manage pesticide-induced phytotoxicity in vulnerable crops.",
+    "species_latin": "Cucumis sativus",
+    "species_en": "Cucumber",
+    "species_zh": "黄瓜",
+    "takeaway": "氟吡菌酰胺在黄瓜根部富集,破坏根系能量代谢与氧化平衡,嫁接耐受南瓜砧木可缓解药害。",
+    "conclusion": "氟吡菌酰胺被黄瓜根系吸收后主要滞留于根部,抑制琥珀酸脱氢酶活性并降低ATP含量,引发膜脂过氧化,进而削弱氮磷镁铁吸收与叶片光合,形成由根到叶的毒害;嫁接于耐受南瓜砧木可有效减轻症状,为缓解农药药害提供可行途径。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
   },
   {
     "id": "pmid-43136836",
@@ -2031,6 +2375,32 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43146260",
+    "title": "Streblidae assemblages, pathogen screening and bacterial profiles of mobile and neosomic forms of &lt;i&gt;Ascodipteron guoliangi&lt;/i&gt; in Yunnan, China",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "One health (Amsterdam, Netherlands)",
+    "authors": "Deng Y, Xiang R, An G, Yang F, Yang K, Wang Y, Gu Y, Li Y, Huang X.",
+    "publish_date": "2026-11-26",
+    "added_at": "2026-12-08",
+    "url": "https://europepmc.org/article/MED/43146260",
+    "doi": "10.1016/j.onehlt.2026.101672",
+    "pmid": "43146260",
+    "abstract": "Bat flies are specialized hematophagous ectoparasites and putative vectors of bat-associated microorganisms. In the streblid genus Ascodipteron , reproductive females become subcutaneously embedded neosomes, but the microbial consequences of this transition remain unclear. We surveyed bats and bat flies at six sites in Yunnan, China, during July and August in 2024-2026. Bat flies were identified morphologically and using COI sequences, and 80 DNA samples underwent targeted screening for bacterial and protozoan taxa. Bacterial communities were compared between 21 mobile adults and 22 neosomes of Ascodipteron guoliangi using 16S rRNA gene sequencing across two batches. Of 195 bats examined, 93 were parasitized (47.7%), yielding 128 bat flies, including four identified streblid species. A. guoliangi was the dominant species, accounting for 64.1% of all flies collected. Wolbachia , Rickettsia and Bartonella were detected in 48.8%, 15.0% and 7.5% of samples, respectively. Wolbachia occurred in both forms of A. guoliangi and A. sanmingense , whereas confirmed Rickettsia and Bartonella detections were restricted to mobile adult A. guoliangi samples. Wolbachia dominated neosome bacterial profiles in both batches, accounting for 83.5-99.9% of relative abundance in Batch 1 and 96.5% to approximately 100% in Batch 2. Mobile adults had higher richness and Shannon diversity in Batch 2, but neither index differed significantly between forms in Batch 1. Form-by-batch interactions were significant for Shannon diversity and community composition, but not richness. The community difference in Batch 2 was accompanied by greater dispersion among mobile adults. These findings characterize bacterial detection patterns in Yunnan bat flies and identify Wolbachia dominance in neosomes as a consistent feature across batches, while broader differences between adult forms varied with sequencing batch.",
+    "species_latin": "Ascodipteron guoliangi",
+    "species_en": "bat fly",
+    "species_zh": "郭良氏蠅蝠",
+    "takeaway": "研究云南蝠蝇群落及郭良氏蠅蝠两种形态的菌群，发现新体（neosome）中Wolbachia持续占优。",
+    "conclusion": "郭良氏蠅蝠的移动成虫与新体在细菌群落上存在差异，但两批测序均显示新体中Wolbachia占绝对优势（相对丰度83.5%–近100%）；Rickettsia与Bartonella仅见于移动成虫。该结果提示蝠蝇皮下寄生转变伴随菌群重塑，Wolbachia优势是稳定特征，而其他差异受测序批次影响。",
+    "keywords": [
+      "昆虫性别决定演化机制"
+    ],
+    "via": "EuropePMC",
     "llm_enhanced": true
   },
   {
