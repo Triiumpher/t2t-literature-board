@@ -1,5 +1,60 @@
 [
   {
+    "id": "news-20261209-6822551adc",
+    "title": "MAHA’s pesticide ultimatum: RFK Jr. allies threaten EPA chief Lee Zeldin to advance bans on glyphosate",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Genetic Literacy Project",
+    "authors": "",
+    "publish_date": "2026-12-09",
+    "added_at": "2026-12-09",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUzE4bEttWHEwaDRmZWNTaWtkTXRWVjRKbUQ1c2xtRkJYTmppMVdLbW1wSGNKbmFmOHhYM09CZmZ5QVp2QV9GZ3hBTS1LQzdOa1doLTdMTm9yR3VBOUZtLTdvQVoydFI4ajhnajR5c0xGMHFCREZQZUtLSDh5b19kRGJMRmZ3cnNId3lzellrcDd2MEVEbkpjTlc4ODlfQmIwZFg1U3M1bHNBcHI0clEyVDI1c0daRjhGalpJOC04QlV3MUdtZU9tREZlTDN1N1lzR2pma1d2WjExcWtMUjVZ?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "环保组织MAHA盟友以政治施压要求EPA局长推进草甘膦禁令。",
+    "conclusion": "该报道聚焦美国环保署农药监管的政治博弈：MAHA相关团体向EPA局长Lee Zeldin发出最后通牒，要求推动草甘膦禁用，反映农药政策争议与政治压力交织。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43150843",
+    "title": "Particle Size-Dependent Environmental Behavior and Ecotoxicological Effects of Imidacloprid FS in the Soil-Wheat- Nontarget Organism Continuum",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Environmental science & technology",
+    "authors": "Wang A, Zhang Y, Ding C, Xi S, Liu K, Zhao P, Cao C, Yu M, Cao L, Huang Q.",
+    "publish_date": "2026-12-08",
+    "added_at": "2026-12-09",
+    "url": "https://europepmc.org/article/MED/43150843",
+    "doi": "10.1021/acs.est.6c15446",
+    "pmid": "43150843",
+    "abstract": "Particle size governs the environmental behavior and ecotoxicological effects of pesticide formulations, yet its systematical influences on biological outcomes across the \"soil-crop-nontarget organism\" continuum remains poorly understood. In this study, imidacloprid flowable concentrate for seed treatment (FS) were prepared with five distinct particle sizes to systematically evaluate the size-dependent effects on target control efficacy against target aphid, seedling physiological responses, crop uptake and translocation, soil-pore water distribution, and soil ecological risks. The results showed that, within 14 days, the 200 nm formulation achieved 1.3-fold higher aphid control efficacy than the 7 μm counterpart, yet exhibited a 2.78-fold increase in earthworm toxicity. Mechanistic analysis demonstrated that the nanoscale formulation substantially increased pesticide concentrations in pore water. Consequently, this enhanced root uptake, facilitated translocation to aboveground tissues, thereby improving aphid control while simultaneously raising the risk of phytotoxicity. Concurrently, the elevated pore water concentrations prolonged the persistence of bioavailable imidacloprid in the topsoil, thereby increasing the probability of exposure risk to the nontarget organisms. These findings suggest that the 400 nm-3 μm range represents the optimal particle size window for imidacloprid seed coating formulations. This study elucidates the particle-size-dependent mechanisms underlying the trade-off between efficacy and ecotoxicity of nanopesticides, providing critical scientific evidence for the rational design of particle size and the precision management of environmental risks.",
+    "species_latin": "Triticum aestivum",
+    "species_en": "wheat; aphid; earthworm",
+    "species_zh": "小麦；蚜虫；蚯蚓",
+    "takeaway": "吡虫啉种子处理悬浮剂粒径越小防蚜效果越好，但土壤生态毒性也越高，400 nm–3 μm为最优粒径窗口",
+    "conclusion": "纳米级制剂提高土壤孔隙水中的农药浓度，促进根系吸收与向地上部转运，从而增强防蚜效果，但也加重植物毒性与蚯蚓毒性，并延长表层土壤中生物有效态残留的持留时间。研究揭示粒径调控防治效果与生态毒性权衡的机制，认为400 nm–3 μm是吡虫啉种衣剂的最优粒径范围，为纳米农药粒径设计与风险精准管控提供依据",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261208-701b9c353a",
     "title": "Agrochemical industry seeks five-year data protection for new molecule under Pesticides Bill",
     "type": "news",
@@ -26,6 +81,32 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43149745",
+    "title": "Benchmarking MSA pairing for protein-protein complex structure prediction reveals a depth-over-pairing principle for AlphaFold3",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Nature structural & molecular biology",
+    "authors": "Luo Y, Wang W, Peng Z, Yang J.",
+    "publish_date": "2026-12-07",
+    "added_at": "2026-12-09",
+    "url": "https://europepmc.org/article/MED/43149745",
+    "doi": "10.1038/s41594-026-01951-z",
+    "pmid": "43149745",
+    "abstract": "Whether elaborate multiple sequence alignment (MSA) pairing remains a strict prerequisite in AlphaFold3's ability to predict protein-protein complex structures is unresolved. Here we systematically benchmarked diverse MSA construction strategies across 439 heterodimers. We found that incorporating paired MSAs yields only marginal improvements. Crucially, experiments using shuffled pairing patterns reveal that these gains stem from the increased depth of the input MSAs rather than specific co-evolutionary pairing constraints, a finding that also extends to higher-order multimers. Furthermore, we demonstrate that prioritizing the inclusion of more homologs without pairing proves to be a superior strategy, enhancing performance for both intra- and interspecies dimers as well as the more challenging antibody-antigen complexes. This observation is further substantiated by the recent success of the omicMSA strategy. Mechanistically, we show that AlphaFold3's ability to succeed without explicit pairing is driven by intersubunit structural and physicochemical complementarity and its iterative updating mechanism. Finally, we identify critical factors that limit prediction accuracy, including large complex dimensions, restricted interface areas and low experimental resolution. Together, these findings establish a 'depth-over-pairing' principle, offering key insights for improving protein complex prediction.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "在439个异二聚体上系统评测发现，AlphaFold3预测蛋白复合物结构时MSA配对并非必需，增加同源序列深度比配对更有效。",
+    "conclusion": "配对MSA仅带来边际提升，其收益源于输入MSA深度增加而非共进化配对约束；优先纳入更多未配对同源序列策略更优，对种内、种间二聚体及抗体-抗原复合物均有效。AlphaFold3不依赖显式配对的能力源于亚基间结构与理化互补性及迭代更新机制，由此提出“深度优于配对”原则。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -77,7 +158,7 @@
     "keywords": [
       "蛋白互作预测"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -129,7 +210,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -215,6 +296,32 @@
     "via": "Google News:en",
     "link_kind": "doi",
     "journal": "Scientific Data",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43151392",
+    "title": "A Dual Regression-Classification Framework for Evaluating Ingredient Effects and Interactions on Wheat Flour-Protein Dough Mechanical Properties Using Euclidean Distance Metrics",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Food science & nutrition",
+    "authors": "An J, Whitney K, Simsek S, Hamaker B, Yao Y.",
+    "publish_date": "2026-12-06",
+    "added_at": "2026-12-09",
+    "url": "https://europepmc.org/article/MED/43151392",
+    "doi": "10.1002/fsn3.72691",
+    "pmid": "43151392",
+    "abstract": "The growing demand for protein-fortified wheat flour products has driven the incorporation of diverse protein sources into traditional formulations, yet protein addition often compromises dough mechanical properties, creating a need to systematically understand how ingredient choices translate into structural outcomes. Machine learning was applied to a dataset of 432 compositionally unique dough formulations spanning 14 ingredients (bread flour, eight proteins, three lipids, water, and salt), each characterized by 19 mechanical properties (7 textural, 12 rheological); 15 industry-representative base formulations, kept separate from the dataset, defined the reference centroid for distance calculation. Using this dataset, regression and three-class classification models (Low, Mid, High Euclidean distance) were developed with nested cross-validation and evaluated on an independent held-out test set, enabling prediction, feature selection, and interaction analysis. The final Random Forest models achieved moderate predictive capability ( R 2 = 0.629 for regression; balanced accuracy = 0.667 for classification), with classification performance strongest for low-deviation formulations (recall = 0.966) but notably weaker for high-deviation formulations (recall = 0.310), suggesting that extreme structural deviations remain difficult to isolate. Feature selection and interaction analysis further revealed complementary, model-dependent patterns: L1-regularized models emphasized positive protein-protein interaction coefficients, whereas nonlinear Random Forest-SHAP models instead pointed to lipid-associated relationships, with vegetable oil appearing prominently in the interaction network; notably, the apparent dominance of summed interaction effects was largely an artifact of term count (91 interaction terms vs. 14 main-effect terms), and once adjusted per term, main effects retained substantial, often comparable contributions. Among the commercial ingredients tested, soy and pea showed relatively high predictive importance in several analyses, whereas chickpea and gluten were prominent in interaction analyses rather than in standalone-effect estimates. Bread flour and gluten protein were less prominent in regression than in classification, suggesting model-dependent differences in their predictive relevance to continuous distances and distance tertiles. Together, these model-derived observations identify ingredient pairs and formulations to prioritize for experimental screening and provide empirical baselines for future targeted microstructural and physicochemical investigations.",
+    "species_latin": "Triticum aestivum",
+    "species_en": "Wheat",
+    "species_zh": "小麦",
+    "takeaway": "用机器学习对432种面团配方建模，预测蛋白等配料对面团力学性能的影响，随机森林回归R²约0.63。",
+    "conclusion": "研究构建了回归与三分类框架，以欧氏距离衡量配方偏离参考配方的程度。随机森林预测能力中等，低偏离配方识别较好而高偏离配方较差；主效应贡献常与交互效应相当，交互项数量优势易造成高估。大豆和豌豆预测重要性较高，鹰嘴豆和谷朊粉主要体现在交互作用中。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -455,7 +562,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -1247,6 +1354,58 @@
     ]
   },
   {
+    "id": "pmid-43152850",
+    "title": "Integrative genomics and proteomics of &lt;i&gt;Pseudomonas mosselii&lt;/i&gt; Taiwan strain reveals a complex secretome associated with larvicidal activity against &lt;i&gt;Aedes aegypti&lt;/i&gt;",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Microbial genomics",
+    "authors": "Hsieh CY, Leelagud P, Li YH, Wang HL, Lu KH, Dai SM, Nai YS.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-09",
+    "url": "https://europepmc.org/article/MED/43152850",
+    "doi": "10.1099/mgen.0.001899",
+    "pmid": "43152850",
+    "abstract": "Pseudomonas mosselii Taiwan strain ( P. mosselii -TW) exhibits toxicity against susceptible and pyrethroid-resistant Aedes aegypti . This study integrated whole-genome sequencing [Oxford Nanopore Technology (ONT)] with secretomic analysis to elucidate the mechanisms underlying virulence. The 5.8 Mb genome (44.4× coverage for ONT and 553.2× coverage for Illumina sequencing, 64.2% G+C) encodes 5,222 genes, including 78 tRNA genes, 562 secreted proteins, 275 proteases and 15 secondary metabolite biosynthetic clusters. Among the core genes, amino acid transport and metabolism was one of the most represented Clusters of Orthologous Groups functional categories. Phylogenetic analysis based on 1,257 core genes places P. mosselii -TW close to P. mosselii strain PtA1, P. entomophila and P. taiwanensis . Comparative genomics identified 34 strain-specific orthogroups and 1,688 putative horizontally transferred genes (horizontal gene transfer, accounting for 32.32% of the genome), underscoring the role of genetic exchange in evolutionary adaptation. Bioactivity assays on the cell-free supernatant revealed that larvicidal activity was significantly abolished at temperatures above 60 °C, suggesting that the active insecticidal components are proteinaceous. Proteomic analysis of the culture suspension identified 325 protein accession-level identifications. Fractionation via FPLC gel filtration identified five key active fractions (Pf-59, 61-64) against second-instar larvae of Ae. aegypti . Proteomic analysis revealed a core secretome of 192 common proteins shared among all highly active fractions. Our findings suggest that the larvicidal efficacy of P. mosselii -TW stems from a multi-component secretome. This study provides a comprehensive multi-omic landscape of P. mosselii -TW, offering promising candidates for the development of novel microbial-based mosquito control strategies.",
+    "species_latin": "Pseudomonas mosselii",
+    "species_en": "Pseudomonas mosselii",
+    "species_zh": "摩氏假单胞菌",
+    "takeaway": "整合基因组与分泌组分析揭示台湾假单胞菌杀蚊活性源于多组分分泌蛋白。",
+    "conclusion": "该菌株基因组约5.8 Mb、编码5222个基因，含562个分泌蛋白和275个蛋白酶；其杀幼虫活性由热敏感蛋白类多组分分泌组介导，核心分泌组含192个共有蛋白，为微生物杀蚊制剂开发提供候选。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43152030",
+    "title": "Acute Hemolysis Caused by Toxicity of Copper Hydroxide: A Case Report",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of acute medicine",
+    "authors": "Cheng YT, Lin CS.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-09",
+    "url": "https://europepmc.org/article/MED/43152030",
+    "doi": "10.6705/j.jacme.202612_16(4).0005",
+    "pmid": "43152030",
+    "abstract": "Acute poisoning with pesticides is common in the world; it can affect human health and even cause death. Common causes of pesticide poisoning in Taiwan include organophosphorus insecticides, paraquat, pyrethrum insecticides, and carbamate insecticides. Herein, we report a rare case of pesticide poisoning which contained 32.5% copper hydroxide and caused life-threatening hemolytic anemia. The patient's hemoglobin dropped from 12.8 g/dL to 6.7 g/dL within 24 hours of admission. Emergency PRBC (packed red blood cells) transfusion and chelation with DMPS (2,3-dimercaptopropanol-sulfonic acid) treatment were then administered. The patient was discharged without complications after a 5-day hospitalization, followed by psychiatric outpatient department follow-up.",
+    "species_latin": "Homo sapiens",
+    "species_en": "Human",
+    "species_zh": "人",
+    "takeaway": "一例氢氧化铜农药中毒引发急性溶血性贫血，经输血和DMPS螯合治疗后康复出院",
+    "conclusion": "氢氧化铜农药中毒可导致危及生命的急性溶血性贫血，血红蛋白24小时内从12.8 g/dL降至6.7 g/dL；紧急输注浓缩红细胞并用DMPS螯合治疗有效，患者5天出院且无并发症，提示该类中毒需及时识别并采取输血与螯合联合处理。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43148208",
     "title": "Fluopyram-induced phytotoxicity in cucumber plants: Physio-biochemical mechanisms and mitigation strategies",
     "type": "paper",
@@ -1269,7 +1428,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
