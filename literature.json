@@ -428,7 +428,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -454,7 +454,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -480,7 +480,33 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43154060",
+    "title": "Development of a bioassay based on the feeding rate of the marine prawn Palaemon serratus (Pennant, 1777): Definition of a methodological framework and application",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Marine pollution bulletin",
+    "authors": "Gourand J, Coulaud R, Mathiron AGE, Terescenco D, Hucher N, Jubeaux G, Duflot A, Poret A, Trémolet G, Jeanne J, Boulangé-Lecomte C, Xuereb B.",
+    "publish_date": "2026-12-08",
+    "added_at": "2026-12-10",
+    "url": "https://europepmc.org/article/MED/43154060",
+    "doi": "10.1016/j.marpolbul.2026.120670",
+    "pmid": "43154060",
+    "abstract": "While crustacean feeding rate (FR) is a relevant sublethal endpoint for chemical and environmental assessments, marine carnivorous macro-crustaceans remain underutilized in such bioassays. This study aimed to develop a standardized framework to quantify Palaemon serratus FR for laboratory and in situ applications. First, a standardized feed composition adapted to both P. serratus and prolonged seawater immersion was defined by assessing FR, feed dry mass loss, and cohesiveness of nine formulations (1, 1.5, and 2% agar with 6, 12, or 18% TetraMin®). Results revealed that a formulation containing 1.5% agar and 12% TetraMin® provided the best compromise between feed consumption and structural integrity, and was used thereafter. Second, test duration was evaluated by assessing time and food renewal effects on FR over 16 days. Consumption was sustained, supporting a 14-16-day test with a single mid-experiment feed renewal to improve precision without affecting FR. Third, bioassay responsiveness was assessed using the neurotoxic insecticide methomyl. Nominal concentrations of 40 and 80 μg·L -1 increased FR, although relative to an unusually low control FR. Finally, the bioassay was evaluated in situ through caging experiments in coastal stations in Normandy (France). Mortality remained low (5%), indicating caging feasibility. However, high control dry mass loss (39.7-74.9%) prevented reliable FR quantifications. Still, FR differences were detected among stations with similar dry mass loss, although in situ FR remains to be validated. Overall, this framework makes P. serratus FR a promising tool for assessing contamination under controlled and, ultimately, field conditions.",
+    "species_latin": "Palaemon serratus",
+    "species_en": "marine prawn",
+    "species_zh": "锯齿长臂虾",
+    "takeaway": "以海虾Palaemon serratus摄食率为终点建立生物测定框架，优化饲料与周期，并初步用于实验室和野外污染评估。",
+    "conclusion": "研究确定了1.5%琼脂加12% TetraMin®的饲料配方，支持14-16天、中途换食一次的试验设计；灭多威可提高摄食率，野外笼养可行但对照饲料失重过高，限制了现场定量，需进一步验证。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
     "llm_enhanced": true
   },
   {
