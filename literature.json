@@ -1,5 +1,304 @@
 [
   {
+    "id": "news-20261210-a5c9a8ddba",
+    "title": "GB pesticide manufacturers face 2028 EU rule alignment under new SPS deal",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Horticulture Week",
+    "authors": "",
+    "publish_date": "2026-12-10",
+    "added_at": "2026-12-10",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeFBfcGt2T095bF9RXzFVOUVINlY3NDAxLWR0a2h5SWFnQmRQc0s3ZldER09MYW1FSDhLRlZkV3k4UUtsWGJmbV91WWhzSVRURk5lU2dZVGFvZ3EzNmJhaEQwWFlVelBIX0J0bmFwMjJTMzhKSFdXZi1ZQ2tRS1VkVGctY3dta2dmWVk4NWxWdlpBMXRzNF9DSWFQa0RZNG15b2FDU3NMWWJINWJqTm5VbldEN1NOTy1aTUlRZw?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "标题提示英国农药生产商需在2028年前按欧盟新SPS协议调整合规",
+    "conclusion": "仅凭标题可知，英国农药制造商将因新的SPS协议而面临与欧盟规则在2028年前对齐的要求；摘要缺失，具体机制与科学意义无法判断。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261210-9df416e776",
+    "title": "163 pesticides under verification for registration",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Global New Light Of Myanmar",
+    "authors": "",
+    "publish_date": "2026-12-10",
+    "added_at": "2026-12-10",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaDdBb0dKYWhacThmdVZma2R4WC0wV0FUUzlmUTFqLXNkeFRPbXRWVFRFc3gwbTZtQnlENWd0YzlaYnNqb1NqVHZ6Qm9PQURfYUJ3TmZQOTdVVXRBOHVtVXRWQjVLYXBsUGh1Rk1WZGlMazdPdmE3T0M3SVN4NGIxTTNJUQ?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "标题显示163种农药正接受登记核查，未涉及具体研究对象或技术手段。",
+    "conclusion": "该文献标题表明有163种农药处于登记验证阶段，但缺少摘要，无法获知其具体验证方法、结果或科学意义。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43162443",
+    "title": "Chromosome-scale genome assembly of Cycas revoluta provides a genomic foundation for studying cycad evolution and diversification",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "DNA research : an international journal for rapid publication of reports on genes and genomes",
+    "authors": "Sato MP, Aoyagi YB, Yoshitake K, Toyama Y, Iimura H, Matsuoka F, Toyoda A, Akagi T, Okuda S, Ito-Inaba Y, Shirasawa K.",
+    "publish_date": "2026-12-10",
+    "added_at": "2026-12-10",
+    "url": "https://europepmc.org/article/MED/43162443",
+    "doi": "10.1093/dnares/dsag023",
+    "pmid": "43162443",
+    "abstract": "Cycads are an ancient group of seed plants characterized by specialized reproductive traits, including dioecy governed by an XY sex-determination system and elaborate interactions with insect pollinators. To establish a genomic foundation for exploring the evolutionary history and diversification of cycads, here we present a chromosome-scale genome sequence of Cycas revoluta, the species in which plant spermatozoids were discovered in 1896. The genome sequence spanned 11.6 Gb, 98.4% of which was anchored onto the 11 cycad chromosomes. Repetitive sequences occupied 9.8 Gb, and 31,481 genes were predicted. Based on this genome assembly, the X- and Y-associated genomic regions were characterized, and potential candidate genes for sex determination were identified. In addition, the genomic positions of genes for sex-related traits were determined. Subsequently, we analyzed transcriptomes for thermogenesis responsible for attracting insect pollinators. This chromosome-scale genome assembly and the associated transcriptomic datasets provide a valuable genomic resource for future studies on cycad evolution and diversification.",
+    "species_latin": "Cycas revoluta",
+    "species_en": "Sago palm",
+    "species_zh": "苏铁",
+    "takeaway": "苏铁染色体级基因组组装完成，揭示XY性别决定区域与吸引传粉昆虫的产热机制。",
+    "conclusion": "该研究完成苏铁11.6 Gb染色体级基因组组装，鉴定XY性别决定相关区域及候选基因，并解析产热吸引昆虫传粉的转录组特征，为苏铁演化与多样化研究提供基因组基础。",
+    "keywords": [
+      "昆虫性别决定演化机制"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261209-cb585c046e",
+    "title": "Targeted Farming Tools, Biostimulants Could Cut Pesticide Use",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Newsweek",
+    "authors": "",
+    "publish_date": "2026-12-09",
+    "added_at": "2026-12-10",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXk2SXhGbXdpNHpiX0M1eGRKME1LTGV0Y3dpVVE3WXl0eE53TmplNHFfUS1hY1Z1SDVybWVBTlhnNm5tSjh5MHZveGhoMTdBTlRSNl91Q2I1YzZhZ3RTOERiOGtiQ1RGQXBrQ2x4cE1IdnF4YjNiemFoczZKLTlhS3Z4WVdpNUkzNHBpd0pVVkdmUC1aS3BBZlln?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "靶向农具与生物刺激素有望减少农药使用，但无摘要故具体效果未知",
+    "conclusion": "标题提示靶向施药农具配合生物刺激素可能成为降低农药用量的途径，但缺乏摘要支撑，具体机制与验证结果无法确认",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261209-864e58717e",
+    "title": "Telomere-to-Telomere Genome Assembly of Coprinellus domesticus and Coprinellus radians",
+    "type": "news",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Nature",
+    "authors": "",
+    "publish_date": "2026-12-09",
+    "added_at": "2026-12-10",
+    "url": "https://doi.org/10.1038/s41597-026-08926-1",
+    "doi": "10.1038/s41597-026-08926-1",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "Coprinellus domesticus, Coprinellus radians",
+    "species_en": "domestic inkcap, radiating inkcap",
+    "species_zh": "家鬼伞、辐射鬼伞",
+    "takeaway": "研究完成两种鬼伞菌端粒到端粒的完整基因组组装。",
+    "conclusion": "该工作对家鬼伞和辐射鬼伞进行了端粒到端粒（T2T）水平的基因组组装，获得无缺口、覆盖完整染色体端粒的参考基因组，为鬼伞属比较基因组学、基因组结构与演化研究提供高质量基础数据。",
+    "keywords": [
+      "T2T 端粒到端粒基因组",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "doi",
+    "journal": "Scientific Data",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43159666",
+    "title": "Modeling Structural Diversity in Biological Networks for Host-Virus Protein-Protein Interaction Prediction",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Journal of chemical information and modeling",
+    "authors": "Zeng Y, Zhang P, Sun W, Jin L, Hu L.",
+    "publish_date": "2026-12-09",
+    "added_at": "2026-12-10",
+    "url": "https://europepmc.org/article/MED/43159666",
+    "doi": "10.1021/acs.jcim.6c02821",
+    "pmid": "43159666",
+    "abstract": "Accurate prediction of host-virus protein-protein interactions (hvPPIs) is critical for understanding viral infection mechanisms and identifying potential antiviral targets. However, existing graph neural network (GNN)-based methods often struggle with the sparsity, noise, and diverse structural patterns inherent in real-world hvPPIs networks, limiting their ability to capture biologically meaningful interactions. To address these challenges, we propose the Adaptive Multiscale Graph Diffusion Network (AMGCD), a novel graph learning framework tailored to the structural characteristics of hvPPIs networks. AMGCD first employs an adaptive decision module to automatically determine the most informative neighborhood scale and community dependency for each protein, enabling context-specific representation learning across diverse interaction patterns. Guided by these adaptive decisions, a dual-path aggregation mechanism is then employed to jointly model long-range functional dependencies and community-level biological organization through multiscale graph diffusion and community aware message passing. Furthermore, AMGCD introduces an implicit relationship propagation module to model latent associations between nonadjacent proteins, facilitating the discovery of potential hvPPIs beyond direct network connectivity. By integrating local interaction contexts, global topological dependencies, and community-level biological organization, AMGCD learns biologically informative protein representations that better characterize the diverse structural characteristics underlying hvPPIs networks. We have evaluated AMGCD on multiple host-virus PPI data sets under homogeneous, heterogeneous, and mixed structural settings. Experimental results demonstrate that AMGCD consistently outperforms state-of-the-art methods across multiple evaluation metrics. Overall, AMGCD provides an effective and interpretable framework for hvPPIs prediction and offers a promising computational approach for uncovering biologically relevant hvPPIs in complex biological networks.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "提出自适应多尺度图扩散网络AMGCD，通过自适应邻域与社区建模提升宿主-病毒蛋白互作预测。",
+    "conclusion": "AMGCD以自适应决策模块为每个蛋白选择信息量最大的邻域尺度与社区依赖，结合双路径聚合和隐式关系传播，同时建模局部互作、全局拓扑与社区组织，在多种结构设置下优于现有方法，为hvPPI预测提供可解释的计算框架。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43162222",
+    "title": "Sustained efficacy of chlorfenapyr-based nets against Anopheles funestus contrasts with reduced performance against some Anopheles gambiae populations in Cameroon: implications for resistance management",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pest management science",
+    "authors": "Natchema Soh Fonkou B, Kongne BF, Ngongang-Yipmo E, Ngannang-Fezeu V, Toutcha W, Tchouakui M, Wondji CS.",
+    "publish_date": "2026-12-09",
+    "added_at": "2026-12-10",
+    "url": "https://europepmc.org/article/MED/43162222",
+    "doi": "10.1002/ps.71566",
+    "pmid": "43162222",
+    "abstract": "BACKGROUND: Pyrethroid-only insecticide-treated nets have lost efficacy in sub-Saharan Africa due to widespread resistance. Dual-active-ingredient chlorfenapyr (CFP) nets offer an alternative, but emerging reduced susceptibility could threaten their long-term efficacy. This study assessed CFP susceptibility, cross-resistance, and CFP-based net performance in Anopheles gambiae and An. funestus from Cameroon. RESULTS: Both species showed high-intensity pyrethroid resistance, more pronounced in An. gambiae, with mortality below 40% at 10× diagnostic doses in tube tests. However, An. funestus remained fully susceptible to CFP in bottle assays, and all CFP-based nets achieved ≥80% mortality, indicating strong efficacy. In contrast, An. gambiae from agricultural settings showed reduced CFP susceptibility in bottle assays (mortality ≤86%) and lower net-induced mortality (24-46%), suggesting early, stable CFP tolerance. Quantitative reverse transcription polymerase chain reaction (qRT-PCR) revealed overexpression of CYP6P5, CYP9K1, and CYP325A in CFP-surviving An. funestus and CYP6P3 and CYP6M2 in CFP-surviving An. gambiae, both following exposure in bottle assays. No positive pyrethroid-CFP cross-resistance was detected. Instead, negative cross-resistance occurred in An. gambiae s.s., as mosquitoes homozygous-resistant for E205D-CYP6P3 were more susceptible to CFP in bottle assays. This effect was amplified in the combined Kdr L995F-CYP6P3 E205D genotype and detected in both bottle assay (Odds ratio (OR) = 0.05, P = 0.0004) and tunnel assay (OR = 0.1, P = 0.01). CONCLUSION: CFP-based nets remain highly effective against An. funestus but show reduced performance against An. gambiae in areas with emerging tolerance. These contrasting responses, with negative cross-resistance, highlight the need for surveillance, targeted deployment, and resistance management to preserve CFP-based interventions. © 2026 Society of Chemical Industry.",
+    "species_latin": "Anopheles funestus, Anopheles gambiae",
+    "species_en": "Funestus mosquito, Gambiae mosquito",
+    "species_zh": "富氏按蚊、冈比亚按蚊",
+    "takeaway": "在喀麦隆，氟蚁腈类蚊帐对富氏按蚊持续高效，但对部分冈比亚按蚊效果下降，且存在负交互抗性。",
+    "conclusion": "富氏按蚊对氟蚁腈仍完全敏感，氟蚁腈类蚊帐对其致死率≥80%；但农业区冈比亚按蚊已出现早期稳定的氟蚁腈耐受，蚊帐致死率仅24-46%。未发现拟除虫菊酯与氟蚁腈的正交互抗性，冈比亚按蚊中E205D-CYP6P3及Kdr L995F组合反而增加氟蚁腈敏感性。需加强监测与针对性部署以延缓抗性。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43162167",
+    "title": "Association of decline in field-evolved resistance to pyrethrins with multigenerational selection by larvicidal juvenile hormone analogs in Aedes aegypti (Diptera: Culicidae)",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pest management science",
+    "authors": "Gan L, Su T, Su H, Zhang Y.",
+    "publish_date": "2026-12-09",
+    "added_at": "2026-12-10",
+    "url": "https://europepmc.org/article/MED/43162167",
+    "doi": "10.1002/ps.71583",
+    "pmid": "43162167",
+    "abstract": "BACKGROUND: Aedes aegypti L. is an invasive species and poses public health threats. Uses of pyrethroids in urban areas for pest and vector control have contributed to resistance to these adulticides, against which effective management tactics remained limited. The aims of the current study are to address the impact of treatments by juvenile hormone analogs (JHAs) at larval stage on resistance to pyrethrins in adult Ae. aegypti. RESULTS: A colony of Ae. aegypti showed stable resistance to pyrethrins ranging from 215.3- to 245.4-fold at median lethal dose (LD50) and 82.7- to 98.7-fold at 90% lethal dose (LD90) over 20 generations without further exposure to pyrethrins in the laboratory. After derived sub-colonies were subjected to JHAs selection at 90% inhibition of emergence (IE90) for 20 generations, the resistance to pyrethrins declined from the initial 227.2- to 8.9-fold at LD50 and 92.4- to 4.2-fold at LD90 by S-methoprene, to 6.4-fold at LD50 and 2.5-fold at LD90 by S-methobutene, and to 13.5-fold at LD50 and 8.3-fold at LD90 by pyriproxyfen. Meanwhile, exposure to these JHAs only resulted in tolerance or negligible resistance, that is, 1.07- to 2.58-fold at a median inhibition of emergence (IE50) and 0.95- to 1.83-fold at IE90 to S-methoprene, 1.07- to 1.33-fold at IE50 and 0.97- to 1.14-fold at IE90 to S-methobutene, and 1.06- to 1.46-fold at IE50 and 1.06- to 1.18-fold at IE90 to pyriproxyfen. CONCLUSION: Decline in field-evolved resistance to pyrethrins in adult Ae. aegypti was associated with selection with JHAs at larval stage, while resistance to the selecting JHAs remained minimal. These findings may have implications for insecticide resistance management in mosquito control. © 2026 Society of Chemical Industry.",
+    "species_latin": "Aedes aegypti",
+    "species_en": "Yellow fever mosquito",
+    "species_zh": "埃及伊蚊",
+    "takeaway": "埃及伊蚊田间拟除虫菊酯抗性经幼虫期保幼激素类似物多代筛选后显著下降",
+    "conclusion": "对埃及伊蚊幼虫连续20代使用S-烯虫酯、S-烯虫乙酯或吡丙醚筛选，可显著降低成虫对除虫菊素的田间演化抗性，且对筛选用保幼激素类似物仅产生耐受或极低抗性，提示幼虫期JHA处理可作为蚊虫抗性治理策略。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43160519",
+    "title": "Functional characterization of cysteine-rich small secreted proteins and their insecticidal mechanisms in Penicillium ochrochloron against lepidopteran insects",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of invertebrate pathology",
+    "authors": "Wu W, Chen N, Hu J, Wang F, Zhang J, Yao T, Wang X.",
+    "publish_date": "2026-12-09",
+    "added_at": "2026-12-10",
+    "url": "https://europepmc.org/article/MED/43160519",
+    "doi": "10.1016/j.jip.2026.108816",
+    "pmid": "43160519",
+    "abstract": "Penicillium ochrochloron is an important insect-pathogenic and wood-degrading fungus with promising biocontrol potential. However, its insecticidal mechanism remains unclear. In this study, we characterized the cysteine-rich small secreted proteins (SCRPs) identified from P. ochrochloron strain Q3-1. During infection of Galleria mellonella, Posp2 was highly expressed in the midgut and fat body, whereas Posp9 was highly expressed in the epidermis and hemolymph. Western blot analysis detected strong immunoreactive bands for Posp2, Posp8, and Posp9 in the midgut after Q3-1 infection, whereas Posp13 was found to function primarily in the insect epidermis. These findings indicate that Posp2, Posp8, and Posp9 are predominantly active in the insect midgut. Furthermore, recombinant proteins Posp8 and Posp13 exhibited insecticidal activity against Helicoverpa armigera, inhibited the proliferation of Sf9 cells, and suppressed the growth of Rahnella aquatilis. Five target proteins were identified as interacting with Posp8, including synaptic protein GmSyt-2. For Posp13, two interacting proteins were identified, among which the trehalose transporter GmTret1-B was confirmed as a binding partner. This study provides new insights into the molecular mechanisms underlying P. ochrochloron pathogenicity and offers a foundation for its genetic improvement and application in pest biocontrol.",
+    "species_latin": "Helicoverpa armigera",
+    "species_en": "Cotton bollworm",
+    "species_zh": "棉铃虫",
+    "takeaway": "从P. ochrochloron鉴定富含半胱氨酸小分泌蛋白，Posp8/13具杀虫活性并锁定昆虫靶蛋白。",
+    "conclusion": "Posp2、Posp8、Posp9主要作用于昆虫中肠，Posp13主要作用于表皮；重组Posp8和Posp13对棉铃虫有杀虫活性，可抑制Sf9细胞增殖及水生拉恩氏菌生长，并分别与突触蛋白GmSyt-2、海藻糖转运蛋白GmTret1-B等靶标互作，揭示了该真菌致病分子机制并为生防改良提供依据。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43160412",
+    "title": "From Synergistic Mechanisms to Rational Design: Advancing Next-Generation Synthetic Microbial Communities for Pesticide Bioremediation",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Environmental research",
+    "authors": "Han S, Zhao B, Huang Y, Cui Y, Dang W, Zhang Y, Tao Y, Qu J, Wang Y, Cao B, Zhang Y.",
+    "publish_date": "2026-12-09",
+    "added_at": "2026-12-10",
+    "url": "https://europepmc.org/article/MED/43160412",
+    "doi": "10.1016/j.envres.2026.126396",
+    "pmid": "43160412",
+    "abstract": "Pesticide residues pose a serious threat to ecological integrity and public health. Synthetic microbial communities (SynComs) have been proposed as a strategy to improve the degradation of persistent pesticides. However, their application still faces dual challenges regarding mechanistic understanding and engineering strategies. This review first outlines the established synergistic mechanisms by which SynComs drive pesticide degradation (metabolic division of labor, quorum sensing, and spatial organization), along with a proposed mechanism of horizontal gene transfer, and then elucidates how different SynComs designed in various studies achieve degradation of structurally diverse organic pesticides-including organochlorines, organophosphates, carbamates, pyrethroids and neonicotinoids-through functional complementarity among multiple species in controlled conditions. The review further analyzes the ability of SynComs to maintain stable degradation functions under agriculture-related abiotic stresses (such as nutrient imbalance, salinity stress and temperature). Addressing key bottlenecks faced by SynComs-such as the lack of predictive design theories, difficulties in assembling complex metabolic pathways, and the rejection by indigenous microorganisms-this review critically evaluates frontier engineering approaches, including immobilization, synthetic biology and computational tools. Finally, it is proposed that future efforts should focus on advancing the development of standardized pesticide degradation databases, AI-assisted degradation pathway prediction, and the deep integration of multi-omics and computational modelling, to transition next-generation SynComs for pesticide bioremediation from experience-driven to predictive, data-driven, rational design.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述合成微生物群落降解农药的协同机制与工程策略，提出向数据驱动的理性设计转型。",
+    "conclusion": "合成微生物群落通过代谢分工、群体感应、空间组织及水平基因转移协同降解多类农药，并在营养失衡、盐胁迫和温度波动下维持功能；未来需建立标准化降解数据库、AI辅助通路预测及多组学与计算模型融合，实现从经验驱动到预测性理性设计的转变。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43160362",
+    "title": "Low-Dose Environmental Chemical Mixtures: Mechanistic Toxicology and Cumulative Risk Assessment",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Environmental pollution (Barking, Essex : 1987)",
+    "authors": "Xu F, Fan Y, Guo X, Lyu J, He Y.",
+    "publish_date": "2026-12-09",
+    "added_at": "2026-12-10",
+    "url": "https://europepmc.org/article/MED/43160362",
+    "doi": "10.1016/j.envpol.2026.129723",
+    "pmid": "43160362",
+    "abstract": "Humans encounter complex chemical mixtures throughout life, whereas regulatory assessment still largely evaluates chemicals one at a time. This mismatch can understate combined risk when co-exposures contribute to a common adverse effect. Experiments show that mixtures can produce measurable responses when individual component effects are small or statistically undetected. This review examines the molecular and cellular basis of mixture toxicity across endocrine-disrupting, anti-androgenic, metabolic-disrupting, and neurotoxic exposures. Experimental findings and human co-exposure associations are interpreted in relation to their endpoints, doses, and exposure conditions. We evaluate mixture models, epidemiological methods, and regulatory approaches, focusing on five challenges: combinatorial complexity, non-monotonic dose-response relationships, exposure timing, linkage of exposome data to health outcomes, and causal inference. Building on established approaches, we organize high-throughput bioactivity profiling, adverse outcome pathway networks, biomonitoring, and physiologically relevant validation into a proposed workflow for mixture prioritization. The workflow distinguishes screening clusters from assessment groups supported by a common adverse effect and the hazard, exposure, and dose-response information needed for quantitative analysis. We also examine mechanisms linking developmental exposure to persistent effects. Regulatory implementation is illustrated through the Netherlands within the EU pesticide framework, distinguishing activities supported by existing procedures from changes requiring methodological development, updated guidance, or legislation. This synthesis connects mechanistic investigation with exposure-informed prioritization and practical options for cumulative risk assessment.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述低剂量化学混合物毒性机制与累积风险评估，提出整合高通量筛选与AOP网络的分级优先流程",
+    "conclusion": "单一化学品评估会低估共同暴露的累积风险；混合物在组分效应微弱时仍可产生可测反应，且存在非单调剂量反应与暴露时机等复杂性问题。作者整合高通量生物活性谱、不良结局通路网络、生物监测与生理相关验证，提出区分筛查簇与评估组的工作流程，并以荷兰农药框架示例监管落地路径。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261209-6822551adc",
     "title": "MAHA’s pesticide ultimatum: RFK Jr. allies threaten EPA chief Lee Zeldin to advance bans on glyphosate",
     "type": "news",
@@ -26,6 +325,162 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43155090",
+    "title": "Genomic architecture of species-specific sex pheromone variation and mate choice in two parasitoid wasp species",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "Communications biology",
+    "authors": "Sun W, Fischer M, Tzipin A, Privman E, Gadau J, Buellesbach J.",
+    "publish_date": "2026-12-08",
+    "added_at": "2026-12-10",
+    "url": "https://europepmc.org/article/MED/43155090",
+    "doi": "10.1038/s42003-026-11455-7",
+    "pmid": "43155090",
+    "abstract": "How new species arise remains one of the central questions in biology, particularly when it comes to the molecular and phenotypic mechanisms governing species discrimination and mate choice. While shifts in sexual communication have the potential to drive speciation, the links between signaling divergence, behavioral preference and genomic architecture remain poorly understood. Here, we dissect the chemical and genomic basis underlying species-specific cuticular sex pheromone blends and their role in mate choice between two parasitoid wasp species, Nasonia giraulti and N. longicornis. Exploiting their haplo-diploid sex determination, we use high-resolution quantitative trait locus (QTL) mapping, chemical profiling, and mate choice assays to identify three key pheromonal compounds strongly correlating with mate preference. Various genomic regions explaining their species-specific variation co-localize with candidate genes involved in cuticular pheromone biosynthesis, suggesting a potential link between these loci and the divergence in chemical signaling and mate preference. This study is among the first to correlate variation in individual pheromonal compounds with mate choice and their underlying genomic basis in a haplodiploid system. Our findings offer a rare glimpse into the encoding mechanisms of species-specific preference in complex chemical profiles and how sexual signaling divergence can potentially contribute to mate discrimination and reproductive isolation. A Nasonia longicornis male is crossed with a Nasonia giraulti female to produce first-generation virgin females, which then produce second-generation hybrid males, that are backcrossed to the parental strain to generate clonal female sibships. Exemplary sex- and species-specific Quantitative trait locus (QTL) mapping results are shown based on the female sibships and their hybrid fathers. The mapped genotypes are separated according to sex and species specificity, and the phenotypes according to mate choice and pheromone variation.",
+    "species_latin": "Nasonia giraulti, Nasonia longicornis",
+    "species_en": "parasitoid wasp",
+    "species_zh": "长角金小蜂、吉氏金小蜂",
+    "takeaway": "研究以两种寄生蜂为对象，用QTL定位、化学分析和择偶实验，发现三种信息素化合物与择偶偏好相关。",
+    "conclusion": "两种寄生蜂的物种特异性表皮性信息素变异由多个基因组区域控制，这些区域与信息素生物合成候选基因共定位，并与择偶偏好相关，提示性信号分化可能促进配偶识别与生殖隔离。",
+    "keywords": [
+      "昆虫性别决定演化机制"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43154364",
+    "title": "Beyond the surface of Rhagoletis cerasi (Diptera: Tephritidae): Genetic diversity and Wolbachia symbionts with a focus on Lithuanian populations",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "Infection, genetics and evolution : journal of molecular epidemiology and evolutionary genetics in infectious diseases",
+    "authors": "Orlovskytė S, Blažytė-Čereškienė L, Radžiutė S, Čepulytė R, Būda V, Mozūraitis R.",
+    "publish_date": "2026-12-08",
+    "added_at": "2026-12-10",
+    "url": "https://europepmc.org/article/MED/43154364",
+    "doi": "10.1016/j.meegid.2026.106079",
+    "pmid": "43154364",
+    "abstract": "",
+    "species_latin": "Rhagoletis cerasi",
+    "species_en": "European cherry fruit fly",
+    "species_zh": "欧洲樱桃实蝇",
+    "takeaway": "研究欧洲樱桃实蝇遗传多样性与沃尔巴克氏体共生，重点关注立陶宛种群。",
+    "conclusion": "标题提示该研究从遗传多样性和沃尔巴克氏体共生两方面考察欧洲樱桃实蝇，并特别聚焦立陶宛种群，可能揭示种群遗传结构与共生菌感染状况，但摘要缺失，具体结论无法确认。",
+    "keywords": [
+      "昆虫性别决定演化机制"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43160095",
+    "title": "Neonicotinoid insecticide exposure and reproductive health risks: Evidence synthesis and quantitative risk assessment",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Ecotoxicology and environmental safety",
+    "authors": "Qin X, Wang W, Huang S, Li Y, Xu S.",
+    "publish_date": "2026-12-08",
+    "added_at": "2026-12-10",
+    "url": "https://europepmc.org/article/MED/43160095",
+    "doi": "10.1016/j.ecoenv.2026.121132",
+    "pmid": "43160095",
+    "abstract": "Neonicotinoid insecticides (NNIs) are fourth-generation, broad-spectrum pesticides widely used in agriculture, and their frequent detection in environmental media, food, and human samples has raised concerns about reproductive toxicity. This review summarises internal NNI exposure levels and profiles in the general population, pregnant women, children and adolescents, and epidemiological evidence of NNI-associated reproductive toxicity, underlying mechanisms, and intervention strategies. Urinary biomonitoring data were used to estimate daily intakes and conduct hazard quotient (HQ)-based screening of potential reproductive health risks. Biomonitoring studies indicate widespread human exposure to NNIs, with substantial geographical variation in reported exposure levels across different countries and regions. However, cross-study comparisons should be interpreted cautiously because of differences in study populations, biological matrices, analytical methods, detection limits, and concentration-reporting metrics. NNI metabolites were frequently detected at higher concentrations than their corresponding parent compounds. Epidemiological and mammalian studies suggest that NNI exposure may be associated with adverse reproductive outcomes, including endocrine disruption, diminished ovarian reserve, impaired ovarian function, reduced sperm quality, impaired spermatogenesis, and altered reproductive development after prenatal or early-life exposure. Oxidative stress, endocrine disruption, inflammation, DNA damage, and epigenetic alterations may contribute to these effects, although antioxidant, metabolic, and hormonal interventions showed protective effects in experimental models, their translational relevance remains uncertain. Under the baseline screening scenario, HQs for thiacloprid (THC) and imidacloprid (IMI) exceeded 1 among children and adolescents, adults, and pregnant women, with a maximum HQ of 41. These findings suggest that estimated intakes exceeded the provisional reproductive reference doses, warranting further investigation. Overall, widespread NNI exposure raises concerns about potential reproductive health effects, particularly those associated with THC and IMI. Further prospective human studies and refined assessments of metabolite toxicity and combined exposures are needed to strengthen reproductive risk characterisation.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述结合尿液生物监测与危害商筛查，发现新烟碱类杀虫剂普遍暴露，儿童青少年、成人及孕妇的噻虫啉和吡虫啉危害商超1，最高达41。",
+    "conclusion": "新烟碱类杀虫剂在人群中广泛暴露，代谢物浓度常高于母体化合物；流行病学与哺乳动物研究提示其可能损害生殖健康，机制涉及氧化应激、内分泌干扰、炎症、DNA损伤和表观遗传改变。基线筛查下噻虫啉和吡虫啉的危害商超过1，提示估计摄入量超过暂定生殖参考剂量，需进一步研究。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43155886",
+    "title": "Chlorantraniliprole-loaded mesoporous silica nanoparticles enhance insecticidal activity against Spodoptera frugiperda via disruption of cuticle barrier and modulation of midgut metabolism",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pest management science",
+    "authors": "Xu X, Meng Z, Yang C, Wang Z, Fan T, Wang J, Han J, Chen X.",
+    "publish_date": "2026-12-08",
+    "added_at": "2026-12-10",
+    "url": "https://europepmc.org/article/MED/43155886",
+    "doi": "10.1002/ps.71554",
+    "pmid": "43155886",
+    "abstract": "BACKGROUND: Chlorantraniliprole (CAP) exhibits high insecticidal activity against the invasive pest Spodoptera frugiperda, but poor foliar retention and rain-induced wash-off can limit conventional applications, while repeated use may increase resistance selection pressure. Mesoporous silica provides a porous inorganic carrier alternative to polymer-based and metal-organic framework systems. This study evaluated the insecticidal activity of chlorantraniliprole-loaded mesoporous silica nanoparticles (CAP@MSN) and investigated their associated biological responses. RESULTS: Bioassays demonstrated that CAP@MSN remarkably enhanced both contact and stomach toxicities against third-instar S. frugiperda larvae, with synergistic coefficients of 2.21 and 2.32, respectively. CAP@MSN reduced cuticular protein content and chitinase activity and midgut digestive enzyme activities. Glutathione S-transferase (GST) and carboxylesterase (CarE) activities were lower than with free CAP but remained above the untreated control. Integrated transcriptomic profiling and real-time quantitative polymerase chain reaction (RT-qPCR) verification showed lower expression of selected genes related to cuticle formation, chitin metabolism, digestion and detoxification compared with free CAP. Further RNA interference assays showed that silencing SfPCP36 or SfCYP9E2 increased larval susceptibility to CAP, supporting their functional involvement in susceptibility. CONCLUSION: CAP@MSN enhances the insecticidal potency of CAP against S. frugiperda under laboratory conditions and induces physiological and molecular changes in the larval cuticle and midgut. These findings support mesoporous silica-based nanodelivery as a promising strategy for improving pesticide efficacy against S. frugiperda. © 2026 Society of Chemical Industry.",
+    "species_latin": "Spodoptera frugiperda",
+    "species_en": "Fall armyworm",
+    "species_zh": "草地贪夜蛾",
+    "takeaway": "载氯虫苯甲酰胺介孔二氧化硅纳米颗粒通过破坏幼虫表皮屏障并调控中肠代谢，显著增强对草地贪夜蛾的杀虫活性。",
+    "conclusion": "CAP@MSN在实验室条件下显著提高氯虫苯甲酰胺对草地贪夜蛾的触杀与胃毒效果，降低表皮蛋白、几丁质酶及中肠消化酶活性，并下调表皮形成、几丁质代谢、消化和解毒相关基因表达；沉默SfPCP36或SfCYP9E2可提高幼虫敏感性，表明介孔硅纳米递送是提升农药效力的可行策略。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43154447",
+    "title": "Developmental Toxicity of the Fungicide Formulation Magnello® during Early Amphibian Embryogenesis of Xenopus laevis",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Environmental research",
+    "authors": "Beck J, Dietmann P, Wiedenmann M, Lenz A, Mayer B, Papatheodorou P, Flach H, Kühl SJ.",
+    "publish_date": "2026-12-08",
+    "added_at": "2026-12-10",
+    "url": "https://europepmc.org/article/MED/43154447",
+    "doi": "10.1016/j.envres.2026.126375",
+    "pmid": "43154447",
+    "abstract": "Amphibians, recognized as key bioindicators of ecological health, are among the most threatened vertebrate groups worldwide, with approximately 41% of known species classified as threatened with extinction. Environmental contamination by agrochemicals contributes to amphibian declines. Despite this, global pesticide use has doubled since 1990, with the fungicide market growing rapidly and increasingly relying on multi-active ingredient combination products such as Magnello, which contains the triazole fungicides tebuconazole (TBZ) and difenoconazole (DFZ). Both compounds have been detected in surface waters and crops at environmentally relevant concentrations, potentially affecting non-target aquatic organisms, including amphibians. The present study examined lethal and sublethal effects of Magnello on Xenopus laevis embryos exposed to environmentally relevant (0.01-1 mg TBZ/L (0.004-0.4 mg DFZ/L)) and higher concentrations (5-10 mg TBZ/L (2-4 mg DFZ/L)) for 14 days. Magnello caused significant mortality, with a 14-day LC50 value of 2.16 mg TBZ/L (0.864 mg DFZ/L). Sublethal effects occured at concentrations as low as 0.01 mg TBZ/L (0.004 mg DFZ/L), including changes in body length and head size and reduced eye area. Mobility was impaired at 1 and 5 mg TBZ/L (0.4 and 2 mg DFZ/L). Embryos also exhibited morphological abnormalities during cardiac development, as well as delayed embryonic development. At the molecular level, Magnello altered gene expression, indicated by reduced integrated density of the rax expression signal and increased integrated density of the mhcα expression signal. Furthermore, exposure to 5 mg TBZ/L was associated with increased cell apoptosis and altered redox-related responses, characterized by a higher GPx-related NADPH consumption rate and reduced DCFH-DA fluorescence. These findings demonstrate that Magnello induces lethal and sublethal effects in Xenopus laevis embryos, with some effects observed at environmentally relevant concentrations. These results highlight the need for further research on multi-component fungicide toxicity, as pathogen resistance may increase demand for combination products.",
+    "species_latin": "Xenopus laevis",
+    "species_en": "African clawed frog",
+    "species_zh": "非洲爪蟾",
+    "takeaway": "Magnello杀菌剂在环境相关浓度下即可致非洲爪蟾胚胎死亡、发育异常与基因表达改变",
+    "conclusion": "Magnello对非洲爪蟾早期胚胎具有致死与亚致死毒性，14天LC50为2.16 mg TBZ/L；低至0.01 mg TBZ/L即引起体长、头型和眼面积改变，并影响运动能力、心脏发育、发育时序及rax、mhcα表达，高浓度还增加细胞凋亡并改变氧化还原反应，提示多组分杀菌剂对两栖类的生态风险需进一步评估",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43153817",
+    "title": "Target Identification of Aphicidal Terpenoid SD56 Uncovers Cytochrome c Binding-Dependent Mitochondrial Dysfunction in Aphis gossypii",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of agricultural and food chemistry",
+    "authors": "Yin Y, Liu C, Shen K, Li H, Li Y, Zeeshan M, Wang C, Zhang G, Zhao S, Liu H, Han X.",
+    "publish_date": "2026-12-08",
+    "added_at": "2026-12-10",
+    "url": "https://europepmc.org/article/MED/43153817",
+    "doi": "10.1021/acs.jafc.6c13338",
+    "pmid": "43153817",
+    "abstract": "SD56, a terpenoid ester derived from tschimganin, exhibits potent insecticidal activity against Aphis gossypii (LC50 = 0.407 mg/L). Transcriptomic analysis implicated oxidative phosphorylation in its mode of action, and DARTS-MS identified cytochrome c (AgCytC) as a leading candidate target. Isothermal titration calorimetry confirmed direct SD56-AgCytC binding (KD = 2.46 μM; n = 1.11), whereas binding was abolished by the Y47A/Y49A/W60A/Y68A mutation. SD56 reduced ATP content and mitochondrial membrane potential, and disrupted mitochondrial ultrastructure. In field trials, SD56 at 30 and 60 g a.i./ha achieved 73.14% and 73.36% control efficacy at 7 days, respectively. Acute toxicity was low to honeybees (LD50 > 100 μg/bee) and mice (LD50 > 2000 mg/kg). Consequently, AgCytC is established as a critical molecular target for SD56, highlighting the potential of this terpenoid as a valuable lead compound for developing new aphid control agents.",
+    "species_latin": "Aphis gossypii",
+    "species_en": "cotton aphid",
+    "species_zh": "棉蚜",
+    "takeaway": "萜类化合物SD56靶向棉蚜细胞色素c，破坏线粒体功能并具良好田间防效。",
+    "conclusion": "SD56通过直接结合棉蚜细胞色素c（AgCytC）发挥作用，结合依赖关键芳香族残基；结合后降低ATP含量与线粒体膜电位、破坏线粒体超微结构，从而杀虫。田间防效约73%，对蜜蜂和小鼠急性毒性低，AgCytC可作为开发新型蚜虫控制剂的分子靶标。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
