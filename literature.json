@@ -1,5 +1,378 @@
 [
   {
+    "id": "news-20261211-6a3d5b3ab8",
+    "title": "Banned globally, 14 toxic pesticides used in Bangladesh",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "New Age BD",
+    "authors": "",
+    "publish_date": "2026-12-11",
+    "added_at": "2026-12-11",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUGQ4MXF0Q0FNSVFfOGJ2VVN3dkJCM3FQRUd4c0FDZDlhRlJja05QSjF5NmFBMjBaeE4zb2E5SjNfM3VWRlY1ZVpJSkJmYTg1aldmUk9LNHVfLWNoY2pWMlVEa3Nqc19PckNMampkNS1qdmZQNUFXcE9kZE9HRzYtel92Y3ZyTEZFVkx3WGRQdzU5S2NnWWhkbDBrZGtFOFpz?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "孟加拉国仍在使用14种全球已禁用的有毒农药。",
+    "conclusion": "标题显示，尽管这些农药在全球范围内被禁用，孟加拉国仍在实际使用14种有毒农药，提示当地农药监管与全球禁令之间存在明显落差，可能带来生态与健康风险。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261211-24878d9201",
+    "title": "Banned pesticides taint Netrokona vegetables, threatening health, biodiversity",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Bangladesh Sangbad Sangstha (BSS)",
+    "authors": "",
+    "publish_date": "2026-12-11",
+    "added_at": "2026-12-11",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ldlZEdGJjMWJCU3Jhb3JWcXBYemhabmx5a0RWZmVyZ3UyTXZHTU5VY2NjOWwzQjVwNXJhY09nSEhIOHRycGNmQTAtNUNrSzQ4?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "孟加拉Netrokona地区蔬菜检出禁用农药残留，威胁人体健康与生物多样性。",
+    "conclusion": "标题提示该地区蔬菜受到禁用农药污染，可能对食用者健康构成风险，并危及当地生物多样性；因无摘要，具体农药种类、残留水平及机制不明。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261211-0b955da781",
+    "title": "More than a certification: The value of pesticide training",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Ste. Genevieve Herald",
+    "authors": "",
+    "publish_date": "2026-12-11",
+    "added_at": "2026-12-11",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmVsV2w3cWZBN2R0WDhFZzJCc0p1WnVTeU9kYlcxcDc4eG9WS2NRUGlBWHBRdS1sZU1uemRNenNIMVozMU5LdVJSdEdJaFFSNWNKMFItaDRfMDhTbzdyVXF4Q1ZtakZpWF81NnBWQVA0dWE0NkRlS0ZRMmI3UXZGdEVhR0ZCTjdBOWJxdVNmRE1WU1V5SEhNTWNEbWFJSGtFN0dUNnVtaw?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "研究探讨农药培训除认证外的实际价值，但摘要缺失，具体发现无法确定。",
+    "conclusion": "标题提示农药培训的意义可能超出合规认证本身，或涉及知识、行为或健康等附加收益；因无摘要，无法确认具体结论与机制。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43168461",
+    "title": "RPcontact: improving RNA-protein contact prediction using language models",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Bioinformatics (Oxford, England)",
+    "authors": "Jiang J, Zhang X, Zhan J, Miao Z, Zhou Y.",
+    "publish_date": "2026-12-11",
+    "added_at": "2026-12-11",
+    "url": "https://europepmc.org/article/MED/43168461",
+    "doi": "10.1093/bioinformatics/btag935",
+    "pmid": "43168461",
+    "abstract": "MOTIVATION: Experimentally resolved RNA-protein complex structures remain scarce, limiting contact-level interpretation of RNA-protein recognition. Existing biomolecular language models have been incorporated into RNA-protein contact and complex modeling. These models often rely on predicted monomer structures or other structural inputs. Given uncertain accuracy associated with RNA structure and complex-structure prediction, it is highly desirable to improve the accuracy of nucleotide-amino acid contact prediction based on sequence only. RESULTS: We present RPcontact, a language-model-based sequence framework for predicting nucleotide-amino acid contacts between RNA and protein molecules. RPcontact combines ERNIE-RNA and ESM-2 representations with attention-based contact inference, without using multiple sequence alignments (MSA), structural templates, or predicted monomer/complex structures. Trained on ribosome-associated complexes, RPcontact generalizes to non-ribosomal dimeric complexes and multimeric RNA-protein interfaces. On TS_hard, a primary benchmark filtered by sequence similarity and complex-level structural redundancy (USalign TM-score < 0.45), RPcontact achieved a Global auROC of 0.78 and a Global auPR of 0.0098, outperforming MSA- and template-assisted AlphaFold 3 and RoseTTAFoldNA for global contact ranking. Other RNA and protein language models were also examined for replacement of ERNIE-RNA or ESM-2. Combining the best replacements (RESM-650M and ESMC-6B, respectively) showed a slight further improvement over the ERNIE-RNA and ESM-2 combination. However, overall precision remained low across all methods, highlighting the challenge of the protein-RNA contact prediction. AVAILABILITY AND IMPLEMENTATION: Code (v1.1) is available at https://github.com/JulseJiang/RPcontact and archived with test data at https://doi.org/10.5281/zenodo.24282893. SUPPLEMENTARY INFORMATION: Supplementary data are available online.",
+    "species_latin": "Supplementary data",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "RPcontact用RNA与蛋白语言模型仅凭序列预测核苷酸-氨基酸接触，在难基准上优于AlphaFold 3等结构方法。",
+    "conclusion": "RPcontact将ERNIE-RNA与ESM-2表征结合注意力机制，无需MSA、模板或预测结构即可预测RNA-蛋白接触；在核糖体复合物训练后能泛化到非核糖体二聚体及多聚界面，TS_hard上全局排序优于AlphaFold 3和RoseTTAFoldNA，但整体精度仍低，说明该任务仍具挑战。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "title-resolvingproteinproteininteractionsattheaminoacidresidueleve",
+    "title": "Resolving protein–protein interactions at the amino acid residue level by fusing AlphaFold and Raman spectroscopy",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Chemical science",
+    "authors": "Chen Y, Zou X, Yu T, Kang Z, Li C, Zhang X, Xie H, Guo J, Li Q, Yang G, Huang H, Wu T, Hu H, Guo J.",
+    "publish_date": "2026-12-10",
+    "added_at": "2026-12-11",
+    "url": "https://europepmc.org/article/MED/43163378",
+    "doi": "10.1039/d6sc06938j",
+    "pmid": "43163378",
+    "abstract": "Precisely probing protein-protein interactions (PPIs) is of great importance for understanding protein physiological behaviors, screening biomarkers and developing new drugs. However, current characterization techniques still have inevitable drawbacks, such as an inability to detect amino acid residue changes during PPIs, the requirement of exogenous modifications and the limitation of protein molecular weights. To overcome these hurdles, this work synergistically fused AlphaFold3, Raman spectroscopy and a custom-built explainable deep learning model named High-Dimensional Feature Extraction Graph Convolutional Network (HDFE-GCN) to build a so-called AF-Raman PPI analyzer. This PPI analyzer had three working steps: first, entering the amino acid sequences of target proteins into AlphaFold3 for predicting their PPI interfaces. Second, collecting the Raman spectra of protein complexes before and after PPIs and extracting the signal differences between them by the HDFE-GCN. Third, verifying or calibrating the predicted PPI interfaces using the extracted Raman spectral differences and eventually reaching the practical PPI interfaces along with contributing residues. When facing three kinds of PPIs, namely the interaction between peptides, the specific recognition of staphylococcal protein A to immunoglobulin G and the subunit assembly in a multidrug efflux pump of AcrAB-TolC, their interaction interfaces and involved residues could be easily determined, which had been further verified by multiple traditional biotechniques. As the first attempt to combine AlphaFold with Raman spectroscopy, this work launched a comprehensive PPI analysis technique capable of determining interaction interfaces and key residues inside arbitrary proteins in a label-free manner, showing great potential in future protein research.",
+    "species_latin": "Staphylococcus aureus; Escherichia coli",
+    "species_en": "Staphylococcus aureus; Escherichia coli",
+    "species_zh": "金黄色葡萄球菌；大肠杆菌",
+    "takeaway": "融合AlphaFold3、拉曼光谱与可解释深度学习模型，可在无标记条件下解析蛋白质互作界面及关键氨基酸残基。",
+    "conclusion": "该研究构建AF-Raman PPI分析器，先由AlphaFold3预测互作界面，再用HDFE-GCN提取互作前后拉曼光谱差异以验证和校准预测，成功解析多肽互作、蛋白A与IgG识别及AcrAB-TolC亚基组装等界面与残基，并经传统生物技术验证，为无标记、不限分子量的PPI精细解析提供通用手段。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "title-fieldvalidationofintegratedpestmanagementforphthorimaeaabsol",
+    "title": "Field validation of integrated pest management for Phthorimaea absoluta (Meyrick) to reduce insecticide use in semi-arid tomato ecosystems of India",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Frontiers in plant science",
+    "authors": "Rajashekhar M, Shaila O, Rajashekar B, Reddy T, Chandrashekara K, Ramakrishna K, Vanisree K, Reddy S, Kumar P, Shankar A, Ratnakar V, Rajanikanth P, Kumar M, Kumar C.",
+    "publish_date": "2026-12-10",
+    "added_at": "2026-12-11",
+    "url": "",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "Phthorimaea absoluta",
+    "species_en": "South American tomato pinworm",
+    "species_zh": "番茄潜叶蛾",
+    "takeaway": "在印度半干旱番茄生态系统中验证针对番茄潜叶蛾的综合害虫管理，以减少杀虫剂使用",
+    "conclusion": "该研究通过田间验证表明，综合害虫管理策略可用于防控番茄潜叶蛾，并有助于降低半干旱番茄生产中的杀虫剂投入，为当地番茄害虫治理提供实践依据。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43164748",
+    "title": "Biosynthetic Elucidation of Paraherquamides Reveals the Molecular Basis for Their Anthelmintic and Insecticidal Activities",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of agricultural and food chemistry",
+    "authors": "Wang Y, Jiang Q, Ren N, Xiang H, Peng J, Chen Y, Wang Z, Wang H, Wang P, Xu J.",
+    "publish_date": "2026-12-10",
+    "added_at": "2026-12-11",
+    "url": "https://europepmc.org/article/MED/43164748",
+    "doi": "10.1021/acs.jafc.6c04823",
+    "pmid": "43164748",
+    "abstract": "Paraherquamides are fungal indole alkaloids characterized by unique polycyclic architectures and potent anthelmintic and insecticidal activities. The 2,2-dimethyl-dioxepin (DMD) ring is a critical structural feature associated with biological activity, yet its biosynthesis remains poorly understood. Herein, we elucidate the biosynthetic pathway of paraherquamides in the marine-derived fungus Penicillium sp. KWF31. We characterized the enzymatic steps responsible for the assembly of the 2,2-dimethyl-2H-pyran (DMP) ring, subsequent expansion to the DMD ring, methylproline formation, and N-methylation of the amide group. Furthermore, engineered strains were developed to enable access to diverse paraherquamides. This work provides a basis for exploring the biosynthetic potential and structural diversification of paraherquamides and related natural products, with potential applications in the discovery and development of novel agrochemicals.",
+    "species_latin": "Penicillium sp.",
+    "species_en": "Penicillium fungus",
+    "species_zh": "青霉属真菌",
+    "takeaway": "研究解析了海洋真菌中paraherquamides的生物合成途径，阐明了DMD环形成等关键酶促步骤。",
+    "conclusion": "在海洋来源青霉KWF31中阐明了paraherquamides的完整生物合成逻辑，包括DMP环组装并扩环为DMD环、甲基脯氨酸形成及酰胺N-甲基化，并通过工程菌株获得结构多样的衍生物，为新型农用化学品的发现与开发奠定基础。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43121240",
+    "title": "Development of an MSPE-UPLC-MS/MS method using a novel magnetic core-shell covalent organic framework for the determination of pyrethroid residues",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Analytical methods : advancing methods and applications",
+    "authors": "Shu W, Wang X, Shen Z, Yu X, Xu X.",
+    "publish_date": "2026-12-10",
+    "added_at": "2026-12-11",
+    "url": "https://europepmc.org/article/MED/43121240",
+    "doi": "10.1039/d6ay01877g",
+    "pmid": "43121240",
+    "abstract": "Pyrethroid pesticides (PYRs) are widely used in agricultural production; however, their hydrophobicity and trace residue levels make their determination in complex traditional Chinese medicine matrices challenging. A novel magnetic core-shell covalent organic framework, Fe 3 O 4 @TPTA-DATP, was synthesised as a magnetic solid-phase extraction (MSPE) sorbent for the selective enrichment of six PYRs. The imine-linked TPTA-DATP COF shell provided aromatic and hydrophobic microenvironments as well as mesoporous channels, thereby enabling the preferential enrichment of high-log P PYRs. Sorbent comparison and competitive adsorption experiments further supported the log P -dependent enrichment behaviour. Under the optimised conditions, sample pretreatment was completed rapidly using only 3 mg of Fe 3 O 4 @TPTA-DATP, with adsorption and desorption requiring only 5 min each, prior to UPLC-MS/MS analysis. Method validation showed that the resulting Fe 3 O 4 @TPTA-DATP-based MSPE-UPLC-MS/MS method provided LODs and LOQs of 0.30-1.50 µg kg -1 and 1-5 µg kg -1 . Recoveries in Poria cocos , Dioscorea polystachya and Panax notoginseng were 81.56-105.37%, with intra-day and inter-day RSDs of 0.37-9.60% and 1.32-10.67%, respectively; MEs ranged from -9.51% to 9.41%. Therefore, this method provides a practical strategy for the selective analysis of trace PYRs in complex traditional Chinese medicine matrices.",
+    "species_latin": "Poria cocos; Dioscorea polystachya; Panax notoginseng",
+    "species_en": "Poria cocos; Chinese yam; Panax notoginseng",
+    "species_zh": "茯苓；山药；三七",
+    "takeaway": "研究合成Fe3O4@TPTA-DATP磁性共价有机框架吸附剂，结合MSPE-UPLC-MS/MS实现中药中六种拟除虫菊酯残留的快速选择性检测。",
+    "conclusion": "该磁性核壳共价有机框架凭借亚胺连接的疏水芳香微环境与介孔通道，可按log P差异选择性富集拟除虫菊酯；仅需3 mg吸附剂、吸附与解吸各5分钟，方法灵敏度高、回收率好、基质效应小，为复杂中药基质中痕量农药残留分析提供了实用策略。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43167968",
+    "title": "Field efficacy of three acaricides to protect Apis mellifera iberiensis against Varroa destructor and association of resistance-associated mutations with field efficacy",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pest management science",
+    "authors": "Higes M, Pérez-Pérez A, Mitton G, Maggi M, Martín-Hernández R, Botías C, Benito-Murcia M.",
+    "publish_date": "2026-12-10",
+    "added_at": "2026-12-11",
+    "url": "https://europepmc.org/article/MED/43167968",
+    "doi": "10.1002/ps.71575",
+    "pmid": "43167968",
+    "abstract": "BACKGROUND: Varroa destructor is the principal threat to Apis mellifera colonies worldwide, and its control relies largely on synthetic acaricides. However, intensive use has promoted resistance, whereas the predictive value of some resistance-associated mutations under field conditions remains uncertain. This study evaluated the therapeutic efficacy and colony safety of three acaricide formulations in Apis mellifera iberiensis colonies: Apitraz® (amitraz), PolyVar® Yellow (flumethrin) and HopGuard® (hop beta acids). RESULTS: Following autumn treatment, the frequencies of the L925V mutation in the voltage-gated sodium channel and the F290L substitution in Octβ2R were determined by Sanger sequencing, and correlated with treatment efficacy and worker mortality. Under the experimental application protocols used in this study, Apitraz® achieved the highest efficacy (97.33%), followed by PolyVar® Yellow (89.26%) and HopGuard® (83.75%). Flumethrin efficacy was strongly negatively correlated with the frequency of the L925V mutation (ρ = -0.72, P 0.05), despite the widespread occurrence of this mutation. HopGuard® also caused significantly greater cumulative worker mortality than the synthetic treatments (P < 0.01). CONCLUSION: These findings highlight the potential value of integrating molecular surveillance with standardized in vivo efficacy assessments to improve the monitoring and management of Varroa resistance. © 2026 Society of Chemical Industry.",
+    "species_latin": "Apis mellifera iberiensis",
+    "species_en": "Iberian honey bee",
+    "species_zh": "伊比利亚蜜蜂",
+    "takeaway": "在伊比利亚蜜蜂蜂群中比较三种杀螨剂，双甲脒疗效最高，氟氯苯菊酯疗效与L925V突变频率负相关。",
+    "conclusion": "双甲脒制剂对瓦螨疗效最佳且蜂群安全性较好；氟氯苯菊酯的田间疗效随电压门控钠通道L925V突变频率升高而显著下降，说明该突变有预测抗性的价值；HopGuard虽有效但增加工蜂死亡。将分子监测与活体药效评估结合，有助于瓦螨抗性管理。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43167532",
+    "title": "Amplicon sequencing uncovers geographic variations in insecticide resistance mutations of Chilo suppressalis in China",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pest management science",
+    "authors": "Zhang C, Chen G, Zhang M, Chen W, Yang X, An C, Han L.",
+    "publish_date": "2026-12-10",
+    "added_at": "2026-12-11",
+    "url": "https://europepmc.org/article/MED/43167532",
+    "doi": "10.1002/ps.71562",
+    "pmid": "43167532",
+    "abstract": "BACKGROUND: Chilo suppressalis (Walker), a major rice pest in China, has developed high-level resistance to multiple insecticides, including organophosphates, carbamates, and avermectins. Monitoring field resistance-associated mutations is essential for effective pest resistance management. Amplicon sequencing is a reliable and highly efficient method for detecting the frequencies of mutations associated with insecticide resistance in C. suppressalis. RESULTS: In this study, we used targeted amplicon sequencing to detect six resistance-associated mutations in the ace1 and GluCl genes across eight C. suppressalis populations in China. The ace1 A314S mutation was detected in all populations and exhibited the highest mutation frequencies (10.80-83.43%), followed by E101D and F402V, both of which showed pronounced geographic variation. By contrast, R667Q, H668P, and D339G were consistently detected at very low read frequencies in all populations. Correlation and principal component analyses revealed obvious variation in mutation profiles among the sampled populations. Sanger sequencing confirmed the presence of the high-frequency A314S mutation but failed to resolve the low-frequency variants. CONCLUSION: Amplicon sequencing enables simultaneous detection and frequency estimation of multiple resistance-associated mutations in C. suppressalis field populations. These findings provide a robust molecular baseline for developing efficient resistance-detection tools and for ongoing insecticide resistance monitoring across China's major rice-growing regions. © 2026 Society of Chemical Industry.",
+    "species_latin": "Chilo suppressalis",
+    "species_en": "striped rice stem borer",
+    "species_zh": "二化螟",
+    "takeaway": "用扩增子测序检测中国8个二化螟种群的6个抗药突变，发现ace1 A314S普遍高频且地理差异明显",
+    "conclusion": "扩增子测序可同时检出并估算二化螟田间种群多个抗药相关突变的频率；ace1 A314S在所有种群中高频存在，E101D和F402V呈现明显地理分化，而R667Q、H668P、D339G频率极低，为抗性监测提供分子基线",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43166641",
+    "title": "The ATP-binding cassette transporter ABCA2 is a functional receptor for Bacillus thuringiensis Cry2Ab toxin in Ostrinia furnacalis",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Insect biochemistry and molecular biology",
+    "authors": "Yue Y, Zhai Y, Gao B, Chen X, Song D, Zhuang X, Wang H, Wu S, Yang Y, Wu Y, Wang X.",
+    "publish_date": "2026-12-10",
+    "added_at": "2026-12-11",
+    "url": "https://europepmc.org/article/MED/43166641",
+    "doi": "10.1016/j.ibmb.2026.104709",
+    "pmid": "43166641",
+    "abstract": "While transgenic crops expressing Bacillus thuringiensis (Bt) crystalline (Cry) proteins provide vital and environmentally friendly pest control, the evolution of insect resistance threatens their sustainable application. Cry2Ab is a major insecticidal toxin used in current Bt crops, and resistance to Cry2Ab has evolved in key pests such as the European corn borer, Ostrinia nubilalis. Recent studies have consistently linked Cry2Ab resistance in several lepidopteran pests to mutations in the ATP-binding cassette transporter gene, ABCA2. However, the precise role of ABCA2 in the insecticidal pathway of Cry2Ab remains incompletely understood. Elucidating these specific receptor is critical to better monitor, manage, and counter pest resistance to Bt crops. Here, we investigated the role of the Asian corn borer Ostrinia furnacalis ABCA2 (OfABCA2) in Cry2Ab resistance. Heterologous expression of OfABCA2 in Sf9 cells conferred specific, dose-dependent cytotoxicity to Cry2Ab but not Cry1Ac, demonstrating its role as a functional receptor. Electrophysiological assays in Xenopus oocytes revealed that OfABCA2 specifically facilitates Cry2Ab membrane insertion and the formation of functional cation-permeable pores. Furthermore, CRISPR/Cas9-mediated knockout of OfABCA2 conferred a moderate level of resistance (16-fold) to Cry2Ab, with no cross-resistance to Cry1Ac. These findings not only establish OfABCA2 as a functional receptor for Cry2Ab but also demonstrate a direct causal link between OfABCA2 disruption and the Cry2Ab resistance phenotype. This study highlights OfABCA2 as a vital molecular target for monitoring field resistance alleles and offers a theoretical basis for toxin pyramiding strategies to preserve the durability of Bt crops.",
+    "species_latin": "Ostrinia furnacalis",
+    "species_en": "Asian corn borer",
+    "species_zh": "亚洲玉米螟",
+    "takeaway": "研究证实亚洲玉米螟ABCA2是Cry2Ab的功能受体，其敲除导致16倍抗性且不与Cry1Ac交叉抗性。",
+    "conclusion": "OfABCA2在Sf9细胞中赋予Cry2Ab特异性剂量依赖的细胞毒性，在爪蟾卵母细胞中促进Cry2Ab膜插入并形成阳离子孔道；CRISPR/Cas9敲除OfABCA2使亚洲玉米螟对Cry2Ab产生16倍抗性且对Cry1Ac无交叉抗性，确立了ABCA2破坏与Cry2Ab抗性的直接因果联系，为抗性监测和毒素金字塔策略提供依据。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43166536",
+    "title": "Copper-based pesticide formulations modify soil copper fractionation and phytotoxicity to a nontarget plant under standardized conditions",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Environmental toxicology and chemistry",
+    "authors": "Schoffer JT, Ulloa-Mujica B, de la Fuente LM, Antilén M, Baeza-Gonzalez A, Paredes C, Ginocchio R.",
+    "publish_date": "2026-12-10",
+    "added_at": "2026-12-11",
+    "url": "https://europepmc.org/article/MED/43166536",
+    "doi": "10.1093/etojnl/vgag280",
+    "pmid": "43166536",
+    "abstract": "Copper-based pesticides are widely used in intensive agriculture leading to substantial copper (Cu) accumulation in soils, but formulation-dependent drivers of Cu bioavailability and phytotoxicity are still poorly understood. This study assessed how commercial Cu-based pesticide formulations affect soil Cu fractionation and phytotoxicity to a nontarget plant under standardized laboratory conditions. Five widely used formulations were evaluated in an artificial soil (70% sand, 20% kaolin, 10% peat): Cu hydroxide, Cu oxychloride, cuprous oxide, Bordeaux mixture, and Cu sulfate pentahydrate. Substrates were spiked with 0-2,000 mg Cu kg-1 (dry wt), stabilized under repeated wet-dry cycles, and characterized for pH, electrical conductivity, total Cu, and operationally defined Cu fractions via sequential extraction. Phytotoxicity was evaluated with a 72-hr barley (Hordeum vulgare L.) root elongation assay following International Organization for Standardization 11269-1. Measured total Cu concentrations closely matched nominal values, confirming successful spiking. Across all formulations, Cu was predominantly associated with the operationally defined carbonate-bound fraction (≈60%-80% of total extracted Cu at ≥ 500 mg Cu kg-1), whereas exchangeable Cu remained less than 10%. Despite this common pattern, formulation-specific differences were observed. Copper hydroxide and Bordeaux mixture showed relatively greater proportions of organic-bound and residual Cu, whereas Cu oxychloride, cuprous oxide, and Cu sulfate pentahydrate exhibited a stronger predominance of the carbonate-bound fraction. Barley root length declined significantly with increasing Cu for all formulations. Effect concentrations at 50% values (nominal Cu) ranged from 611 mg kg-1 for Bordeaux mixture to 1,066 mg kg-1 for Cu oxychloride, representing a 1.74-fold variation among formulations. Bordeaux mixture and Cu hydroxide were the most phytotoxic formulations, whereas Cu oxychloride was the least phytotoxic, resulting in the following toxicity ranking: Bordeaux mixture ≈ Cu hydroxide > Cu sulfate pentahydrate ≈ cuprous oxide > Cu oxychloride.",
+    "species_latin": "Hordeum vulgare",
+    "species_en": "Barley",
+    "species_zh": "大麦",
+    "takeaway": "标准化土壤实验中，五种铜基农药制剂虽铜形态分布相似，但对大麦根伸长的毒性相差1.74倍，波尔多液与氢氧化铜毒性最高。",
+    "conclusion": "铜基农药制剂在土壤中的铜主要以碳酸盐结合态存在，交换态不足10%，但不同制剂会改变有机结合态与残渣态比例，进而影响铜的生物有效性与植物毒性；波尔多液和氢氧化铜毒性最强，氯氧化铜最弱，说明制剂类型是评估土壤铜风险不可忽视的因素。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43165896",
+    "title": "Synthetic Pyrethroid Resistance Mutation T2134C Identified in Rhipicephalus sanguineus Sensu Stricto (Acari: Ixodidae) in a Rocky Mountain Spotted Fever-Endemic Area",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "The American journal of tropical medicine and hygiene",
+    "authors": "Brophy MK, Stone NE, Busch JD, Ballard R, Pemberton GL, Ruby MC, Bendle H, Paddock CD, Kersh GJ, Nicholson WL, Salzer JS, Wagner DM.",
+    "publish_date": "2026-12-10",
+    "added_at": "2026-12-11",
+    "url": "https://europepmc.org/article/MED/43165896",
+    "doi": "10.4269/ajtmh.26-0242",
+    "pmid": "43165896",
+    "abstract": "The application of broad-spectrum synthetic pyrethroids (SPs) to treat and control brown dog tick (Rhipicephalus sanguineus sensu lato [Rh. sanguineus s.l.]) infestations around homes and on dogs is part of an integrated approach to Rocky Mountain spotted fever (RMSF) prevention used for over a decade by some tribal communities in Arizona, where RMSF is endemic. Mutations in the voltage-gated sodium channel (VGSC) protein associated with target-site insensitivity to SPs have been reported in various populations of Rh. sanguineus s.l. and other Rhipicephalus species around the world. Because of the prolonged use of SPs and other acaricides in these communities, the potential development of resistance to these chemicals should be monitored. Using amplicon sequencing on ticks collected on the San Carlos Apache Reservation in Arizona, the prevalence of mutations in the VGSC gene, previously associated with SP resistance, was evaluated, and the mitochondrial cytochrome c oxidase subunit I (COI) gene and other loci were used to examine tick population genetics. A well-characterized point mutation (T2134C) associated with SP resistance was identified in three ticks from one sampling site, as well as mutations potentially associated with fipronil/dieldrin resistance. The genetic analyses revealed four COI haplotypes, suggesting multiple introductions onto the reservation. The presence of resistance mutations and evidence of multiple tick introductions suggest that, although currently infrequent (just three ticks out of 1,472 examined), regular monitoring for the occurrence and distribution of acaricide resistance mutations among Rh. sanguineus s.l. populations is important to ensure continued success of SPs as a component of integrated tick management practices to reduce the risk of RMSF.",
+    "species_latin": "Rhipicephalus sanguineus",
+    "species_en": "brown dog tick",
+    "species_zh": "血红扇头蜱",
+    "takeaway": "在亚利桑那州蜱中检出拟除虫菊酯抗性突变T2134C，但频率极低，需持续监测。",
+    "conclusion": "研究在亚利桑那州圣卡洛斯阿帕奇保留地的血红扇头蜱中检出与拟除虫菊酯抗性相关的VGSC基因T2134C突变，仅见于3只蜱；COI分析显示4种单倍型，提示蜱群多次传入。尽管抗性突变目前罕见，仍需定期监测以维持拟除虫菊酯在落基山斑点热综合防控中的有效性。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "doi-10.30574/wjaets.2026.21.3.0524",
+    "title": "MICROBIAL BIOPESTICIDES IN INDIA",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "World Journal of Advanced Engineering Technology and Sciences",
+    "authors": "Raju Krishna Chalannavar, Hosamani PA, Deepika Gupta, Ravindra B. Malabadi",
+    "publish_date": "2026-12-10",
+    "added_at": "2026-12-11",
+    "url": "https://doi.org/10.30574/wjaets.2026.21.3.0524",
+    "doi": "10.30574/wjaets.2026.21.3.0524",
+    "pmid": "",
+    "abstract": "Biopesticides can be defined as bio-based substances, derived from bacteria, entomopathogenic fungi, plants, nematodes, and viruses, acting against crop pests with different mechanisms of action. Biopesticides represent a promising solution for achieving sustainable agriculture in India by offering environmentally friendly alternatives to chemical pesticides. Microbial biopesticides consist majorly of fungi, bacteria, viruses or entomopathogenic nematodes as bioactive principles. The fungal based biopesticides especially Trichoderma spp., are abundant in Indian market than other microbe based formulations. In India, strains of B. thuringensis, Bacillus sphaericus and Bacillus subtilis are registered as bacterial biopesticides. Inappropriately using synthetic chemical pesticides on a large scale to protect crops has led to a number of threats, such as insecticide residues in crop products, outbreaks, resurgence, the creation of secondary pests, and insecticide resistance. Biopesticides are environment friendly and safer than classical chemical pesticides. Hence, in the recent years, considerable attention has been paid towards exploitation of biopesticides in protection of food crops/commodities from pest infestations and the associated losses. However, several challenges remain, including issues with formulation stability, limited farmer awareness, and supply chain complexities. Addressing these challenges through continued research, education, and policy support is crucial for maximizing the potential of biopesticides.",
+    "species_latin": "Bacillus thuringiensis",
+    "species_en": "Bacillus thuringiensis",
+    "species_zh": "苏云金芽孢杆菌",
+    "takeaway": "印度微生物生物农药以真菌制剂为主，芽孢杆菌类细菌制剂已登记，可替代化学农药但面临稳定性与推广难题",
+    "conclusion": "微生物生物农药是印度实现可持续农业的重要途径，其中木霉菌等真菌制剂市场占比最高，苏云金芽孢杆菌、球形芽孢杆菌和枯草芽孢杆菌已登记为细菌类生物农药。相比化学农药，其环境友好且更安全，可减少残留、害虫再猖獗和抗药性等问题，但制剂稳定性、农民认知不足和供应链复杂等挑战仍需通过科研、教育与政策支持加以解决。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "OpenAlex",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261210-a5c9a8ddba",
     "title": "GB pesticide manufacturers face 2028 EU rule alignment under new SPS deal",
     "type": "news",
@@ -80,7 +453,33 @@
     "keywords": [
       "昆虫性别决定演化机制"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "doi-10.14719/pst.17658",
+    "title": "From bench to biopesticide: A translational roadmap for RNA interference-based crop protection",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Plant Science Today",
+    "authors": "D. Periyar Ramasamy, Gnana Xavier J, Vetrivel Karunakaran, K. A. Geetha, Kanagaraj Mohanraj",
+    "publish_date": "2026-12-09",
+    "added_at": "2026-12-11",
+    "url": "https://doi.org/10.14719/pst.17658",
+    "doi": "10.14719/pst.17658",
+    "pmid": "",
+    "abstract": "RNA interference (RNAi) technology has progressed from proof-of-concept in the laboratory to commercial products in a relatively short period, with the first sprayable double-stranded RNA (dsRNA) biopesticides now approved in the United States and the first RNAi-based products moving through formal regulatory review in China and the European Union. However, the current literature focuses on the molecular mechanism, delivery chemistry, or regulatory policy with little consideration of the translational pathway between these areas. This review summarises advances in delivery technology, ecological and non-target risk assessment and comparative regulatory frameworks and applies this framework to three commercialised or near-commercialised products: the first Environmental Protection Agency (EPA)-registered sprayable dsRNA insecticide (Calantha, ledprona), targeting the Colorado potato beetle; the first EPA-registered RNAi-based in-hive treatment (Norroa, vadescana), targeting the honey bee mite Varroa destructor; and China's first RNAi-based antiviral biopesticide against tobacco mosaic virus (TMV), currently under public consultation with the Ministry of Agriculture and Rural Affairs. In all of these cases, the basic RNA-silencing mechanism, which has been known for over 20 years, is not the limiting factor, but the delivery durability, non-target risk characterisation and construction of regulatory dossiers take up most of the translational effort. The platforms that are currently being invested in most, including nanocarriers and polymer delivery systems, do not have the regulatory infrastructure of the platforms that have already developed, such as naked and lightly formulated dsRNA sprays. The review concludes that the most near-term actionable step to make in the field of translating RNAi crop protection from a promising technology to a reliably deployable one is to fill this gap, which can be achieved by the adoption of standardised environmental-fate protocols, problem-formulation-based risk assessment and regulatory frameworks that are developed in parallel with platform development. The results suggest that bridging the translational-infrastructure divide, not further progress in silencing biology, is now the most critical lever for researchers, regulators and industry to make RNAi-based crop protection a reality for widespread use in agriculture.",
+    "species_latin": "Leptinotarsa decemlineata, Varroa destructor, Nicotiana tabacum",
+    "species_en": "Colorado potato beetle, honey bee mite Varroa destructor, tobacco",
+    "species_zh": "马铃薯甲虫、蜜蜂狄斯瓦螨、烟草",
+    "takeaway": "综述指出RNAi农药转化瓶颈在递送持久性、非靶标风险评估与监管材料，而非RNA沉默机制本身",
+    "conclusion": "RNAi作物保护的基础沉默机制已成熟二十余年，真正制约商业化的是递送耐久性、非靶标风险表征与监管档案构建；应推行标准化环境归趋试验、基于问题构建的风险评估，并让监管框架与递送平台同步开发，以弥合转化基础设施鸿沟。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "OpenAlex",
     "llm_enhanced": true
   },
   {
@@ -165,7 +564,7 @@
     "keywords": [
       "蛋白互作预测"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -191,7 +590,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -217,7 +616,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -243,7 +642,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -269,7 +668,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -295,7 +694,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -402,7 +801,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
