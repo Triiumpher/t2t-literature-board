@@ -109,7 +109,7 @@
     "keywords": [
       "蛋白互作预测"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -239,7 +239,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -265,7 +265,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -291,7 +291,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -317,7 +317,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -343,7 +343,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -370,6 +370,32 @@
       "新型杀虫剂"
     ],
     "via": "OpenAlex",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43165096",
+    "title": "Does Field-Evolved Resistance to Cry1A.105 + Cry2Ab2 + Cry3Bb1 Maize in Spodoptera frugiperda Reduce Susceptibility to Bt-Based Biopesticides?",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Neotropical entomology",
+    "authors": "Mora-Roa JS, Rodríguez-Manosalva DA, Santos-Amaya OF.",
+    "publish_date": "2026-12-10",
+    "added_at": "2026-12-11",
+    "url": "https://europepmc.org/article/MED/43165096",
+    "doi": "10.1007/s13744-026-01455-x",
+    "pmid": "43165096",
+    "abstract": "Field-evolved resistance of Spodoptera frugiperda to Bacillus thuringiensis (Bt) maize challenges the durability of this technology worldwide. To design effective Insect Resistance Management (IRM) programs, alternative tactics such as Bt-based commercial biopesticides must be integrated; however, cross-resistance patterns and the influence of larval ontogeny on these biological alternatives remain poorly understood. This study evaluated the susceptibility of a Colombian S. frugiperda population with field-evolved resistance to pyramided Cry1A.105 + Cry2Ab2 + Cry3Bb1 maize against two commercial biopesticides: Dipel WG® (subsp. kurstaki) and XenTari WG® (subsp. aizawai). Concentration-response leaf-dip bioassays conducted on neonates revealed cross-resistance to Dipel WG®, with resistant individuals exhibiting a sevenfold resistance ratio based on median lethal concentrations (LC50) and a survival rate exceeding 30% at the manufacturer-recommended concentration. For XenTari WG®, the recommended field rate caused 100% mortality in neonates; however, concentration-response curves revealed a statistically significant, low-level reduction in susceptibility, with the resistant population displaying a 1.5-fold resistance ratio. Furthermore, when exposed to manufacturer-recommended field rates, resistant third-instar larvae exhibited an ontogenetic shift toward lower susceptibility, displaying survival rates above 60% and 10% for Dipel WG® and XenTari WG®, respectively. These findings demonstrate that while field-evolved resistance to Cry1A and Cry2A proteins extends cross-resistance to biopesticides based on identical toxin groups, multi-toxin formulations such as XenTari WG® remain viable tools for resistance management despite exhibiting low-level incipience of cross-resistance, provided field applications strictly target early larval instars.",
+    "species_latin": "Spodoptera frugiperda",
+    "species_en": "Fall armyworm",
+    "species_zh": "草地贪夜蛾",
+    "takeaway": "草地贪夜蛾对转Cry1A.105+Cry2Ab2+Cry3Bb1玉米的田间抗性会带来对Dipel WG的交互抗性，但对XenTari WG仅表现为低水平敏感性下降。",
+    "conclusion": "该抗性种群对含相同毒素类型的Dipel WG产生约7倍交互抗性，推荐浓度下存活率超过30%；对XenTari WG的LC50仅升高1.5倍，推荐浓度可杀死全部初孵幼虫，但三龄幼虫存活率明显上升。多毒素制剂XenTari WG仍可用于抗性治理，前提是施药针对低龄幼虫。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
     "llm_enhanced": true
   },
   {
@@ -2232,6 +2258,32 @@
       "超长读长",
       "人类基因组"
     ]
+  },
+  {
+    "id": "pmid-43152497",
+    "title": "Transcriptome profiling and expression analysis revealed cypermethrin resistance-associated upregulation of detoxification-related genes in Metisa plana Walker (Lepidoptera: Psychidae)",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of economic entomology",
+    "authors": "Zainuddin N, Masri MMM, Hassan M, Antony B, Ahmad MN, Muhammad NAN.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-11",
+    "url": "https://europepmc.org/article/MED/43152497",
+    "doi": "10.1093/jee/toag317",
+    "pmid": "43152497",
+    "abstract": "Metisa plana Walker (Lepidoptera: Psychidae) is a major defoliator in oil palm plantations in Southeast Asia, where cypermethrin remains one of the commonly applied control procedures. However, repeated exposure has raised concerns over declining efficacy in the field. In this study, we combined bioassays and comparative transcriptomics to investigate the molecular basis of cypermethrin resistance and susceptibility in M. plana collected from 2 contrasting insecticide exposure histories and infestation levels. De novo transcriptome assembly revealed 262,184 unigenes with 98.7% completeness. Specifically, we identified significant upregulation of phase I detoxification enzymes (cytochrome P450 and carboxylesterase), phase II conjugators (glutathione S-transferase), and phase III efflux transporters (ATP-binding cassette [ABC] transporters). Phylogenetic analysis revealed extensive functional and species-specific diversification of candidate detoxification genes. Quantitative real-time polymerase chain reaction (qRT-PCR) validation supported the expression trends observed in RNA-sequencing data. Our findings suggest that the reduced cypermethrin susceptibility observed in the Teluk Intan site sample may be associated with multiple detoxification processes. Based on differential expression analysis of RNA-seq datasets, resistance in M. plana is associated with enhanced detoxification, indicating a metabolically driven resistance phenotype. These findings provide a molecular foundation for resistance monitoring by identifying potential candidate biomarkers, thereby supporting the development of more sustainable management strategies in oil palm plantations.",
+    "species_latin": "Metisa plana",
+    "species_en": "bagworm",
+    "species_zh": "袋蛾(油棕袋蛾)",
+    "takeaway": "研究用转录组测序发现,油棕害虫Metisa plana对氯氰菊酯抗性与多类解毒基因上调相关。",
+    "conclusion": "生物测定结合比较转录组表明,抗性样本中细胞色素P450、羧酸酯酶、谷胱甘肽S-转移酶及ABC转运蛋白等I-III相解毒基因显著上调,qRT-PCR验证一致,提示抗性由代谢增强驱动,并可作为抗性监测的候选分子标志物。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
   },
   {
     "id": "pmid-43152850",
