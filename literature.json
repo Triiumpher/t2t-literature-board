@@ -1314,6 +1314,32 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43176943",
+    "title": "Integrative Metabolomic and Transcriptomic Analyses Uncover the Molecular Basis Underlying Development-Dependent Biosynthesis of Pungent Volatiles in Euphorbia poissonii",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Molecules (Basel, Switzerland)",
+    "authors": "Bu Q, Yao G, Han P, Wang F, Wan X, Chen C, Liu J, Guan G, Liang Y, You X, Bao S, Jiang H.",
+    "publish_date": "2026-12-07",
+    "added_at": "2026-12-12",
+    "url": "https://europepmc.org/article/MED/43176943",
+    "doi": "10.3390/molecules31234512",
+    "pmid": "43176943",
+    "abstract": "Euphorbia is renowned for its diverse defensive secondary metabolites, yet the developmental regulation and ecological defensive functions of its pungency-related volatile compounds remain largely unexplored. How plants coordinate multiple biosynthetic pathways to form layered chemical defense traits also remains poorly understood. Using root, stem and leaf tissues from juvenile and adult Euphorbia poissonii (E. poissonii) plants, this study integrated HS-SPME/GC-MS-based untargeted volatile metabolomics, high-throughput transcriptome sequencing and multidimensional bioinformatic analyses to systematically investigate the transcriptional correlates underlying development-dependent accumulation of pungent volatiles. A total of 1106 volatile organic compounds were identified, and 223 were differentially accumulated between juvenile and adult plants. Juvenile plants featured broad-spectrum biosynthesis of diverse secondary metabolites, whereas adult plants specifically enriched three core pungency-related volatiles. A total of 6230 differentially expressed genes were detected, significantly enriched in phenylpropanoid biosynthesis, fatty acid oxygenation and sesquiterpenoid biosynthesis pathways. WGCNA identified a module positively correlated with adult stage and pungent volatile abundance (r > 0.80, p < 0.01), which harbored rate-limiting enzyme genes of the three pathways that were concordantly upregulated in adult leaves. Tissue type, developmental stage and their interaction all exerted significant effects on candidate gene expression, with leaves showing the highest transcript abundance. This study provides the first systematic insight into the transcriptional basis of development-specific pungent volatile accumulation in E. poissonii, proposes a hypothetical three-tiered \"repellence-antifeedant-toxicity\" volatile defense framework, and indicates that coordinated transcriptional upregulation of multiple pathways is associated with the developmental plasticity of plant defense strategies, offering new perspectives for plant growth-defense trade-off evolution research and foundational data for biopesticide and specialty spice resource development.",
+    "species_latin": "Euphorbia poissonii",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "研究用挥发组学与转录组学揭示大戟科植物Euphorbia poissonii成年期辛辣挥发物积累的转录基础。",
+    "conclusion": "幼株广谱合成多种次生代谢物，成株则特异性富集三类辛辣挥发物；苯丙烷、脂肪酸氧化和倍半萜合成通路限速酶基因在成株叶片协同上调，组织、发育阶段及其互作显著影响候选基因表达，提示多通路协同转录上调驱动防御策略的发育可塑性，并提出“驱避—拒食—毒性”三层挥发物防御框架。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43149745",
     "title": "Benchmarking MSA pairing for protein-protein complex structure prediction reveals a depth-over-pairing principle for AlphaFold3",
     "type": "paper",
@@ -1767,6 +1793,32 @@
     "via": "Google News:en",
     "link_kind": "doi",
     "journal": "Scientific Data",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43176891",
+    "title": "Insecticidal Activity and Associated Morphological Alterations in Aedes aegypti Exposed to Amazonian Virola mollissima Essential Oil",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Molecules (Basel, Switzerland)",
+    "authors": "Oliveira AFJ, Fernandes WSM, Domingos RC, Souza HV, da Costa MLL, Roque RA, Cruz JD, Mpalantinos MA, Silva BOD, Amaral ACF, Silva JRA.",
+    "publish_date": "2026-12-04",
+    "added_at": "2026-12-12",
+    "url": "https://europepmc.org/article/MED/43176891",
+    "doi": "10.3390/molecules31234461",
+    "pmid": "43176891",
+    "abstract": "Aedes aegypti is a major urban vector of dengue, Zika, and chikungunya viruses, and the emergence of insecticide resistance underscores the need for alternative vector-control agents. This study reports, for the first time, the egg-hatch inhibitory, larvicidal, and adulticidal activities of the leaf essential oil (EO) of Virola mollissima against A. aegypti, alongside its chemical composition, morphological alterations in exposed eggs and larvae, and an in silico hazard screening of its major constituents. The EO yield was 0.57% (w/w), and its composition was dominated by sesquiterpene hydrocarbons, particularly trans-caryophyllene (22.83%), alloaromadendrene (14.25%), and viridiflorene (12.85%). Egg-hatch inhibition ranged from 72.8% at 31.25 µg·mL-1 to 100% at concentrations ≥125 µg·mL-1, while scanning electron microscopy revealed alterations in the egg envelope. Larvicidal LC50 values were 6.74, 5.93, and 5.44 µg·mL-1 after 24, 48, and 72 h of exposure, respectively. Exposed larvae exhibited body shortening, axial curvature, and reduced definition of abdominal segments. In the bottle bioassay, 77.8-97.8% of adult females were scored as dead after 90 min of exposure to doses ranging from 2 to 50 µg/bottle. In silico screening of the major EO constituents indicated a negative Ames mutagenicity prediction, alongside potential skin-sensitization and aquatic-toxicity hazards. Collectively, these findings establish V. mollissima leaf EO as a promising botanical source of bioactive compounds against A. aegypti, with demonstrated activity across egg, larval, and adult stages. The integration of bioassays, morphological analyses, chemical characterization, and computational hazard screening characterizes its bioactivity under laboratory conditions and identifies the non-target hazards that require experimental evaluation, highlighting its potential relevance to the development of plant-based strategies for A. aegypti control.",
+    "species_latin": "Aedes aegypti",
+    "species_en": "Yellow fever mosquito",
+    "species_zh": "埃及伊蚊",
+    "takeaway": "亚马逊Virola mollissima叶精油富含倍半萜，可抑制埃及伊蚊卵孵化并杀灭幼虫和成蚊。",
+    "conclusion": "该叶精油以反式石竹烯等倍半萜为主，能显著抑制卵孵化、改变卵壳与幼虫形态，并在低浓度下显示杀幼虫和杀成蚊活性；计算筛查提示其存在皮肤致敏和水生毒性风险，需实验验证，具备开发植物源蚊虫控制剂的潜力。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
@@ -2610,6 +2662,58 @@
     ]
   },
   {
+    "id": "pmid-43174098",
+    "title": "Genome-Wide Identification of the KTI Gene Family in Rosa chinensis 'Old Blush' and Functional Analysis of RcTI-1 in Aphid Resistance",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Plants (Basel, Switzerland)",
+    "authors": "Gu R, Jiao B, Qiao H, Zhou S, Ge C, Dong W.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-12",
+    "url": "https://europepmc.org/article/MED/43174098",
+    "doi": "10.3390/plants15233768",
+    "pmid": "43174098",
+    "abstract": "Rose (Rosa hybrida) is an important ornamental plant worldwide, and aphids are among the major pests threatening its production and quality. Exploiting endogenous aphid-resistance genes to breed resistant cultivars represents a green and sustainable control strategy. Kunitz-type trypsin inhibitors (KTIs) have been reported to possess insecticidal activity across diverse plant species, but their functions in rose remain unclear. In this study, we identified three KTI genes (RcTI-1, RcTI-2, and RcTI-3) in the rose cultivar 'Old Blush' through genome-wide analysis. Using bioinformatics, tissue expression analysis, and virus-induced gene silencing (VIGS), we investigated the function of RcTI-1 in aphid defense. RcTI-1 was strongly upregulated upon aphid feeding, with a much stronger induction in the resistant cultivar than in the susceptible one. Tissue expression analysis revealed that RcTI-1 was most abundantly expressed in leaves and buds among the tissues examined. Silencing RcTI-1 via VIGS significantly increased aphid numbers in roses. These findings preliminarily suggest that RcTI-1 positively regulates rose defense against aphids, restricting aphid population growth. However, its specific mechanism of action requires further verification through enzymatic assays. This study enriches the understanding of the KTI gene family in roses and provides a candidate gene for dissecting the aphid-resistance mechanism in roses.",
+    "species_latin": "Rosa chinensis",
+    "species_en": "Rose",
+    "species_zh": "月季",
+    "takeaway": "月季'Old Blush'中鉴定出3个KTI基因，RcTI-1受蚜虫取食诱导且沉默后蚜量增加，正调控抗蚜性",
+    "conclusion": "全基因组分析在月季'Old Blush'中鉴定出RcTI-1、RcTI-2、RcTI-3三个KTI基因；RcTI-1在蚜虫取食后显著上调，抗性品种中诱导强于感虫品种，且在叶和芽中表达最高；VIGS沉默RcTI-1使蚜虫数量显著增加，初步表明RcTI-1正调控月季抗蚜防御、抑制蚜虫种群增长，为抗蚜机制研究和抗性育种提供候选基因。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43170002",
+    "title": "Investigation of insecticide resistance and associated mechanisms in Cydia pomonella populations from treated orchards",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Current research in insect science",
+    "authors": "Akroute D, Benkirane R, Abdelaziz El Alaoui M, Baala M, BenBouazza A, Lahlali R, Habbadi K, El Bakkali A, El Iraqui El Houssaini S.",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-12",
+    "url": "https://europepmc.org/article/MED/43170002",
+    "doi": "10.1016/j.cris.2026.100140",
+    "pmid": "43170002",
+    "abstract": "The codling moth (Cydia pomonella) is a major pest of pome fruits and walnuts worldwide, which management relies intensively on chemical control. In Morocco, increasing field control failures have raised concerns regarding the emergence of insecticide resistance. This study assessed the efficacy of seven commonly used insecticides against two field populations of C. pomonella (Laanouceur and Imouzzer) over two consecutive years (2024-2025) and explored the potential underlying resistance mechanisms. Bioassays using discriminating doses revealed reduced efficacy of pyrethroids, specifically deltamethrin for which mortality declined from 9% in 2024 to 2.5% in 2025. A low efficacy of emamectin benzoate was also detected, with mortality dropping from 65% to 34%. Conversely, tebufenozide and indoxacarb retained high efficacy, while methoxyfenozide induced 100% mortality. Molecular analysis detected the L1014F (kdr) mutation in all tested individuals from both populations, confirming target-site insensitivity as a major mechanism of pyrethroid resistance. RT-qPCR revealed significant overexpression of P450 and GST detoxification genes. CpCYP9A122 showed the highest P450 overexpression (16.58-fold in Imouzzer, 12.14-fold in Laanouceur), followed by CpCYP9A120 and CpCYP9A121, mainly in Laanouceur. Among GSTs, CpGSTe3 was the most upregulated gene (16.51-fold in Laanouceur), followed by CpGSTd3 and CpGSTd1. These findings suggest that metabolic detoxification might contribute to resistance alongside the kdr mutation. Correlation analyses suggested possible cross-resistance between lambda-cyhalothrin and emamectin benzoate, potentially involving shared detoxification mechanisms. This study provides the first integrated assessment of insecticide resistance in Moroccan C. pomonella populations and highlights the need to diversify chemical control strategies and strengthen integrated pest management.",
+    "species_latin": "Cydia pomonella",
+    "species_en": "codling moth",
+    "species_zh": "苹果蠹蛾",
+    "takeaway": "摩洛哥苹果蠹蛾田间种群对拟除虫菊酯和甲维盐抗性上升，kdr突变与P450、GST解毒基因过表达共同参与。",
+    "conclusion": "两年度生物测定显示，溴氰菊酯和甲维盐防效明显下降，而甲氧虫酰肼、虫酰肼和茚虫威仍高效；所有个体均携带L1014F kdr突变，且CpCYP9A122等P450基因与CpGSTe3等GST基因显著过表达，表明靶标不敏感与代谢解毒共同驱动抗性，并提示拟除虫菊酯与甲维盐可能存在交互抗性，需多样化化学防治并强化综合治理。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43152497",
     "title": "Transcriptome profiling and expression analysis revealed cypermethrin resistance-associated upregulation of detoxification-related genes in Metisa plana Walker (Lepidoptera: Psychidae)",
     "type": "paper",
@@ -3409,6 +3513,32 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43176805",
+    "title": "Bioactive Tetrazole Derivatives: Research Progress and Application in Agrochemical Chemistry",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Molecules (Basel, Switzerland)",
+    "authors": "Nan JX, Qin YX, Yang YY, Li SW, Liu RQ, Wang HL.",
+    "publish_date": "2026-11-28",
+    "added_at": "2026-12-12",
+    "url": "https://europepmc.org/article/MED/43176805",
+    "doi": "10.3390/molecules31234372",
+    "pmid": "43176805",
+    "abstract": "The tetrazole heterocycle has emerged as a privileged scaffold in modern agrochemical discovery, offering a unique combination of physicochemical properties that address critical challenges in crop protection chemistry. This review examines how the physicochemical properties of the three tetrazole subclasses used in crop protection, including 5-substituted 1H-tetrazoles, 1,5-disubstituted tetrazoles and tetrazolinones, translate into pesticidal activity, and it separates the contribution of the ring from that of its substituents. Within the limits of the available literature, replacement of the carboxylate of indole-3-acetic acid by tetrazole preserves auxin activity but costs about three orders of magnitude in potency (IC50 = 46 μmol L-1 versus 41 nmol L-1) while conferring selectivity for TIR1 over AFB5, whereas chelation of the HPPD active-site iron by the tetrazole delivers sub-nanomolar inhibition through preorganization of its two nitrogen donors. Compounds reported since 2014 are then assessed target by target, such as HPPD inhibitors, auxin-receptor modulators, QoI and CYP51 fungicides, ryanodine receptor insecticides and nematicides, with explicit attention to whether activity rests on enzyme inhibition, in vivo assay or docking alone. We conclude that the documented advantages of the tetrazole ring are specific rather than general, and that progress now depends more on rigorously and comparably measuring what the ring itself does than on the gains obtained by attaching it to new scaffolds.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述四唑类农化物的构效关系，指出四唑环优势具特异性而非普遍性。",
+    "conclusion": "四唑环的农化优势取决于具体靶标与取代基，并非普遍增益；以四唑替代吲哚乙酸羧基虽保留生长素活性但效力降低约千倍并改变受体选择性，而螯合HPPD活性位点铁可获亚纳摩尔抑制。未来进展更依赖严格可比地测定环本身贡献，而非简单将其接入新骨架。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
