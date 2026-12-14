@@ -29,6 +29,58 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43181480",
+    "title": "Single-platform nanopore sequencing enables diploid telomere-to-telomere genome assembly and haplotype-resolved 3D chromatin maps",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Nature communications",
+    "authors": "Gross C, Potabattula R, Cheng F, Leuchtenberg S, Hartung HS, Kristmann B, Buena-Atienza E, Casadei N, Ossowski S, Riess O.",
+    "publish_date": "2026-12-14",
+    "added_at": "2026-12-14",
+    "url": "https://europepmc.org/article/MED/43181480",
+    "doi": "10.1038/s41467-026-80297-y",
+    "pmid": "43181480",
+    "abstract": "Telomere-to-telomere genome assembly has advanced human genomics by resolving previously inaccessible regions. However, most diploid assemblies rely on multiple sequencing technologies, limiting scalability and accessibility. Here, we present a streamlined Nanopore-only workflow, combining ultra-long reads and chromatin contact data. Across 23 genetically diverse individuals, we generate 360 gapless chromosomes and 446 near-complete genome scaffolds. An additional assembly of HG002 achieves high consensus accuracy in non-repetitive sequence and genome-wide, including satellite arrays, without using Duplex sequencing or hybrid polishing. Assembly continuity, gene completeness, and structural variant detection are comparable to established multi-platform reference assemblies. Chromatin contact data enable chromosome-scale haplotype phasing without parental information, while methylation patterns identify parental origin. Integrated methylation and three-dimensional genome analyses reveal allele-specific chromatin organization and clear signatures of X-chromosome inactivation. Our openly accessible dataset enables scalable generation of high-quality diploid genome assemblies, phased methylomes, and three-dimensional genome maps using a single sequencing platform.",
+    "species_latin": "Homo sapiens",
+    "species_en": "human",
+    "species_zh": "人",
+    "takeaway": "仅用纳米孔测序结合染色质接触数据，即可完成二倍体端粒到端粒组装与单倍型三维染色质图谱。",
+    "conclusion": "该流程无需多平台或双链测序，即可获得连续性与结构变异检测媲美多平台参考的组装；染色质接触数据可在无亲本信息下完成单倍型定相，甲基化模式可判定亲本来源，并揭示等位基因特异性染色质组织与X染色体失活特征。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "doi-10.1038/s41467-026-80771-7",
+    "title": "Gapless telomere-to-telomere genome of allopolyploid Abelmoschus esculentus provides insights into its origin, evolution, and divergence",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Nature Communications",
+    "authors": "Tianyu Pan, Weixia Liu, Shangkun Jin, Xinxue Li, Dan Zhu, Wenjie Ding, Xin Shen, Zesheng Rui, Lu He, Qi Mou, Yan Hu, Zhiyuan Zhang, Ziji Liu, Tianzhen Zhang",
+    "publish_date": "2026-12-13",
+    "added_at": "2026-12-14",
+    "url": "https://doi.org/10.1038/s41467-026-80771-7",
+    "doi": "10.1038/s41467-026-80771-7",
+    "pmid": "",
+    "abstract": "Okra ( Abelmoschus esculentus ) is an important vegetable crop whose young fruits are rich in mucilage, polysaccharides, and soluble dietary fiber. Although its allotetraploid nature and genome organization have been studied, a complete telomere-to-telomere reference genome is lacking, and its subgenome structure, chromosomal evolution, and fruit-trait genetics remain unclear. Here, we report a telomere-to-telomere genome assembly of A. esculentus cv. Rekui 52, comprising 65 gap-free chromosomes and 116,466 predicted genes. Subgenome analyses reveal 29 and 36 chromosomes, suggesting a recent allopolyploidization event. Genes for carbon metabolism and cell-wall polysaccharide biosynthesis show increased copy numbers, whereas trichome- and fiber-related genes have reduced representation, suggesting preferential carbon allocation to pectin and polysaccharide accumulation over lint fiber formation. A genome-wide association study of 267 accessions identifies 21 loci, including AE_A21G1433 for fruit-ridge number. This resource will facilitate investigation of okra genome evolution, subgenome differentiation, fruit-quality formation, and polysaccharide- and fiber-related trait divergence in Malvaceae.",
+    "species_latin": "Abelmoschus esculentus",
+    "species_en": "okra",
+    "species_zh": "秋葵",
+    "takeaway": "秋葵端粒到端粒无缺口基因组揭示其近期异源多倍化起源及果胶多糖积累优先于纤维形成的遗传基础。",
+    "conclusion": "研究完成秋葵品种Rekui 52的65条无缺口染色体组装，亚基因组分析显示29与36条染色体，提示近期异源多倍化事件；碳代谢与细胞壁多糖合成基因拷贝增加而毛状体与纤维相关基因减少，表明碳优先流向果胶多糖积累；全基因组关联分析鉴定21个位点，包括调控果棱数的AE_A21G1433。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "OpenAlex",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261213-f7d41d8dcf",
     "title": "‘Canadians deserve better’: 2025 budget bill's new contentious rules for streamlined pesticide reviews passes Senate",
     "type": "news",
