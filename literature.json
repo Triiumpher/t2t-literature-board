@@ -1,5 +1,34 @@
 [
   {
+    "id": "news-20261214-28837c7ed1",
+    "title": "Govt oversight failure fuels unsafe pesticide use",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "New Age BD",
+    "authors": "",
+    "publish_date": "2026-12-14",
+    "added_at": "2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOenUtTUxhS3o5djRQS3lkVEl5ZEFZWmV6SE9CT20zdm55b1lyWHV2MlFpQWVxckdReXVsSXVUNWNCY2MtUEdRUjkwV2VaTDRjTEdqcU9SdXpMeDNIdlpaR1VVTGhyblo1SHpZMFliZ3cyNkYzdDV6V3BxWnpRcHZKNW1LaFc0azYyazlHMUx3WUtocE1sUlNvRmYyak4?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "政府监管失灵导致农药使用不安全，威胁公众健康与环境。",
+    "conclusion": "标题指出政府监管体系存在缺陷，未能有效约束农药使用，从而助长了不安全用药行为，凸显监管问责与制度完善的重要性。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261213-f7d41d8dcf",
     "title": "‘Canadians deserve better’: 2025 budget bill's new contentious rules for streamlined pesticide reviews passes Senate",
     "type": "news",
@@ -2198,6 +2227,32 @@
       "新型杀虫剂"
     ],
     "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43176375",
+    "title": "Meiotic Drive in &lt;i&gt;Drosophila&lt;/i&gt;: Molecular Strategies and Evolutionary Consequences",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "International journal of molecular sciences",
+    "authors": "Yakovleva EY, Olenina LV.",
+    "publish_date": "2026-12-03",
+    "added_at": "2026-12-14",
+    "url": "https://europepmc.org/article/MED/43176375",
+    "doi": "10.3390/ijms272310937",
+    "pmid": "43176375",
+    "abstract": "Meiotic drive is the activity of selfish genetic elements that manipulate the meiosis process in germ cells for their own preferential transmission into mature gametes, disrupting Mendelian inheritance. This phenomenon appears to arise across diverse taxa, including plants, fungi, and animals in natural populations. To ensure population stability, drive suppressor elements in host genomes rapidly emerge and are selected, providing gamete balance restoration and causing a recurrent evolutionary arms race between drive and suppression. Meiotic drive has a profound impact on genome structure, leading to chromosomal rearrangements, inducing intragenomic conflicts and sex ratio distortions, altering gene expression, and contributing to speciation. Identification of active meiotic drivers in natural populations remains challenging due to imperfect penetrance, a cryptic state, and the experimental complexity of genomic analysis in non-model organisms. To date, the majority of well-characterized systems are documented within the Drosophila genus, where drive predominantly targets the heterogametic sex, leading to sex ratio distortion. This review covers current insights into molecular mechanisms and evolutionary dynamics of meiotic drive systems that have been best investigated in Drosophila and also their evolutionary impacts on reproductive isolation and maintenance of species boundaries.",
+    "species_latin": "Drosophila melanogaster",
+    "species_en": "fruit fly",
+    "species_zh": "果蝇",
+    "takeaway": "综述果蝇减数分裂驱动系统的分子机制与进化动态，及其对生殖隔离和物种边界的影响。",
+    "conclusion": "减数分裂驱动是自私遗传元件操纵配子传递、破坏孟德尔遗传的现象，宿主会迅速进化出抑制元件，形成持续的进化军备竞赛。果蝇是研究最充分的类群，驱动多作用于异配性别并导致性比偏斜；驱动还引发染色体重排、基因组内冲突、基因表达改变并促进物种形成，对生殖隔离与物种边界维持有深远影响。",
+    "keywords": [
+      "昆虫性别决定演化机制"
+    ],
+    "via": "EuropePMC",
     "llm_enhanced": true
   },
   {
@@ -37526,6 +37581,36 @@
     "via": "Google News:en",
     "link_kind": "doi",
     "journal": "Scientific Reports",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20231012-fe6780c9d6",
+    "title": "Symbiotic Wolbachia in mosquitoes and its role in reducing the transmission of mosquito-borne diseases: updates and prospects",
+    "type": "news",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "Frontiers",
+    "authors": "",
+    "publish_date": "2023-10-12",
+    "added_at": "2026-12-14",
+    "url": "https://doi.org/10.3389/fmicb.2023.1267832",
+    "doi": "10.3389/fmicb.2023.1267832",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述蚊虫共生沃尔巴克氏体在阻断蚊媒病传播中的作用及研究前景",
+    "conclusion": "该综述聚焦蚊虫体内共生的沃尔巴克氏体，梳理其在抑制蚊媒传染病传播方面的作用机制与最新进展，并展望未来应用方向。",
+    "keywords": [
+      "昆虫性别决定演化机制",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "doi",
+    "journal": "Frontiers in Microbiology",
     "llm_enhanced": true
   },
   {
