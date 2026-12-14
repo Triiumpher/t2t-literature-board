@@ -1,0 +1,62 @@
+[
+  {
+    "id": "manual-20261215-symbiont-resistance",
+    "title": "【科研进展】我院梁沛教授、张雷副教授团队在《PNAS》发表论文，揭示共生菌重塑害虫适应性机制",
+    "type": "wechat",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "中国农业大学植物保护学院",
+    "authors": "",
+    "publish_date": "2026-11-29",
+    "added_at": "2026-12-15",
+    "url": "https://cpp.cau.edu.cn/art/2026/11/29/art_21979_1147502.html",
+    "doi": "",
+    "pmid": "",
+    "abstract": "中国农业大学梁沛、张雷团队在《PNAS》发表研究，首次发现拟除虫菊酯类杀虫剂暴露会富集棉铃虫肠道中的嗜甘氨酸棒状杆菌（Corynebacterium glyciniphilum）。该共生菌依靠两个关键解毒基因，同时将杀虫剂与植物毒素转化为无毒物质，赋予棉铃虫“双重解毒”与交互抗性能力。",
+    "species_latin": "Helicoverpa armigera",
+    "species_en": "cotton bollworm",
+    "species_zh": "棉铃虫",
+    "takeaway": "肠道共生菌可被杀虫剂选择富集，并凭借双解毒基因同时赋予棉铃虫对农药和植物毒素的交互抗性。",
+    "conclusion": "杀虫剂暴露—肠道共生菌—宿主适应性构成新的互作机制，靶向关键共生菌或其解毒基因可成为害虫抗性治理与绿色防控的新途径。",
+    "keywords": [
+      "共生菌",
+      "抗药性",
+      "交互抗性",
+      "棉铃虫",
+      "解毒基因",
+      "代谢抗性",
+      "新型杀虫剂"
+    ]
+  },
+  {
+    "id": "manual-20261215-gpcr-sulfoxaflor",
+    "title": "【Advanced Science】农药团队揭示棉蚜对氟啶虫胺腈抗性的调控机制",
+    "type": "wechat",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "生物通",
+    "authors": "",
+    "publish_date": "2026-11-28",
+    "added_at": "2026-12-15",
+    "url": "https://m.ebiotrade.com/newsf/2026-11/20261128084813013.htm",
+    "doi": "",
+    "pmid": "",
+    "abstract": "华中农业大学李建洪团队在《Advanced Science》发表研究，揭示G蛋白偶联受体（GPCR）信号通路通过调控细胞色素P450基因的表达，参与棉蚜对氟啶虫胺腈（sulfoxaflor）抗性的形成。该发现从转录调控层面阐明了蚜虫代谢抗性的上游信号机制。",
+    "species_latin": "Aphis gossypii",
+    "species_en": "cotton aphid",
+    "species_zh": "棉蚜",
+    "takeaway": "GPCR信号通路上调P450表达，是棉蚜对氟啶虫胺腈产生代谢抗性的关键调控环节。",
+    "conclusion": "阻断GPCR—P450调控轴可恢复棉蚜敏感性，为抗性治理和新型杀虫剂设计提供了潜在靶标。",
+    "keywords": [
+      "GPCR",
+      "细胞色素P450",
+      "氟啶虫胺腈",
+      "棉蚜",
+      "代谢抗性",
+      "抗药性",
+      "新型杀虫剂"
+    ]
+  }
+]
