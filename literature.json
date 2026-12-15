@@ -1,5 +1,196 @@
 [
   {
+    "id": "news-20261216-127e6801cf",
+    "title": "HC issues rule on protecting farmers from pesticide-related health risks",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "New Age BD",
+    "authors": "",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-16",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbUJ4SXlpbkNUbDY0T1hkMWVEWGxYSEpzdk5QdW1pVjFjaVNfOTlQQkpNUlFxVlB6QlZOV2stNXJRaWV1MTM5Q3VRSkhXQ3VlTzQ2TVVmQzB2dklrMkM1Q1FTMTNPS1dfZlhNX1FOSVN3dGFhUi0yOGtvRUl5ZVdOVEcyenZaMlYtSFM2WGhxQV9mYzFObDVEaEh6cUp5YkNzSkZGQktoT3ZodVFHTEpERF9wNk1ZMlct?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "印度高等法院就农药相关健康风险发布保护农民的裁定。",
+    "conclusion": "该报道显示印度高等法院针对农民因农药暴露面临的健康风险作出裁决，要求采取保护措施；因缺少摘要，具体机制与科学意义无法判断。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261215-ffe58b2d20",
+    "title": "Why ‘We Don’t Spray’ Isn’t Enough Under California’s New Pesticide Limits",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Cannabis Now",
+    "authors": "",
+    "publish_date": "2026-12-15",
+    "added_at": "2026-12-16",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmM2MtWmlzSnFfTFFnbU5IMXB6UlpWbjJ6M2o5SFFfMVM1blhiYzdWa1VxazlsWFdCSk13RkZ5dER6bXFvaXdSWUdkSERqaUhMTDdFeURBSTZ1Y3EwbW5ZQ3VDcWFnTm9Td3V0cVJ3?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "加州新农药限值下，仅靠“不喷药”不足以达标，需更主动的虫害管理。",
+    "conclusion": "标题提示：在加州新农药限制下，单纯宣称“不喷药”无法满足合规或防控要求，需采取更系统的综合虫害管理措施。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261215-529b9f07d7",
+    "title": "Brazil Updates Organic Biopesticide Specs For Three Agents",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Global Agriculture",
+    "authors": "",
+    "publish_date": "2026-12-15",
+    "added_at": "2026-12-16",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmJnQ3JjdHNYNWNqeDF5QTFZOVN1cVd0T0U3WlktZVJ2dHJLeFc1OTZuZjdzZWJpNUFsVW5ydHZJYzVFX1dJZFE5eGVPUDBncDFIR2NLc2h4czNuU29QYkN4QXFCUEpmSmRMR295QjFuUTV6T284SXZmMEVaVmpNTTNRaGpCaktmR0o3R25OSDVUSVBzTjRwSllLcHZYMTUwOU1DTjFUNlNBUXpHbWFv?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "巴西更新三种有机生物农药的规格标准。",
+    "conclusion": "巴西对三种有机生物农药的规格要求作出更新，涉及相关产品的登记与使用规范；因缺少摘要，具体药剂种类与修订内容无法确定。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43190488",
+    "title": "Semifield Larvicidal Efficacy and Preliminary Ecotoxicological Assessment of a Microencapsulated Curcumin Formulation under Sunlight",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Environmental science & technology",
+    "authors": "Garbuio M, Suaide CJ, Souza M, Alves Figueiredo-Godoi LM, Dias LD, Lima AR, Bagnato VS.",
+    "publish_date": "2026-12-15",
+    "added_at": "2026-12-16",
+    "url": "https://europepmc.org/article/MED/43190488",
+    "doi": "10.1021/acs.est.6c08825",
+    "pmid": "43190488",
+    "abstract": "Vector-borne diseases remain a major global health challenge, while conventional insecticide-based control strategies are increasingly limited by resistance and environmental concerns. Photodynamic inactivation employs light-activated photosensitizers to generate reactive oxygen species that induce oxidative damage and mortality in target organisms. Here, we evaluated the larvicidal efficacy and residual activity of a microencapsulated curcumin formulation against Aedes aegypti larvae under semifield conditions, extending previous laboratory-scale studies toward environmentally relevant conditions. Under natural sunlight in 100 L outdoor tanks, the formulation exhibited larvicidal activity, with 24 h model-estimated LC50 and LC90 values of 2.04 and 4.98 mg Cur/L, respectively, based on nominal curcumin concentrations. In the residual activity assay, a single application resulted in complete larval mortality for up to 20 days, after which mortality progressively declined, reaching 0% on day 45. In parallel, a preliminary ecotoxicological assessment was performed using zebrafish (Danio rerio), onion seeds (Allium cepa), and wax moth larvae (Galleria mellonella). Under the tested conditions, no mortality was observed in D. rerio or G. mellonella, and no statistically significant adverse effects on the evaluated phytotoxicity, cytotoxicity, genotoxicity, or mutagenicity end points were detected in A. cepa. These results support further evaluation of the formulation as a complementary photodynamic approach for Ae. aegypti control under natural sunlight and provide preliminary information on its ecotoxicological profile under the tested conditions.",
+    "species_latin": "Aedes aegypti",
+    "species_en": "yellow fever mosquito",
+    "species_zh": "埃及伊蚊",
+    "takeaway": "微胶囊姜黄素在自然阳光下对埃及伊蚊幼虫具杀灭活性，单次施用可完全致死20天，初步生态毒性评估未见明显危害。",
+    "conclusion": "该微胶囊姜黄素制剂在户外半田间条件下对埃及伊蚊幼虫有效，24小时LC50为2.04 mg/L，单次施用后20天内完全致死，45天降至零；对斑马鱼、洋葱和蜡螟幼虫的初步毒性测试未发现显著不良效应，支持其作为光动力辅助控蚊手段的进一步评估。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43190434",
+    "title": "Relative Susceptibility, Risk Assessment, Genetic Basis, and Biochemical Mechanisms of Resistance in Tea Mosquito Bug, Helopeltis theivora Waterhouse to Flupyradifurone",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of applied toxicology : JAT",
+    "authors": "Roy D, Mandal P, Das R, Chakraborty G, Rakesh V, Roy S, Pandey AK, Selvaraj V.",
+    "publish_date": "2026-12-15",
+    "added_at": "2026-12-16",
+    "url": "https://europepmc.org/article/MED/43190434",
+    "doi": "10.1002/jat.70539",
+    "pmid": "43190434",
+    "abstract": "Tea mosquito bug, Helopeltis theivora, is the most notorious insect pest of tea, causes significant crop losses across tropical and subtropical Asian countries. The novel butenolide insecticide flupyradifurone is recently recommended in India to control this sap-sucking pest, H. theivora in tea crops. However, the increasing global resistance of Homopteran insect pests to flupyradifurone has raised concerns about the long-lasting field efficacy. Aimed at prospective resistance management, the present study investigated the relative susceptibility of 16 field populations of H. theivora to flupyradifurone from diverse agro-climatic zones of India, along with the potential risk, cross-resistance, inheritance pattern, fitness cost, and the mechanisms involved in flupyradifurone resistance. A gradual evolution of flupyradifurone resistance was observed in field strains of H. theivora, especially in the regions of conventional tea plantations, such as West Bengal and Assam, ranging from 7.46-21.19-fold. After 10 generations of selection to the Lab-S strain, the Flu-SEL (G10) strain developed 9.06-fold resistance, with a realized heritability (h2) of 0.215. A flupyradifurone-resistant strain of H. theivora (Flu-R) was generated from a field-collected population, which showed a significant cross-resistance to clothianidin with an autosomally inherited, incomplete dominance, and polygenic inheritance pattern. Biochemical analysis confirmed that cytochrome P450-mediated metabolic detoxification likely contributes substantially to resistance of the Flu-R strain, while a fitness cost associated with flupyradifurone resistance resulted in a relative fitness index of 0.86. These results highlight the risk of flupyradifurone resistance in H. theivora and emphasize the need for integrated resistance management strategies to sustain the effectiveness of flupyradifurone.",
+    "species_latin": "Helopeltis theivora",
+    "species_en": "tea mosquito bug",
+    "species_zh": "茶小绿叶蝉",
+    "takeaway": "印度16个茶小绿叶蝉田间种群对氟吡呋喃酮抗性达7.46–21.19倍，抗性由常染色体多基因不完全显性遗传，P450代谢解毒为主，并伴随适合度代价。",
+    "conclusion": "氟吡呋喃酮抗性在茶小绿叶蝉田间种群中已逐步演化，西孟加拉和阿萨姆等传统茶园风险最高；抗性可遗传、呈多基因不完全显性，与噻虫胺存在交互抗性，主要由细胞色素P450介导的代谢解毒驱动，且抗性品系相对适合度为0.86，提示需实施综合抗性治理以维持药效。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43183035",
+    "title": "Engineering Reversible Covalent Protein-Protein Interactions with a Genetically Encoded Salicylaldehyde Warhead",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Journal of the American Chemical Society",
+    "authors": "Meng H, Zhao L, Liang Q, Li Z, Qin H, Su XC, Ma JA, Xuan W.",
+    "publish_date": "2026-12-14",
+    "added_at": "2026-12-16",
+    "url": "https://europepmc.org/article/MED/43183035",
+    "doi": "10.1021/jacs.6c23464",
+    "pmid": "43183035",
+    "abstract": "Proximity-induced covalency is an extremely useful strategy to stabilize protein-protein interactions (PPIs) and has fostered the emergence of covalent protein drugs. However, the engineered covalency in this scenario remains limited to the irreversible mode. Here, we report our efforts in engineering proximity-induced reversible covalent PPIs. First, a theoretical deduction is performed to predict the affinity-enhancing potential of a given reversible covalent warhead, particularly salicylaldehyde, which could form a stabilized Schiff base with Lys ε-amine (Kd = 1.42 × 10-2 M). Then, through genetically encoding a salicylaldehyde-bearing noncanonical amino acid (SaY) into proteins, two nanobodies, binding green fluorescent protein (GFP) and epidermal growth factor receptor (EGFR), respectively, were remodeled to allow proximity-induced Schiff base formation between the warhead and a specific Lys residue on the respective targets. The introduced Schiff base formation is found to be capable of generating real-time ∼100-fold affinity enhancement through prolonging the life span of formed protein complexes without impairing specificity, and notably the magnitude of the obtained affinity enhancement aligns well with the theoretical calculation of proximity-induced salicylaldehyde/Lys Schiff base formation at PPI interfaces. Moreover, the engineered EGFR nanobody (7D12-E44SaY) shows markedly enhanced cellular activity in inhibiting EGF-induced EGFR autophosphorylation. This work should pave the way for utilizing reversible covalent chemistry to design protein-based binders for improved performance.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "通过遗传编码水杨醛非天然氨基酸，在纳米抗体-靶标界面实现邻近诱导的可逆共价结合，亲和力提升约100倍。",
+    "conclusion": "研究证明，将水杨醛非天然氨基酸SaY遗传编码入纳米抗体后，可在蛋白-蛋白界面与靶标特定赖氨酸形成可逆席夫碱，延长复合物寿命并实现约100倍亲和力增强且不损特异性，与理论预测吻合；改造的EGFR纳米抗体7D12-E44SaY显著增强抑制EGF诱导EGFR自磷酸化的细胞活性，为可逆共价蛋白结合剂设计提供新途径。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43186119",
+    "title": "Design, Synthesis, and Insecticidal Activity of Pyrido[1,2-a]pyrimidinone Mesoionic Compounds Containing a 1,3,4-Oxadiazole Thioether Moiety",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of agricultural and food chemistry",
+    "authors": "Mu S, Zhang T, Yang Y, Wu Y, Sarith M, Zhang J.",
+    "publish_date": "2026-12-14",
+    "added_at": "2026-12-16",
+    "url": "https://europepmc.org/article/MED/43186119",
+    "doi": "10.1021/acs.jafc.6c11118",
+    "pmid": "43186119",
+    "abstract": "Hemipteran pests have caused severe economic losses in agricultural production. With increasing resistance among these pests, there is an urgent need to develop highly efficient and low-risk insecticides for their effective control. Mesoionic insecticides, as a class of novel compounds targeting insect neural receptors, offer an important structural framework for innovative pesticide research and development because of advantages such as high selectivity and low ecological risk. Building on this background, 30 new mesoionic compounds featuring a fused 1,3,4-oxadiazole thioether moiety and pyrido[1,2-a]pyrimidine were synthesized and evaluated for insecticidal activity. Compound E2 exhibited the highest insecticidal activity against Acyrthosiphon pisum, with an LC50 of 2.90 mg/L, comparable to that of triflumezopyrim (3.02 mg/L). Furthermore, integrative analyses employing enzyme activity assays, quantitative real-time reverse transcription (qRT-PCR), RNA interference (RNAi), proteomics, metabolomics, and molecular docking collectively suggest that the α4 subunit of the nicotinic acetylcholine receptor (nAChR) may be a key component involved in mediating E2 toxicity.",
+    "species_latin": "Acyrthosiphon pisum",
+    "species_en": "pea aphid",
+    "species_zh": "豌豆蚜",
+    "takeaway": "合成30种含1,3,4-噁二唑硫醚的吡啶并嘧啶酮介离子化合物，E2对豌豆蚜杀虫活性最高，LC50为2.90 mg/L。",
+    "conclusion": "新合成的介离子化合物E2对豌豆蚜的杀虫活性与三氟苯嘧啶相当；酶活、qRT-PCR、RNAi、组学与分子对接等综合分析提示，烟碱型乙酰胆碱受体α4亚基可能是介导E2毒性的关键组分。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261214-28837c7ed1",
     "title": "Govt oversight failure fuels unsafe pesticide use",
     "type": "news",
@@ -51,7 +242,33 @@
     "keywords": [
       "T2T 端粒到端粒基因组"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;OpenAlex;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43182071",
+    "title": "Transforming Antagonists Into Allies: Programmable 3D Confined Aggregation of Nanoparticles for High-Efficiency Liquid-Solid Mass Transfer",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+    "authors": "Yang S, Liu H, He F, Shang C, Fan L, Zhou Y, Yu G, Feng Y, Li J.",
+    "publish_date": "2026-12-13",
+    "added_at": "2026-12-16",
+    "url": "https://europepmc.org/article/MED/43182071",
+    "doi": "10.1002/advs.78954",
+    "pmid": "43182071",
+    "abstract": "Achieving efficient mass transfer of nanoparticles (NPs) at complex liquid-solid interfaces is fundamentally indispensable across diverse fields. Traditionally, spontaneous NPs aggregation inherently exacerbates the interfacial mass transfer failure, establishing an entrenched prerequisite for anti-aggregation. Inspired by the \"suckerfish-hitchhiking\" coordinated foraging behavior, we pioneered an unconventional and generalizable supramolecular three-dimensional (3D) confined aggregation strategy that actively harnessed aggregation to drive superior liquid-solid interfacial transfer. Specifically, structured Pickering emulsions (PEs) serve as a flexible 3D geometrically oil-water interfacial confined platform, transforming uncontrolled bulk NPs aggregation into programmable aggregation functional unit. Using superhydrophobic foliage as a model, the jammed PEs-derived 3D nanopesticide aggregates preferentially suppressed droplet splashing, enhanced surface retention, and promoted in vivo translocation compared with conventional anti-aggregation formulations. Extension to a tumor-cell model further illustrated the potential of this aggregation-enabled interfacial transfer strategy. Thus, it challenges the conventional idea that aggregation inhibits the mass transfer of NPs across diverse complex liquid-solid interfaces.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "受吸盘鱼搭便车行为启发，用Pickering乳液构建可编程三维限域纳米颗粒聚集体，将聚集转化为高效液-固传质手段。",
+    "conclusion": "研究提出一种通用的超分子三维限域聚集策略，以结构化Pickering乳液作为油-水界面限域平台，把原本失控的体相纳米颗粒聚集转变为可编程的功能单元。以超疏水叶面为模型，该三维纳米农药聚集体较传统抗聚集制剂更能抑制液滴飞溅、提高表面滞留并促进体内转运，并在肿瘤细胞模型中显示潜力，从而挑战了聚集必然抑制纳米颗粒跨界面传质的传统认识。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
     "llm_enhanced": true
   },
   {
@@ -943,6 +1160,32 @@
       "昆虫性别决定演化机制"
     ],
     "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43188242",
+    "title": "Developmental neurotoxicity of fluazinam: re-analysis of an industry study reveals previously unreported effects and gaps in EU regulatory oversight",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Environmental health : a global access science source",
+    "authors": "Mie A, Rudén C.",
+    "publish_date": "2026-12-09",
+    "added_at": "2026-12-16",
+    "url": "https://europepmc.org/article/MED/43188242",
+    "doi": "10.1186/s12940-026-01358-9",
+    "pmid": "43188242",
+    "abstract": "BACKGROUND: EU law aims to ensure a high level of human health protection. The safety assessment of pesticides relies on studies performed by the producing companies. Regulatory authorities evaluate these studies and draw conclusions that inform the approval or non-approval. METHODS: Following up on earlier observations that companies have withheld developmental neurotoxicity (DNT) studies from regulatory agencies, we re-analyzed company-commissioned data regarding brain development in rat offspring after developmental exposure to the fungicide fluazinam. We replicated the test laboratory's statistical methods and refined them to increase their power. We also reviewed the evaluation of this study by regulatory agencies in the EU. RESULTS: We identified six instances in which the company-commissioned test laboratory​ reported incorrect statistical results, collectively obscuring evidence of an effect on brain development. Refined statistical methods revealed an effect of fluazinam on brain weight, brain width, and three linear brain dimensions that had gone unrecognized by EU authorities, despite previous recognition of the relevance of the effect magnitude and limitations in the test laboratory's statistical analysis. Furthermore, the Rapporteur Member State applied a 10% threshold for decreases in brain weight to be considered adverse, which may not be protective. CONCLUSIONS: A series of shortcomings limited the achieved level of human health protection: a 15-year delay in the company's submission of the study, incorrect reporting of statistical results by the test laboratory, application of a threshold for adverse effects that may not adequately protect against developmental neurotoxicity, and the absence of appropriate statistical re-analysis during the Pesticide Peer Review process. We conclude that fluazinam likely should not have gained EU approval in 2008 and is unlikely to receive a renewal, due to its DNT properties. We further conclude that the EU pesticide approval system does not reliably provide the intended level of protection, because reporting biases can go undetected through insufficient scrutiny by regulatory agencies. We propose improving human health protection by reducing pesticide use, commissioning future toxicity studies via authorities, and ensuring that regulatory agencies have sufficient resources and capacity to conduct thorough evaluations of industry data and assessments.",
+    "species_latin": "Rattus norvegicus",
+    "species_en": "rat",
+    "species_zh": "大鼠",
+    "takeaway": "重析氟啶胺大鼠发育神经毒性数据，发现统计误报掩盖脑发育效应，欧盟审批存漏洞。",
+    "conclusion": "企业委托实验室六处统计误报掩盖了氟啶胺对子代脑重、脑宽及三项脑线性尺寸的影响，欧盟审评未识别；加之10%脑重阈值可能不具保护性、研究迟交15年且缺乏再分析，表明该农药本不应于2008年获批，现行审批体系难以可靠保障健康。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
@@ -3519,6 +3762,32 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43189835",
+    "title": "Regulatory evolution assembles a convergent natural-rubber phenotype in dandelion",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Innovation (Cambridge (Mass.))",
+    "authors": "Cao Y, Chen Q, Hu Z, Hai C, Zhang J, Li Q, Kou L, Pei H, Fan X, Hu L, Yin J, Song X, Fernie AR, Lu Z, Yu H, Zhang Y, Peng X, Xu X, Li J.",
+    "publish_date": "2026-11-30",
+    "added_at": "2026-12-16",
+    "url": "https://europepmc.org/article/MED/43189835",
+    "doi": "10.1016/j.xinn.2026.101637",
+    "pmid": "43189835",
+    "abstract": "Complex metabolic traits often evolve by redeploying ancestral modules rather than inventing entirely new pathways. Natural rubber (NR) production exemplifies this process, with high-molecular-weight cis-1,4-polyisoprene arising in distantly related plant lineages. Here, we integrated haplotype-resolved near-telomere-to-telomere genomes, resequencing of 254 accessions, chromatin accessibility, tissue transcriptomes, comparative genomics, and functional assays in rubber-producing Taraxacum kok-saghyz (TKS) and non-rubber-producing Taraxacum. Root anatomical comparisons revealed distinct laticifer distributions across accessions with contrasting NR content. Comparative analyses supported copy-specific regulatory recruitment beyond expansion of any single biosynthetic gene family. Selected cis-prenyltransferase (CPT) and CPT-like (CPTL) polymerization genes, rubber elongation factor (REF) and small rubber particle protein (SRPP) scaffold genes, and mevalonate (MVA)-pathway genes exhibited distinct chromatin accessibility and latex-biased expression. In high-NR TK40, allele-specific expression suggested complementary haplotype-associated deployment of particle-related and precursor-supply genes. Population analyses revealed diverse Taraxacum ancestry components among high-rubber accessions. Protein-interaction assays supported candidate associations between selected precursor-supply enzymes and rubber particle (RP) proteins, suggesting potential coordination of precursor supply and polymerization. Genome-wide association studies (GWAS) identified an association near enhanced drought tolerance 1 (TkEDT1), encoding a homeodomain-leucine zipper (HD-ZIP) class IV transcription factor. TkEDT1 bound the TkCPT2 promoter in vitro and activated a TkCPT2 promoter reporter. TkEDT1 overexpression increased root dry weight by 33.0% and NR content by 34.9%, accompanied by increased NR yield per plant and induction of root development and rubber biosynthesis genes. These findings support a model of copy-specific and haplotype-associated regulatory recruitment of conserved developmental, metabolic, and RP-associated modules, providing targets for rubber dandelion improvement.",
+    "species_latin": "Taraxacum kok-saghyz",
+    "species_en": "rubber dandelion",
+    "species_zh": "橡胶蒲公英",
+    "takeaway": "整合多组学与功能实验揭示蒲公英天然橡胶表型由拷贝特异性调控招募形成，TkEDT1可提升橡胶含量。",
+    "conclusion": "高橡胶蒲公英并非依赖单一合成基因家族扩张，而是通过拷贝特异性及单倍型关联的调控招募，重新部署保守的发育、代谢与橡胶粒子相关模块；转录因子TkEDT1结合并激活TkCPT2，过表达可提高根干重与天然橡胶含量，为橡胶蒲公英改良提供靶点。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43109614",
     "title": "Mapping the GpsB interactome in &lt;i&gt;Streptococcus pneumoniae&lt;/i&gt;",
     "type": "paper",
@@ -3705,6 +3974,66 @@
     "via": "Google News:en",
     "link_kind": "",
     "llm_enhanced": true
+  },
+  {
+    "id": "manual-20261215-symbiont-resistance",
+    "title": "【科研进展】我院梁沛教授、张雷副教授团队在《PNAS》发表论文，揭示共生菌重塑害虫适应性机制",
+    "type": "wechat",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "中国农业大学植物保护学院",
+    "authors": "",
+    "publish_date": "2026-11-29",
+    "added_at": "2026-12-15",
+    "url": "https://cpp.cau.edu.cn/art/2026/11/29/art_21979_1147502.html",
+    "doi": "",
+    "pmid": "",
+    "abstract": "中国农业大学梁沛、张雷团队在《PNAS》发表研究，首次发现拟除虫菊酯类杀虫剂暴露会富集棉铃虫肠道中的嗜甘氨酸棒状杆菌（Corynebacterium glyciniphilum）。该共生菌依靠两个关键解毒基因，同时将杀虫剂与植物毒素转化为无毒物质，赋予棉铃虫“双重解毒”与交互抗性能力。",
+    "species_latin": "Helicoverpa armigera",
+    "species_en": "cotton bollworm",
+    "species_zh": "棉铃虫",
+    "takeaway": "肠道共生菌可被杀虫剂选择富集，并凭借双解毒基因同时赋予棉铃虫对农药和植物毒素的交互抗性。",
+    "conclusion": "杀虫剂暴露—肠道共生菌—宿主适应性构成新的互作机制，靶向关键共生菌或其解毒基因可成为害虫抗性治理与绿色防控的新途径。",
+    "keywords": [
+      "共生菌",
+      "抗药性",
+      "交互抗性",
+      "棉铃虫",
+      "解毒基因",
+      "代谢抗性",
+      "新型杀虫剂"
+    ]
+  },
+  {
+    "id": "manual-20261215-gpcr-sulfoxaflor",
+    "title": "【Advanced Science】农药团队揭示棉蚜对氟啶虫胺腈抗性的调控机制",
+    "type": "wechat",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "生物通",
+    "authors": "",
+    "publish_date": "2026-11-28",
+    "added_at": "2026-12-15",
+    "url": "https://m.ebiotrade.com/newsf/2026-11/20261128084813013.htm",
+    "doi": "",
+    "pmid": "",
+    "abstract": "华中农业大学李建洪团队在《Advanced Science》发表研究，揭示G蛋白偶联受体（GPCR）信号通路通过调控细胞色素P450基因的表达，参与棉蚜对氟啶虫胺腈（sulfoxaflor）抗性的形成。该发现从转录调控层面阐明了蚜虫代谢抗性的上游信号机制。",
+    "species_latin": "Aphis gossypii",
+    "species_en": "cotton aphid",
+    "species_zh": "棉蚜",
+    "takeaway": "GPCR信号通路上调P450表达，是棉蚜对氟啶虫胺腈产生代谢抗性的关键调控环节。",
+    "conclusion": "阻断GPCR—P450调控轴可恢复棉蚜敏感性，为抗性治理和新型杀虫剂设计提供了潜在靶标。",
+    "keywords": [
+      "GPCR",
+      "细胞色素P450",
+      "氟啶虫胺腈",
+      "棉蚜",
+      "代谢抗性",
+      "抗药性",
+      "新型杀虫剂"
+    ]
   },
   {
     "id": "pmid-43176805",
@@ -34163,6 +34492,32 @@
       "en"
     ],
     "via": "Google News:en",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-42322938",
+    "title": "Competition-resistant Au@Ag core-shell SERS substrates combined with a multilayer perceptron for simultaneous identification of mixed pesticides",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
+    "authors": "Hao Y, Zhao Z, Liu X, Wang Y, Bai H, Ai G, Liu X, Li R.",
+    "publish_date": "2026-06-19",
+    "added_at": "2026-12-16",
+    "url": "https://europepmc.org/article/MED/42322938",
+    "doi": "10.1016/j.saa.2026.128289",
+    "pmid": "42322938",
+    "abstract": "This study developed a novel SERS detection platform based on seed-mediated synthesis of core-shell structured Au@Ag NPs. Benefiting from the atomic synergistic effects between the gold core and silver shell, the substrate demonstrated exceptional stability, enabling simultaneous dual-target detection of Thiram and Paraquat. Experimental results revealed linear response ranges of 1.0 × 10-6-1.0 × 10-4 M (LOD: 6.89 × 10-8 M) at 1380 cm-1 for Thiram, and 1.0 × 10-5-1.0 × 10-3 M (LOD: 9.75 × 10-6 M) at 840 cm-1 for Paraquat. Spiked recovery rates in apple samples reached 95.6%-102% for Thiram and 95%-98.4% for Paraquat. Quantitative analysis of mixed systems using an MLP model achieved 91% accuracy, 89% recall, 89% F1-score, and 90% precision. This method provides a highly sensitive and reliable technical solution for simultaneous detection of multiple pesticide residues in complex food matrices, demonstrating significant potential for rapid food safety monitoring applications.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "金核银壳SERS基底结合多层感知机，可同时高灵敏检测苹果中福美双与百草枯混合残留。",
+    "conclusion": "种子介导合成的Au@Ag核壳纳米粒子凭借金核与银壳的原子协同效应，具备优异稳定性，可同时双靶标检测福美双和百草枯；苹果加标回收率分别为95.6%–102%和95%–98.4%，MLP模型定量混合体系准确率达91%，为复杂食品基质中多种农药残留的快速同步监测提供了可靠方案。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
