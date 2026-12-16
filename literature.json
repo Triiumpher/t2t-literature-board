@@ -29,6 +29,65 @@
     "llm_enhanced": true
   },
   {
+    "id": "news-20261216-f4c9c36e53",
+    "title": "Telomere-to-telomere scale genome assembly of the Chinese oak silkmoth, Antheraea pernyi",
+    "type": "news",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Nature",
+    "authors": "",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-16",
+    "url": "https://doi.org/10.1038/s41597-026-09101-2",
+    "doi": "10.1038/s41597-026-09101-2",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "Antheraea pernyi",
+    "species_en": "Chinese oak silkmoth",
+    "species_zh": "中国柞蚕",
+    "takeaway": "中国柞蚕基因组完成端粒到端粒水平组装。",
+    "conclusion": "该研究对中国柞蚕基因组进行了端粒到端粒尺度的组装，为后续功能基因组学与遗传育种研究提供了高质量参考基因组。",
+    "keywords": [
+      "T2T 端粒到端粒基因组",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "doi",
+    "journal": "Scientific Data",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261216-af05c68e51",
+    "title": "Rusty Lee is new MU Pesticide Safety Education Program director",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Farm Talk",
+    "authors": "",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-16",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPanJGSHgyMjRaV2dPLURJT0t2U2xseEpSQ1ljazFrRGp2MEhDZTdqNVZBdm9OamstRUl1ZVRXSmx2aGM0LV8xRHYxczZ4aHp5MEJabmxTTEtieHB1Q1dneE9pOEROMUp2OEJoY0xxaWpWQ2hGd1hhbi10Z2RIS2NBT012ai1pbE1qb1lxUzhZbFFDd01UWmdaMGhrOWNVM2NQQUt0SHVxSmFrZXBKQjVwcThsRUdLOEFxd2N0SGJyZ1d4VUx0Ykc4VE03MTBkQ2R6NUplZkFyTmZyOUJnX2IxSA?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "Rusty Lee出任密苏里大学农药安全教育项目新主任。",
+    "conclusion": "该消息仅公布人事任命，未涉及具体研究内容、机制或科学发现，因此无法得出科学结论。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261215-ffe58b2d20",
     "title": "Why ‘We Don’t Spray’ Isn’t Enough Under California’s New Pesticide Limits",
     "type": "news",
@@ -109,7 +168,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -135,7 +194,111 @@
     "keywords": [
       "新型杀虫剂"
     ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43194156",
+    "title": "Molecular and biochemical assessment of insecticide resistance in Phlebotomus argentipes (sand flies), the vector of visceral and cutaneous leishmaniasis, in India",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Infectious Diseases of Poverty",
+    "authors": "Saini P, Sivalaxmi B, Haritha HA, Shah HK, Fathima PA, Amritha NS, Kiruthiga T, Ajithalal PM, Nandi B, Rahi M.",
+    "publish_date": "2026-12-15",
+    "added_at": "2026-12-16",
+    "url": "https://europepmc.org/article/MED/43194156",
+    "doi": "10.1186/s40249-026-01513-x",
+    "pmid": "43194156",
+    "abstract": "BACKGROUND: Leishmaniasis remains a major public health concern in India, with Phlebotomus argentipes being the only vector of Leishmania donovani. Although indoor residual spraying (IRS) remains the pillar of vector control, the emergence of insecticide resistance threatens elimination efforts. Hence, this cross-sectional study aimed to assess insecticide resistance patterns in Ph. argentipes populations collected from endemic foci in Bihar, Jharkhand, and West Bengal, and from emerging foci of leishmaniasis in Keralam and Tamil Nadu, India. METHODS: Adult Ph. argentipes were collected from seven districts across five Indian states (Bihar, Jharkhand, West Bengal, Keralam, and Tamil Nadu) during 2023–2025. Insecticide susceptibility was evaluated using World Health Organization (WHO) bioassays. Target-site mutations in the voltage-gated sodium channel (vgsc) gene were molecularly identified by Sanger sequencing. Sand flies were analysed using β-esterase and glutathione S-transferase (GST) assays to investigate metabolic resistance mechanisms. Biochemical data were analysed using non-parametric statistical tests with Holm-adjusted pairwise comparisons, and statistical significance was set at P < 0.05. RESULTS: A total of 4752 Ph. argentipes females from study villages were evaluated, and 382 specimens were sequenced for vgsc mutations. dichlorodiphenyltrichloroethane (DDT) resistance was detected in Bihar, Jharkhand, and West Bengal, whereas populations from Keralam and Tamil Nadu remained fully susceptible to all insecticides tested. All populations were susceptible to alpha-cypermethrin. The L1014F mutation predominated in resistant populations. Resistant sand flies exhibited significantly higher β-esterase (0.065 vs. 0.025 µmol· min−1· mg−1) and GST activity (0.602 vs. 0.360 µmol· min−1· mg−1) than susceptible populations. CONCLUSIONS: Regional differences in insecticide susceptibility and predominance of vgsc L1014F mutations in eastern India indicate that both target-site and metabolic mechanisms contribute to insecticide resistance. The continued susceptibility of all populations to alpha-cypermethrin observed supports its use for IRS. These findings provide important evidence to support India's sustained kala-azar elimination programme and emphasize the need for routine insecticide resistance surveillance, evidence-based insecticide rotation, and strengthened integrated vector management to sustain effective vector control and prevent disease resurgence. GRAPHICAL ABSTRACT: [Figure: see text]",
+    "species_latin": "Phlebotomus argentipes",
+    "species_en": "sand fly",
+    "species_zh": "银足白蛉",
+    "takeaway": "印度白蛉对DDT产生抗性，L1014F突变与酯酶、GST活性升高共同介导，但对α-氯氰菊酯仍敏感。",
+    "conclusion": "印度东部白蛉种群对DDT抗性显著，vgsc L1014F靶标突变占主导，且抗性个体β-酯酶与GST活性更高，表明靶标与代谢机制共同参与抗性；所有种群对α-氯氰菊酯仍敏感，支持其继续用于室内滞留喷洒。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
     "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43192614",
+    "title": "Sulforaphane Attenuates Malathion-Induced Female Reproductive Toxicity Through Nrf2/HO-1-Associated Antioxidant Defense",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Reproductive toxicology (Elmsford, N.Y.)",
+    "authors": "Moawad AM, Atef A, Abdelhalim WA, Mohamed HMM, Habib ASE, Aboutaleb AMI, Al Dreny BA, Hassanein RTM, Elsebaie MM, Alsaeed SA.",
+    "publish_date": "2026-12-15",
+    "added_at": "2026-12-16",
+    "url": "https://europepmc.org/article/MED/43192614",
+    "doi": "10.1016/j.reprotox.2026.109447",
+    "pmid": "43192614",
+    "abstract": "BACKGROUND: Malathion is an organophosphate insecticide associated with oxidative stress, inflammation, apoptosis, and reproductive dysfunction. Sulforaphane (SFN), an Nrf2 activator, may protect against pesticide-induced reproductive toxicity. We evaluated SFN against malathion-induced ovarian and uterine toxicity in female rats. METHODS: Forty-eight sexually mature female Wistar rats were allocated to six groups (n=8/group): ontrol, SFN (10mg/kg/day), malathion 10 and 50mg/kg/day, M10+SFN, and M50+SFN. Oral treatments lasted 6 weeks. Body weight, reproductive hormones, oxidative stress markers, Nrf2/HO-1, NF-κB, BAX, ovarian and uterine histopathology and morphometry were evaluated. RESULTS: Malathion dose-dependently reduced weight gain from 15.00 ± 7.07g (controls) to -23.75 ± 10.61g and -36.87 ± 10.33g. It increased MDA (0.46 ± 0.02 to 1.43 ± 0.26 nmol/mg protein) and BAX (111.37 ± 4.13 to 260.79 ± 18.46pg/mg protein), while decreasing GSH (2.30 ± 0.28 to 0.60 ± 0.11µg/mg protein) and NRF2 (1.00 ± 0.01 to 0.16 ± 0.05). E2 and progesterone decreased; FSH and LH increased, as did endometrial thickness (237.99 ± 16.01 to 634.74 ± 49.40µm). SFN attenuated these changes. NRF2 correlated positively with HO-1 and GSH, negatively with MDA; E2 correlated inversely with MDA (all p < 0.05). CONCLUSION: SFN attenuated malathion-induced reproductive toxicity, improving antioxidant defenses, Nrf2/HO-1 expression, inflammatory and apoptotic markers, hormones, and tissue structure. Ovarian collagen deposition persisted, suggesting unresolved fibrosis that may limit long-term recovery; higher-dose injury remained. Findings support partial Nrf2/HO-1-associated protection, not complete reversal. Direct pathway manipulation and functional fertility endpoints are required to confirm clinical relevance.",
+    "species_latin": "Rattus norvegicus",
+    "species_en": "Wistar rat",
+    "species_zh": "Wistar大鼠",
+    "takeaway": "萝卜硫素通过激活Nrf2/HO-1抗氧化通路，部分缓解马拉硫磷所致雌性大鼠卵巢和子宫毒性。",
+    "conclusion": "马拉硫磷剂量依赖性诱发氧化应激、炎症、凋亡及激素紊乱和生殖器官损伤；萝卜硫素可改善抗氧化防御、Nrf2/HO-1表达及组织形态，但卵巢纤维化持续存在，高剂量损伤未完全逆转，提示仅为部分保护。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43190808",
+    "title": "Ingestion of thiamethoxam-treated seeds induces genotoxicity via oxidative DNA damage in the passerine bird Agelaioides badius",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Ecotoxicology (London, England)",
+    "authors": "Ruiz de Arcaute C, Poliserpi MB, Fernández-Vizcaíno E, Laborde MRR, Brodeur JC, Soloneski S.",
+    "publish_date": "2026-12-15",
+    "added_at": "2026-12-16",
+    "url": "https://europepmc.org/article/MED/43190808",
+    "doi": "10.1007/s10646-026-03211-8",
+    "pmid": "43190808",
+    "abstract": "Thiamethoxam (TMX) is a systemic neonicotinoid insecticide widely used as a seed treatment to protect crops from insect pests during early growth stages. This study aimed to evaluate the genotoxic and oxidative DNA effects of TMX in circulating blood cells of the bird Agelaioides badius following chronic exposure to the TMX-based insecticide Actara® (25% TMX). Chromosomal instability and DNA single-strand breaks were assessed by micronucleus (MN) frequency and the standard alkaline comet assay, respectively. Additionally, to investigate oxidative DNA damage induced by reactive oxygen species, the Fpg-modified alkaline comet assay was carried out. Adult greyish baywings were orally exposed for 21 days to untreated seeds (control group) or to seeds treated with concentrations of 0.027, 0.33, and 4.30 g TMX/kg seed. None of the TMX treatments affected the MN frequency, indicating that TMX did not induce chromosomal-level DNA damage under chronic conditions. In contrast, an approximately 1.61- and 2.37-fold increase in DNA single-strand breaks was observed in the blood cells of birds exposed to 0.33 and 4.30 g TMX/kg seed, respectively. Notably, our results demonstrate that the insecticide induces oxidative DNA damage at pyrimidine bases in blood cells of A. badius. This study represents the first evaluation of DNA strand breaks and oxidative DNA damage associated with chronic TMX exposure in A. badius, emphasizing its ecological relevance and implications for environmental risk assessment.",
+    "species_latin": "Agelaioides badius",
+    "species_en": "Greyish baywing",
+    "species_zh": "灰褐拟鹂",
+    "takeaway": "灰褐拟鹂长期摄入噻虫嗪处理种子后，血细胞出现DNA单链断裂和嘧啶碱基氧化损伤，但微核率未升高。",
+    "conclusion": "慢性噻虫嗪暴露未引起染色体水平损伤，但通过活性氧导致血细胞DNA单链断裂及嘧啶碱基氧化损伤，提示其具有遗传毒性风险，对农药环境风险评估有重要意义。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "doi-10.3390/insects17121307",
+    "title": "Temperature-Dependent Insecticide Susceptibility Under Climate Warming: Implications for Resistance Biology and Pest Management",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Insects",
+    "authors": "Aly Soliman Hamed Derbalah, Guy J. Smagghe",
+    "publish_date": "2026-12-15",
+    "added_at": "2026-12-16",
+    "url": "https://doi.org/10.3390/insects17121307",
+    "doi": "10.3390/insects17121307",
+    "pmid": "",
+    "abstract": "Climate warming can alter insecticide efficacy through effects on pesticide fate and on the physiological state of exposed insects, yet the consequences for resistance evolution remain difficult to predict. This review synthesizes evidence from insect toxicology, thermal physiology, molecular detoxification, resistance biology, and pest ecology. It considers how mean temperature, daily fluctuations and heat extremes affect toxicity and exposure, including the potential roles of cytochrome P450 monooxygenases (P450s), glutathione S-transferases, (GSTs) carboxylesterases (CarEs), UDP-glycosyltransferases (UGTs), ATP-binding cassette transporters (ABC transporters), oxidative-stress responses, heat-shock proteins, the CncC/Keap1 regulatory axis, and cuticular hydrocarbon dynamics. A central distinction is made between acute temperature-dependent toxicity, reversible acclimation, resistance-associated mechanisms and heritable resistance. Increased survival or gene expression alone is not treated as proof of functional detoxification or genetic adaptation. The review also examines indirect pathways involving development, overwintering, pesticide persistence and natural-enemy activity. Because outcomes vary among pest species, insecticide classes and thermal regimes, experimentally demonstrated effects are distinguished from proposed mechanisms and associations, and laboratory findings are not assumed to predict field performance because of factors such as foliar volatilization, solar photolysis, and behavioral thermoregulation. Four priorities emerge: realistic fluctuating-temperature bioassays, functional validation of candidate mechanisms, multigenerational experimental evolution and field testing of temperature-informed resistance management comprising dual-temperature surveillance and weather-responsive spray timing. These priorities provide a basis for more rigorous climate-aware susceptibility assessment and sustainable insect pest management.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述指出气候变暖通过温度影响杀虫剂毒性与昆虫生理，但抗性演化仍难预测，需更严谨实验验证。",
+    "conclusion": "温度可经药剂归趋与昆虫生理状态改变杀虫剂效力，涉及P450、GST、CarE、UGT、ABC转运蛋白、氧化应激、热激蛋白、CncC/Keap1通路及表皮烃等机制；但存活率或基因表达升高不等于功能性解毒或遗传抗性。需区分急性温度效应、可逆驯化与可遗传抗性，并推进波动温度生测、机制功能验证、多代实验演化及田间抗性管理测试。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "OpenAlex",
     "llm_enhanced": true
   },
   {
