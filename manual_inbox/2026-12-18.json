@@ -1,0 +1,33 @@
+[
+  {
+    "id": "manual-20261218-af3-msa-depth",
+    "title": "蛋白质序列不必严格配对？AlphaFold 3重审蛋白质复合物预测",
+    "type": "wechat",
+    "boards": [
+      "ppi"
+    ],
+    "source": "机器之心",
+    "authors": "",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-18",
+    "url": "https://www.jiqizhixin.com/articles/2026-12-15-10",
+    "doi": "",
+    "pmid": "",
+    "abstract": "山东大学团队在《Nature Structural & Molecular Biology》发表基准研究，基于439组异源二聚体（HD439）系统比较了AlphaFold 3的四种多序列比对（MSA）配对策略。结果显示对AF3而言，MSA的同源序列深度往往比跨链物种配对是否准确更重要，随机打乱配对关系后预测精度几乎不变。",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "对AlphaFold 3而言，扩充同源序列深度比精细的跨链物种配对更能提升蛋白质复合物预测质量。",
+    "conclusion": "在HD439上，打乱配对的sMSA与默认pMSA平均DockQ几乎相同（0.612对0.613，P=0.96），加入未配对同源序列的uMSA整体最优（0.623），跨物种复合物中错误配对反而引入约束；界面结构与理化互补性强的复合物更易预测，且“深度优先于配对”主要适用于AF3及相近架构，不能推广到所有模型。",
+    "keywords": [
+      "蛋白互作预测",
+      "AlphaFold 3",
+      "蛋白质复合物",
+      "多序列比对",
+      "MSA配对",
+      "DockQ",
+      "深度学习",
+      "结构预测"
+    ]
+  }
+]
