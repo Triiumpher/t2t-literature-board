@@ -1,5 +1,167 @@
 [
   {
+    "id": "news-20261216-f8ee918381",
+    "title": "𝐏𝐞𝐬𝐭 𝐂𝐨𝐧𝐭𝐫𝐨𝐥 𝐁𝐨𝐚𝐫𝐝 𝐡𝐞𝐢𝐠𝐡𝐭𝐞𝐧𝐬 𝐩𝐞𝐬𝐭𝐢𝐜𝐢𝐝𝐞 𝐬𝐚𝐟𝐞𝐭𝐲 𝐦𝐞𝐚𝐬𝐮𝐫𝐞𝐬 The Pest Control Products Board (PCPB) has intensified efforts to strengthen pesticide regulation, improve food safety and expand farmers’ access to safer pest control products through regulatory reforms and partnerships with industry stakeholders. The initiatives seek to protect human health and the environment while promoting agricultural productivity through improved access to quality and effective pest control products. Speaking during a stakeholder engagement, Dr Paul Ngaruiya, Acting General Manager and Head of Research, Strategy and Planning at PCPB, said the Board was implementing regulatory reforms to address emerging challenges in pesticide management, food safety and consumer protection. Dr Ngaruiya said the reforms were informed by the need to strengthen the country's pesticide regulatory framework, whose initial regulations date back to December 1984. “There is a scientific way of implementing and making a decisio",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Facebook",
+    "authors": "",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-17",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQkdBMGxCcF9pSi10RVNiaHlxNExUX0RhbndtUW1kVVdZMkI2RG9CNVpWeGZWMU1BQTZ6bUwtYXF5aWVHX0ZETFJndzhhQ0d4U2V5NGw5VWlOSEZCcDNUMTk4RVZubmVhU0FDcHBVMnJGbDhyLXM1UVNLcXpFMnlzVm9TLWw4SjF5SENoZ3BBcXpTWFJDNFJHS29GN283OUZQVGE5X0RUbDR5dC1rNGxnY3U4eHh2U0laSTZoSFZlbkJxOHlobzJVMHJnVTdib05TeXVtbW51RmdDbzI0YlE?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "肯尼亚农药管理委员会通过监管改革与行业合作，强化农药安全监管，保障食品安全与农民获取更安全产品。",
+    "conclusion": "该委员会推进农药监管框架改革，以应对农药管理、食品安全和消费者保护中的新挑战，在保护人体健康与环境的同时提升农业生产力和优质农药的可及性。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261216-29bd34b93f",
+    "title": "Protect farmers from pesticide risks: HC",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "New Age BD",
+    "authors": "",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-17",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWktLaXlQajA0a2JFMkJKX3NrOTUyVFRtM3Nzc2dZRmdNX2R4TTREYlRuUzB6aWl1MVhYbHFMSWctUEhobktxdjhzWm0zU1VPN210SWdnMHV5MWlJeE8tUW14WGNtNU9OZHBYSldQbjhiYmhHUnZqdzUzdndKUElmZzZ3SFU1dTlaVFhfWg?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "印度高等法院呼吁保护农民免受农药风险，但未涉及具体物种或技术手段。",
+    "conclusion": "该报道标题显示印度高等法院就农民面临的农药风险作出保护性表态，强调需保障农民健康与安全；因无摘要，具体机制、措施及科学意义无法确定。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43197024",
+    "title": "ProtMutMap: Predicting Protein Binding Free Energy Changes Using Multiple-Mutation Networks",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Journal of chemical information and modeling",
+    "authors": "Furui K, Ohue M.",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-17",
+    "url": "https://europepmc.org/article/MED/43197024",
+    "doi": "10.1021/acs.jcim.6c03341",
+    "pmid": "43197024",
+    "abstract": "Predicting changes in binding free energy ΔΔG caused by multiple mutations at protein-protein interfaces requires accounting for nonadditive interactions between mutations and dependence on the computational pathway. The additive approximation omits these interactions, whereas estimates from stepwise FEP can depend on the chosen mutation pathway. We construct a network whose nodes represent target variants and variants containing subsets of their mutations, and whose edges represent free energy perturbation (FEP) calculations for residue substitutions. We propose ProtMutMap, which simultaneously estimates the binding ΔΔG of each variant from the FEP estimates for all edges using Huber loss. We compared ProtMutMap with the additive approximation and the stepwise method at 30 evaluation points, including intermediate variants, using a multiple-mutation data set comprising 7 protein complex systems derived from SKEMPI2. ProtMutMap achieved a root mean squared error (RMSE) of 1.13 kcal/mol, lower than that of either comparison method. ProtMutMap also yielded lower prediction errors than Rosetta flex ddG. These comparisons demonstrate that integrating multiple pathways through intermediate variants is effective in improving the accuracy of binding ΔΔG predictions for variants with multiple mutations.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "ProtMutMap用多突变网络整合多条FEP路径预测蛋白结合自由能变化，误差低于加和法与逐步法。",
+    "conclusion": "通过构建包含目标变体及其突变子集的网络，并用Huber损失联合估计各边FEP结果，ProtMutMap能有效整合多条突变路径，降低多突变结合ΔΔG预测误差，优于加和近似、逐步FEP及Rosetta flex ddG。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43197266",
+    "title": "Yield, chemical profile and toxicological activity of Laureliopsis philippiana essential oil across collection periods against Varroa destructor and Apis mellifera",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Experimental & applied acarology",
+    "authors": "Uribe Soto K, Encina-Montoya F, Becerra Allende J, Díaz-Harris R, Araneda Durán X, Jerez Mora A, Lüders Post C.",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-17",
+    "url": "https://europepmc.org/article/MED/43197266",
+    "doi": "10.1007/s10493-026-01206-y",
+    "pmid": "43197266",
+    "abstract": "Varroa destructor remains a major threat to honey bees (Apis mellifera), prompting continued interest in plant-derived acaricides. This study characterised Laureliopsis philippiana essential oil obtained during four collection periods and evaluated its acute toxicity to V. destructor and A. mellifera under laboratory conditions. Essential-oil yield was determined from five individual trees per collection period, whereas equal volumes of the corresponding oils were pooled for physicochemical characterisation, GC-MS analysis and toxicological bioassays. Yield differed among collection periods, with the lowest value in summer (1.51 ± 0.42%) and the highest in autumn (4.83 ± 0.10%). The chemical profiles were broadly similar, with safrole (41.5-45.8%) and linalool (32.5-36.4%) consistently predominant. Under contact exposure, all V. destructor mites died within approximately 1 h at all tested concentrations, while A. mellifera showed marked time-dependent toxicity. Because complete mite mortality precluded estimation of an LC₅₀, selectivity could not be quantified under contact exposure. Under fumigation, mortality increased with concentration and exposure time in both species, and LC₅₀ estimates decreased over time. Selectivity ratios generally indicated greater estimated susceptibility of V. destructor than of A. mellifera, although some LC₅₀ estimates were associated with substantial uncertainty. These findings demonstrate the acaricidal activity of L. philippiana essential oil under laboratory conditions and highlight the importance of exposure route and exposure time in determining its toxicity. Further assessment of formulation and bee safety is required before practical application can be considered.",
+    "species_latin": "Varroa destructor, Apis mellifera",
+    "species_en": "Varroa mite, Western honey bee",
+    "species_zh": "瓦螨、西方蜜蜂",
+    "takeaway": "菲律宾月桂精油含黄樟素和芳樟醇，接触与熏蒸均杀灭瓦螨，但蜜蜂毒性随暴露时间增加。",
+    "conclusion": "菲律宾月桂精油在实验室条件下对瓦螨具杀螨活性，其毒性受暴露途径和时间显著影响；熏蒸下瓦螨估计敏感性通常高于蜜蜂，但部分LC₅₀不确定性较大。实际应用前仍需评估制剂与蜜蜂安全性。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43197132",
+    "title": "Population Structure and Geographic Variation in Insecticide Control Efficiency of Euschistus heros (Fabricius, 1798) (Hemiptera: Pentatomidae) in Brazil: A Regional, Large-Scale Observational Study for Improved Pest Management",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Neotropical entomology",
+    "authors": "Dos Santos ÉA, Rickes L, Maebe K, Cagliari D, Smagghe G, Zotti MJ.",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-17",
+    "url": "https://europepmc.org/article/MED/43197132",
+    "doi": "10.1007/s13744-026-01452-0",
+    "pmid": "43197132",
+    "abstract": "Understanding the spatial relationships between population genetic structure and pest control efficacy is critical for sustainable management of agricultural pests. The Neotropical stink bug Euschistus heros is a major pest of soybean and other crops in Brazil, with increasing reliance on chemical control raising concerns about resistance evolution. Here, we present a regional, large-scale observational study comparing geographic patterns of population genetic structure and variation in insecticide control efficiency across multiple soybean-producing regions of Brazil. Adult insects were sampled from 21 sites and genotyped using mitochondrial COI sequences, confirming the presence of two distinct lineages, namely northern and southern, with a hybridization zone in central regions. In a complementary historical dataset, field experiments conducted during the 2013/2014 soybean season at 15 locations evaluated the control efficiency of commonly used insecticides. Analysis revealed geographic variation in control efficacy, with a general trend toward higher control efficiency in southern than in central populations within the admixture zone. This variation geographically coincided with mitochondrial lineage distribution; however, this spatial correspondence should not be interpreted as evidence of a causal relationship between lineage and insecticide response. Regional differences in cropping intensity, insecticide-use history, and associated selection pressure provide important alternative explanations for the observed variation in control efficiency. Practically, our results support the need for periodic, large-scale efficacy surveys and regionally tailored pesticide application strategies to improve management outcomes. By integrating genetic and historical field-level data, the present study provides a framework for resistance monitoring and more sustainable pest management programs in Neotropical agroecosystems.",
+    "species_latin": "Euschistus heros",
+    "species_en": "Neotropical brown stink bug",
+    "species_zh": "褐蝽",
+    "takeaway": "巴西大豆害虫褐蝽存在南北两谱系及中部杂交带，杀虫剂防效呈地理差异，南部高于中部。",
+    "conclusion": "研究确认褐蝽在巴西分南北两个线粒体谱系，中部为杂交区；杀虫剂防效存在地理变异，南部总体高于中部杂交区，但该空间对应不能视为谱系与药效的因果关系，种植强度、用药历史与选择压力等更可能是原因。结果支持开展周期性大规模药效调查并制定区域化施药策略。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43196836",
+    "title": "Cytochrome P450 PcCYP392A22 Mediates Abamectin Resistance in Panonychus citri",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of agricultural and food chemistry",
+    "authors": "Liu L, Chen T, Ma J, Che Z, Pan Q, Zhang W, Yao W, Yu S, Ran C.",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-17",
+    "url": "https://europepmc.org/article/MED/43196836",
+    "doi": "10.1021/acs.jafc.6c10485",
+    "pmid": "43196836",
+    "abstract": "Cytochrome P450 monooxygenases (P450s) play key roles in the metabolism of pesticides, and their overexpression is often associated with pesticide resistance. However, limited attention has been paid to the role of P450 genes in the resistance of Panonychus citri to abamectin. In this study, a cytochrome P450 gene, PcCYP392A22, was found to be significantly upregulated during the larval and adult stages of resistant strains and after exposure to abamectin. In vivo silencing of PcCYP392A22 increased the susceptibility of P. citri to abamectin, whereas transgenic expression of this gene in Drosophila melanogaster significantly reduced its susceptibility to the same acaricide. In vitro metabolic assays and mass spectrometry analysis verified that recombinant PcCYP392A22 could directly metabolize abamectin via a hydroxylation modification. These results suggested that PcCYP392A22 is associated with abamectin resistance in P. citri.",
+    "species_latin": "Panonychus citri",
+    "species_en": "citrus red mite",
+    "species_zh": "柑橘全爪螨",
+    "takeaway": "柑橘全爪螨P450基因PcCYP392A22在抗性品系中高表达，可羟化代谢阿维菌素并介导抗药性。",
+    "conclusion": "PcCYP392A22在抗性品系及阿维菌素暴露后显著上调；沉默该基因使柑橘全爪螨对阿维菌素更敏感，而在黑腹果蝇中异源表达则降低其敏感性；体外代谢与质谱证实重组蛋白可直接羟化代谢阿维菌素，表明该P450参与阿维菌素抗性。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261216-127e6801cf",
     "title": "HC issues rule on protecting farmers from pesticide-related health risks",
     "type": "news",
@@ -85,6 +247,32 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-41632617",
+    "title": "The Gap-free Petunia Genome Assemblies Reveal the Evolutionary Dynamics of the S-locus Supergene",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Genomics, proteomics & bioinformatics",
+    "authors": "Wang 王晨 C, Zhao 赵洪 H, Wu 吴贺 H, Sun 孙思杰 S, Zhang 张洪魁 H, Xue 薛勇彪 Y.",
+    "publish_date": "2026-12-15",
+    "added_at": "2026-12-17",
+    "url": "https://europepmc.org/article/MED/41632617",
+    "doi": "10.1093/gpbjnl/qzag011",
+    "pmid": "41632617",
+    "abstract": "Petunia hybrida is a key genetic model for investigating self-incompatibility (SI), a reproductive barrier governed by the multi-allelic S-locus, which contains a pistil-specific S-RNase gene and multiple S-locus F-box (SLF) genes. Due to high heterozygosity and abundant repetitive sequences, previous S-locus assemblies in reference genomes have been fragmented and collapsed. Here, we present the telomere-to-telomere (T2T), haplotype-resolved genomes of two homozygous SI lines (P. hybrida S3LS3L and SVSV), enabling the complete reconstruction of both S-loci. Population genomic analyses delineated their boundaries, spanning approximately 14.01 Mb and 20.83 Mb, respectively. Remarkably, both S-loci exhibited extremely low nucleotide polymorphism and structural variation compared with the remainder of the genome. In addition to the S-RNase gene and the complete repertoire of SLF genes, we identified two pollen-specific genes, ubiquitin-like and MYB, which may contribute to SI regulation. Our results demonstrate that the genomic architecture of the Petunia S-locus continues to evolve dynamically while retaining the core genetic components essential for SI. Furthermore, we propose six evolutionary scenarios, providing new insights into the processes driving the generation, diversification, loss, functional maintenance, and structural reorganization of SLF genes in Petunia. Overall, the T2T genomes reported here establish P. hybrida as a premier model for comparative genomics and SI research in the Solanaceae family.",
+    "species_latin": "Petunia hybrida",
+    "species_en": "Petunia",
+    "species_zh": "矮牵牛",
+    "takeaway": "用T2T单倍型基因组完整解析矮牵牛两个S位点，揭示其低多态性与动态演化。",
+    "conclusion": "研究获得两个纯合自交不亲和矮牵牛品系的端粒到端粒单倍型基因组，完整重建约14.01 Mb和20.83 Mb的S位点，发现其核苷酸多态性和结构变异极低，并鉴定出可能参与调控的泛素样和MYB花粉特异基因；提出六种演化情景解释SLF基因的产生、分化、丢失与重组，确立矮牵牛为茄科比较基因组与自交不亲和研究的优选模型。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
