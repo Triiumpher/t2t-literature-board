@@ -1,5 +1,224 @@
 [
   {
+    "id": "news-20261218-d96e18e2e6",
+    "title": "Illinois Attorney General accuses Bayer of fraud over sales of pesticide-coated seeds",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "The New Lede",
+    "authors": "",
+    "publish_date": "2026-12-18",
+    "added_at": "2026-12-18",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUUF2eHRaY2l3N0k5Z1NUaUxoLUF5ZVhDRXZ5VHJRZDVpVEFRQmlENFNPclBGNVZhYXdOeDFQQUF3ZzA3RkhjVlpRUjZZakw4alE1QnVSemczQWg5b1dHYzRCaHRRNllrMEx0UWhNcmZFak1sa2dkRjVhNkNmMjVKdEhxYmFicDdEVzBfSmpfUVpOZGVZcmtsSGxXc29aUjh1cjFEU2lZbGxMMllXMlFrSFRFVGFtSWJRYjRJaklR?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "伊利诺伊州总检察长指控拜耳在销售农药包衣种子时存在欺诈行为。",
+    "conclusion": "该报道显示，伊利诺伊州总检察长就拜耳销售农药包衣种子一事提出欺诈指控，涉及种子处理产品的销售行为；因缺少摘要，具体指控内容与法律依据无法进一步确认。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261218-2aece0dddc",
+    "title": "New Pesticide Requirements? Get Up to Date at UNH Extension's January Trainings!",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Morning Ag Clips",
+    "authors": "",
+    "publish_date": "2026-12-18",
+    "added_at": "2026-12-18",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONV82UDdyZ2xYQkNzMTRsMUc3SmthNnFVMkJiV2dOd0luTlB2ZzNHNnYzczA1QmRfZ3hsRk96NDJUR3ZGeWNFclE4RnJ6dnpnS1REekFVa2J0Qy1HdkNaMk9CdTdrb294aXQ5UF9fZDd4Ujl3WkpJbWZzWGV5R09fN3VqaVlTMDVzbms5TUFHMU9wZFBpTWoyWFZQLXVSalkyYVlpSVZWYmo2REVwdFE?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "新罕布什尔大学推广部将于1月举办培训，介绍新农药使用要求。",
+    "conclusion": "该文为培训通知，提示农药使用者关注并了解最新农药管理要求，具体内容未在标题中说明。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43203213",
+    "title": "Host-Associated Structuring and Shifting Mitochondrial Lineage Patterns in Cerambyx spp. Populations Revealed by the First Molecular Survey in Portugal",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "Integrative zoology",
+    "authors": "Hurtado-Preciado MÁ, de Campos Trindade Rei FM, López-Barrantes AR, Fernández-García JL.",
+    "publish_date": "2026-12-17",
+    "added_at": "2026-12-18",
+    "url": "https://europepmc.org/article/MED/43203213",
+    "doi": "10.1111/1749-4877.70253",
+    "pmid": "43203213",
+    "abstract": "This study provides the first molecular assessment of Cerambyx species in Portugal and examines how host-tree species structures their ecological and genetic patterns within Mediterranean Quercus woodlands. A total of 143 adults were barcoded based on a 452-bp fragment of the mitochondrial cytochrome c oxidase subunit I gene, revealing two mitochondrial lineages (Cerambyx cerdo and Cerambyx welensii) and revealing 15 previously unreported haplotypes. The results showed both shifting mitochondrial lineage patterns and a strong host-associated structure: C. cerdo occurred predominantly in Quercus ilex, whereas C. welensii was strongly linked to Quercus suber. The odds of detecting C. cerdo were 8.4 times higher in holm oak than in cork oak. Spatial analyses of variance identified three genetic clusters, indicating fine‑scale lineage structuring within the Quercus mosaic. A marked sex ratio bias was detected exclusively in C. cerdo, with females strongly underrepresented. Sexual size dimorphism was pronounced: females were consistently larger than males, and C. welensii individuals were larger overall than C. cerdo. Comparisons with Spanish populations revealed significant differences among sex-species groups, suggesting broad‑scale spatial variation in body size across the Iberian Peninsula. Overall, the results indicate that host-tree identity is a major factor shaping Cerambyx spp. distribution, genetic diversity, and spatial structure at a local scale. By providing the first molecularly confirmed records of C. cerdo and C. welensii in Portugal, this study establishes a baseline for future insect monitoring and provides valuable information to support the conservation and management of Iberian oak ecosystems.",
+    "species_latin": "Cerambyx welensii",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "葡萄牙首次分子调查显示，天牛属两种甲虫的线粒体谱系与寄主栎树种类密切相关。",
+    "conclusion": "基于COI条形码，研究鉴定出C. cerdo与C. welensii两条线粒体谱系及15个新单倍型；前者主要分布于冬青栎，后者与栓皮栎紧密关联，且存在细尺度遗传聚类、C. cerdo雌性偏少及明显体型性二型，表明寄主树种是塑造其分布、遗传多样性与空间结构的关键因素。",
+    "keywords": [
+      "昆虫性别决定演化机制"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43200690",
+    "title": "Warming Amplifies Benzovindiflupyr-Driven Natural Transformation of Extracellular Antibiotic Resistance Genes in a Simulated Soil System",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Environmental science & technology",
+    "authors": "Gao B, Shen L, Qin Y, Zhu D, Li F, Zheng H, Xing B.",
+    "publish_date": "2026-12-17",
+    "added_at": "2026-12-18",
+    "url": "https://europepmc.org/article/MED/43200690",
+    "doi": "10.1021/acs.est.6c10476",
+    "pmid": "43200690",
+    "abstract": "Global warming and chiral pesticide residues are jointly reshaping the microbial environment of agricultural soils, yet whether the two interact in the transfer of extracellular antibiotic resistance genes (eARGs) is unknown. Here we quantified natural transformation of plasmid pWH1266, carrying tetA and blaTEM-1, into Acinetobacter baylyi ADP1 on soil-loaded membranes exposed to the benzovindiflupyr (BEN) enantiomers and their racemate at 20 and 25 °C. A 5 °C increase raised transformation efficiency 1.28-fold in the solvent control and amplified the enhancement by SR-BEN from 3.00- to 4.69-fold, and factorial analysis resolved a significant treatment × temperature interaction. Transformation rose nonmonotonically with concentration and peaked at 0.05 mg kg-1, where SR-BEN was the most active form at both temperatures. Warming acted mainly on the recipient, where it intensified membrane permeabilization, intracellular reactive oxygen species (ROS), succinate-driven electron transfer, and ATP supply, and broadened the transcriptional response in oxidative-stress defense, respiration, and DNA repair, whereas the substrate-side effect, a perturbed plasmid phosphate backbone and slowed DNase I degradation, was comparable at the two temperatures. Our findings identify warming as an amplifier of pesticide-driven eARG transformation and show that racemate-level testing obscures the enantiomer that carries the risk.",
+    "species_latin": "Acinetobacter baylyi",
+    "species_en": "Acinetobacter baylyi",
+    "species_zh": "贝氏不动杆菌",
+    "takeaway": "升温放大苯并烯氟菌唑对土壤中胞外抗性基因自然转化的促进作用，且SR-BEN对映体风险最高。",
+    "conclusion": "升温主要通过增强受体菌膜通透性、胞内ROS、琥珀酸驱动电子传递与ATP供应，并扩大氧化应激、呼吸和DNA修复的转录响应，从而放大农药驱动的eARG转化；外源质粒磷酸骨架扰动与DNase I降解减缓在两种温度下相近。外消旋体水平测试会掩盖真正携带风险的对映体。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "manual-20261218-af3-msa-depth",
+    "title": "蛋白质序列不必严格配对？AlphaFold 3重审蛋白质复合物预测",
+    "type": "wechat",
+    "boards": [
+      "ppi"
+    ],
+    "source": "机器之心",
+    "authors": "",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-18",
+    "url": "https://www.jiqizhixin.com/articles/2026-12-15-10",
+    "doi": "",
+    "pmid": "",
+    "abstract": "山东大学团队在《Nature Structural & Molecular Biology》发表基准研究，基于439组异源二聚体（HD439）系统比较了AlphaFold 3的四种多序列比对（MSA）配对策略。结果显示对AF3而言，MSA的同源序列深度往往比跨链物种配对是否准确更重要，随机打乱配对关系后预测精度几乎不变。",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "对AlphaFold 3而言，扩充同源序列深度比精细的跨链物种配对更能提升蛋白质复合物预测质量。",
+    "conclusion": "在HD439上，打乱配对的sMSA与默认pMSA平均DockQ几乎相同（0.612对0.613，P=0.96），加入未配对同源序列的uMSA整体最优（0.623），跨物种复合物中错误配对反而引入约束；界面结构与理化互补性强的复合物更易预测，且“深度优先于配对”主要适用于AF3及相近架构，不能推广到所有模型。",
+    "keywords": [
+      "蛋白互作预测",
+      "AlphaFold 3",
+      "蛋白质复合物",
+      "多序列比对",
+      "MSA配对",
+      "DockQ",
+      "深度学习",
+      "结构预测"
+    ]
+  },
+  {
+    "id": "pmid-43200603",
+    "title": "Four gap-free weed genome assemblies and WeedOmics: an integrated multi-omics resource for weed research",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Molecular plant",
+    "authors": "Liu H, Zheng S, Ye C.",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-18",
+    "url": "https://europepmc.org/article/MED/43200603",
+    "doi": "10.1016/j.molp.2026.12.008",
+    "pmid": "43200603",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "发布四个无缺口杂草基因组组装及WeedOmics多组学资源，服务杂草研究。",
+    "conclusion": "该工作提供四个无缺口杂草基因组组装，并整合构建WeedOmics多组学资源平台，为杂草遗传学、抗药性及进化研究提供基础数据支撑。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "doi-10.3389/fddsv.2026.2043320",
+    "title": "Computer-aided drug discovery for historically undruggable proteins: from protein-protein interactions to targeted protein degradation",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Frontiers in Drug Discovery",
+    "authors": "Jiri Ruzicka, Rebekah Clarke, Giuseppe Palazzo, Salvatore Ferla, Marcella Bassetto",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-18",
+    "url": "https://doi.org/10.3389/fddsv.2026.2043320",
+    "doi": "10.3389/fddsv.2026.2043320",
+    "pmid": "",
+    "abstract": "Many therapeutically important targets, including protein-protein interaction (PPI) interfaces, transcription factors, scaffold proteins and mutant signaling proteins such as RAS, lack the deep, well-defined pockets exploited by conventional small-molecule drugs, and have long been considered “undruggable”. Advances in computer-aided drug discovery (CADD), including molecular docking, molecular dynamics, fragment-based methods, free-energy calculations and machine learning, can help identify candidate sites and guide ligand design, although structural uncertainty remains important for disordered regions, cryptic pockets, dynamic interfaces and unconventional ternary complexes. This review examines how these computational approaches are applied across four connected areas: identification of energetic hotspots and modulation of PPIs; design of covalent inhibitors; hotspot- and pocket-scoring tools for triaging druggable interfaces; and the computationally guided design of proteolysis-targeting chimeras (PROTACs) and molecular glue degraders, which hijack the ubiquitin-proteasome system to eliminate proteins lacking conventional inhibitor pockets. Rather than treating these modalities separately, we place them within a single decision framework and argue that the principal barrier is no longer structural prediction but the gap between predicted structure and pharmacological outcome. The framework is a conceptual triage guide rather than a deterministic modality selector: ligand availability, cellular localization and exposure, target expression and turnover, target engagement, E3-ligase compatibility, selectivity, chemical tractability and experimental feasibility also shape the choice. We distinguish structural pose prediction from event-level outcomes such as productive ubiquitination, target depletion and recovery, and highlight the limited prospective validation of many current tools. We conclude that, despite substantial progress, computational tools remain most powerful when tightly integrated with experimental structural biology and medicinal chemistry, and that continued growth of high-quality structural datasets and kinetics-aware scoring metrics will be central to converting today’s undruggable targets into tomorrow’s medicines.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述计算机辅助药物设计在难成药蛋白中的应用，指出主要瓶颈已从结构预测转向预测结构与药理结果之间的差距。",
+    "conclusion": "分子对接、分子动力学、片段筛选、自由能计算与机器学习可用于识别热点、设计共价抑制剂及PROTAC和分子胶降解剂。但结构预测与药理学结果之间仍存在差距，工具需与实验结构生物学和药物化学紧密结合，并依赖高质量结构数据与动力学感知评分。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "OpenAlex",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43198334",
+    "title": "Occurrence, distribution, influencing factors, and ecological risks of neonicotinoids, fipronil, and fungicides in two typical semi-enclosed bays of the Beibu Gulf, China",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Marine pollution bulletin",
+    "authors": "Peipei L, Qinglong L, Xin L, Shuo Y, Xinhui H.",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-18",
+    "url": "https://europepmc.org/article/MED/43198334",
+    "doi": "10.1016/j.marpolbul.2026.120721",
+    "pmid": "43198334",
+    "abstract": "Semi-enclosed bays in tropical China are highly vulnerable to terrestrial pesticide contamination, yet how local application patterns shape contaminant distribution and risk remains poorly understood. This study investigated the occurrence, distribution, influencing factors, and ecological risks of neonicotinoids (NINs), fipronil and its transformation products (FIPs), and fungicides (FUNs) of semi-enclosed Lianzhou Bay and Qinzhou Bay and their adjacent river in the Beibu Gulf, China. The average concentrations of ΣNINs, ΣFIPs and ΣFUNs from the river to the inner bay decreased from 13.35 ng/L to 2.37 ng/L, from 1.88 ng/L to 0.51 ng/L and from 4.94 ng/L to 1.75 ng/L respectively. The regional rice-tropical fruit application pattern shaped the contamination profile, as evidenced by the dominance of thiamethoxam (THM), imidacloprid (IMI), and Clothianidin (CLO) were the dominant NINs, FIPs were widely detected and epoxiconazole (EPO) exhibited the highest detection frequency among fungicides in the bay. Preliminary first-order estimates of riverine input fluxes of NINs into Lianzhou Bay and Qinzhou Bay were 40.94 and 56.25 kg/yr, respectively, while those of FUNs were 43.50 and 8.67 kg/yr. Salinity was negatively correlated with most target compounds, consistent with predominantly terrestrial inputs. FIPs were the primary drivers of chronic ecological risk in semi-enclosed bays. These findings show that local agricultural practices dictate both distribution and risk, highlighting the need to incorporate transformation products and chronic endpoints into monitoring.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "北部湾两个半封闭海湾中，新烟碱类、氟虫腈类及杀菌剂浓度由河流向内湾递减，氟虫腈类主导慢性生态风险。",
+    "conclusion": "当地水稻与热带水果的施药模式决定了农药污染谱：噻虫嗪、吡虫啉、噻虫胺为主要新烟碱类，氟虫腈类广泛检出，氟环唑检出率最高；盐度与多数目标物负相关，印证陆源输入为主；氟虫腈类及其转化产物是半封闭海湾慢性生态风险的主要驱动因子，监测应纳入转化产物与慢性终点。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261216-f8ee918381",
     "title": "𝐏𝐞𝐬𝐭 𝐂𝐨𝐧𝐭𝐫𝐨𝐥 𝐁𝐨𝐚𝐫𝐝 𝐡𝐞𝐢𝐠𝐡𝐭𝐞𝐧𝐬 𝐩𝐞𝐬𝐭𝐢𝐜𝐢𝐝𝐞 𝐬𝐚𝐟𝐞𝐭𝐲 𝐦𝐞𝐚𝐬𝐮𝐫𝐞𝐬 The Pest Control Products Board (PCPB) has intensified efforts to strengthen pesticide regulation, improve food safety and expand farmers’ access to safer pest control products through regulatory reforms and partnerships with industry stakeholders. The initiatives seek to protect human health and the environment while promoting agricultural productivity through improved access to quality and effective pest control products. Speaking during a stakeholder engagement, Dr Paul Ngaruiya, Acting General Manager and Head of Research, Strategy and Planning at PCPB, said the Board was implementing regulatory reforms to address emerging challenges in pesticide management, food safety and consumer protection. Dr Ngaruiya said the reforms were informed by the need to strengthen the country's pesticide regulatory framework, whose initial regulations date back to December 1984. “There is a scientific way of implementing and making a decisio",
     "type": "news",
@@ -80,7 +299,7 @@
     "keywords": [
       "蛋白互作预测"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -106,7 +325,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -132,7 +351,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -158,7 +377,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -247,6 +466,58 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "doi-10.1371/journal.pcbi.1015003",
+    "title": "Mutation-informed sequence learning reveals a proteome-scale grammar of molecular interactions",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "PLoS Computational Biology",
+    "authors": "Gianluca Lombardi, Alessandra Carbone",
+    "publish_date": "2026-12-15",
+    "added_at": "2026-12-18",
+    "url": "https://doi.org/10.1371/journal.pcbi.1015003",
+    "doi": "10.1371/journal.pcbi.1015003",
+    "pmid": "",
+    "abstract": "Understanding how mutations reshape protein interactions is essential for uncovering the evolutionary logic of molecular recognition, yet experimental characterization of binding effects remains limited. We present MuLAN, a mutation-informed deep learning framework trained on binding affinity changes (ΔΔG). Crucially, MuLAN is supervised on one task-predicting mutation-induced binding-affinity changes-but its attention mechanism provides a residue-level signal for a distinct task: identifying molecular interaction sites directly from sequence. Across 224,888 protein chains from bacteria, archaea, eukaryotes, and viruses, MuLAN achieves stable interface-prediction accuracy over vast evolutionary distances, including rapidly evolving viral proteomes, indicating that the learned interaction signal reflects deeply conserved rules of molecular recognition. Although trained exclusively on protein-protein complexes, MuLAN identifies protein residues involved in nucleic-acid and small-molecule recognition, indicating that mutation-informed learning captures transferable sequence-encoded determinants shared across molecular recognition contexts. The model further highlights functional interface residues beyond classical conservation signals, including residues within flexible and intrinsically disordered regions. Unlike structure- or alignment-dependent approaches, MuLAN operates on single protein sequences at proteome scale within minutes to under an hour, while also enabling prediction of binding affinity changes and reconstruction of partner-specific mutational landscapes. We release MuLAN analyses of the human proteome and all chains in the Protein Data Bank, establishing MuLAN as a post-genomic framework for converting protein sequence variation into proteome-scale annotations of molecular interaction determinants, including structured domains, intrinsically disordered regions, isoforms, and small-molecule binding sites.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "MuLAN以突变诱导结合亲和力变化为监督训练，仅凭单条序列即可在蛋白质组尺度预测分子互作位点。",
+    "conclusion": "MuLAN虽只学习突变对蛋白-蛋白结合亲和力的影响，其注意力信号却能跨物种、跨分子类型识别互作残基，包括核酸、小分子结合位点及无序区功能位点，揭示分子识别存在可迁移的序列编码规则，为后基因组时代将序列变异转化为互作注释提供框架。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "OpenAlex",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43194358",
+    "title": "Bacteriocyte-enriched host metabolic genes as potential RNAi targets for controlling Sitobion miscanthi",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pest management science",
+    "authors": "Yu C, Yanxia L, Yong Z, Julian C, Lulu C, Qian L.",
+    "publish_date": "2026-12-15",
+    "added_at": "2026-12-18",
+    "url": "https://europepmc.org/article/MED/43194358",
+    "doi": "10.1002/ps.71584",
+    "pmid": "43194358",
+    "abstract": "Background Aphids depend on the obligate symbiont Buchnera aphidicola for essential nutrients, yet the host metabolic mechanisms sustaining this symbiosis remain unclear. Results Using comparative transcriptomics of bacteriocyte, embryo, and residual body tissue samples from the wheat aphid Sitobion miscanthi, we identified bacteriocyte-enriched genes involved in purine and ornithine metabolism. Tissue-specific expression and RNAi assays showed that co-silencing of bacteriocyte-enriched 5'-nucleotidase (5NT) significantly reduced aphid survival from 72.67 to 57.04%, lowered 96 h fecundity from 38.89 to 26.13 nymphs per five aphids, and decreased Buchnera abundance by 33.02%. In contrast, ornithine metabolism genes were also enriched in bacteriocytes, but their silencing affected aphid survival and reproduction without altering symbiont abundance, suggesting distinct contributions of purine and ornithine metabolism to host fitness and symbiont maintenance. Conclusion This study reveals the tissue specificity and evolutionary conservation of aphid purine metabolism, provides new insights into insect-symbiont metabolic interactions, and identifies potential targets for green pest control strategies that exploit the aphid-Buchnera mutualism. © 2026 Society of Chemical Industry.",
+    "species_latin": "Sitobion miscanthi",
+    "species_en": "wheat aphid",
+    "species_zh": "麦长管蚜",
+    "takeaway": "麦长管蚜含菌细胞富集的嘌呤代谢基因5NT共沉默可降低蚜虫存活、繁殖及布赫纳氏菌丰度。",
+    "conclusion": "比较转录组揭示麦长管蚜含菌细胞富集嘌呤与鸟氨酸代谢基因；共沉默5NT降低蚜虫存活率、繁殖力及布赫纳氏菌丰度，而鸟氨酸代谢基因沉默影响宿主适合度却不改变共生菌丰度，表明两类代谢对宿主与共生菌维持贡献不同，为利用蚜虫-共生菌互作进行绿色防控提供靶点。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
     "llm_enhanced": true
   },
   {
@@ -408,7 +679,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -434,7 +705,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -460,7 +731,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -704,6 +975,32 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43198105",
+    "title": "Targeting the KEAP1-NRF2 protein-protein interaction with an aryl-isoxazole derivative to attenuate glutamate-induced ferroptosis",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Bioorganic chemistry",
+    "authors": "Kamel EM, Al-Olayan E, Kamel MM, Lamsabhi AM, Abdelrheem DA.",
+    "publish_date": "2026-12-12",
+    "added_at": "2026-12-18",
+    "url": "https://europepmc.org/article/MED/43198105",
+    "doi": "10.1016/j.bioorg.2026.110910",
+    "pmid": "43198105",
+    "abstract": "Direct inhibition of the Kelch-like ECH-associated protein 1-nuclear factor erythroid 2-related factor 2 (KEAP1-NRF2) protein-protein interaction offers a promising strategy for strengthening antioxidant defenses and mitigating ferroptosis-associated neuronal injury. This study explored aryl-isoxazole derivatives as potential noncovalent KEAP1-NRF2 inhibitors through integrated structure-based screening, molecular dynamics simulations, and a biochemical and cellular validation framework. Virtual screening of 4429 compounds identified three promising candidates, among which Compound 2 (PubChem CID 117478680) exhibited the most favorable docking score (-8.6 kcal/mol), persistent protein-ligand interactions, and the lowest estimated MM/PBSA binding energy (-18.92 ± 3.50 kcal/mol). Compound 2 was synthesized through a four-step synthetic sequence and characterized by spectroscopic tools. Fluorescence polarization and surface plasmon resonance assays yielded an apparent inhibitory IC₅₀ of 1.68 μM and a KEAP1 binding Kd of 0.85 μM, respectively. In the glutamate-challenged HT22 cell model, Compound 2 reduced KEAP1-NRF2 proximity, promoted NRF2 nuclear accumulation, and improved cellular viability. These responses were accompanied by reduced intracellular labile Fe2+-associated fluorescence, restoration of mitochondrial membrane potential and ATP content, suppression of oxidative stress and lipid peroxidation, and improved glutathione homeostasis. Enhanced antioxidant response element-dependent transcription and increased expression of NRF2-associated antioxidant genes further supported the proposed mechanism. NRF2 knockdown attenuated the cytoprotective response and increased lipid oxidation, suggesting a functional contribution of NRF2 signaling. Collectively, these findings identify Compound 2 as a promising noncovalent KEAP1-NRF2 modulator and support further investigation of aryl-isoxazole derivatives as potential therapeutic candidates for ferroptosis-associated neuronal injury.",
+    "species_latin": "Mus musculus",
+    "species_en": "house mouse",
+    "species_zh": "小鼠",
+    "takeaway": "芳基异噁唑衍生物Compound 2非共价阻断KEAP1-NRF2互作，激活NRF2抗氧化通路，减轻谷氨酸诱导的HT22细胞铁死亡。",
+    "conclusion": "研究通过虚拟筛选、分子动力学与生化细胞验证，发现Compound 2能以微摩尔级亲和力结合KEAP1并抑制其与NRF2的互作，促进NRF2核转位及抗氧化基因表达，从而降低脂质过氧化、恢复线粒体功能与谷胱甘肽稳态；NRF2敲低削弱其保护作用，提示该机制依赖NRF2信号，为铁死亡相关神经元损伤提供了候选非共价调节剂。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
