@@ -129,7 +129,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -21195,6 +21195,35 @@
       "新型杀虫剂"
     ],
     "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261006-990d6f14d9",
+    "title": "EPA Launches New E-mail Subscription Feature to Help Pesticide Users with Endangered Species Act Requirements",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "JD Supra",
+    "authors": "",
+    "publish_date": "2026-10-06",
+    "added_at": "2026-12-19",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWTVQR2J2VGZmYlVGaW05Zkw2ZTYyeGZOZzlWRzdLQkRQU1NqQVlxQnBJTGRrcDhGVTdZeFJQNDVoQVVpY3prY0dkRzNBYjZIYWNTVmZUbng4am5OeEtia0JPN2lyN3JkMHMtUW5ET2pkQlVIWGplU3BXM0M1SHF1VHhWeTVIdw?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "美国环保署推出邮件订阅功能，帮助农药使用者满足濒危物种法要求。",
+    "conclusion": "该功能旨在向农药使用者推送相关信息，协助其遵守《濒危物种法》相关规定，属于监管服务举措，不涉及具体物种或实验研究。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
     "llm_enhanced": true
   },
   {
