@@ -1,5 +1,138 @@
 [
   {
+    "id": "news-20261218-ae23ca4109",
+    "title": "GENERAL HEALTH CARE NEWS—9th Cir.: Challenge to EPA’s refusal to regulate pesticide-treated seeds dismissed for lack of jurisdiction",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "VitalLaw.com",
+    "authors": "",
+    "publish_date": "2026-12-18",
+    "added_at": "2026-12-19",
+    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPeDJIZ2ZYanNBb0dTWXVBY3ZCSVdHODQyVVdicXBfekpFODR6MXpsZTNIcmVLdndCbXNMVjJaWXZoZjZFZ0xvTnZXeTJXWXVlb1VjU1V1RC1DRkFtbHl4bVhWZHliMnNOODJrYmctZzhVeE5IbHVTQ0hfUFlBMTkzdEV1VGp0NUdQVXE3MkMzWW8zVXd4ZXNQVlRNVnNxU0dqeW1tSVhDVzRoLUhUdHN1NklWLThKVWYwLUFaSTRpRkNTWWVWeHBETFowVUcxLURZQURqTlZ3UW9CUllnZmJLYmlYVFBsSzhQNUh2NXZLSzRobExUV3Z3NTM1aDUyeHZlbVA4WVhnQU1pMUdCa1NUQ1NFekY2WThYSm9YSFZQbzF2Mzl6?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "美国第九巡回法院以缺乏管辖权为由，驳回针对EPA拒绝监管农药处理种子的诉讼挑战。",
+    "conclusion": "第九巡回法院认定自身对挑战EPA拒绝监管农药处理种子的诉讼缺乏管辖权，因而驳回该挑战；该案涉及农药处理种子的监管争议，但具体法律依据与实体结论未在标题中体现。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43210953",
+    "title": "Single-stranded and noncanonical DNA formation in human and other ape cells with telomere-to-telomere genomes",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Proceedings of the National Academy of Sciences of the United States of America",
+    "authors": "Sieg JP, Zeng H, Pálová H, Smeds L, Mohanty SK, Lahnsteiner A, Chiaromonte F, Makova KD.",
+    "publish_date": "2026-12-18",
+    "added_at": "2026-12-19",
+    "url": "https://europepmc.org/article/MED/43210953",
+    "doi": "10.1073/pnas.2602665123",
+    "pmid": "43210953",
+    "abstract": "Noncanonical (non-B) DNA secondary structures, such as G-quadruplexes, Z-DNA, cruciforms, and triplex DNA, are mutation hotspots and genome regulators that contribute to evolution and disease. Yet they remain undercharacterized in live cells. Here, we exploited the fact that many non-B DNA structures form single-stranded DNA (ssDNA). Using permanganate/S1 footprinting across 15 cell lines, we generated and analyzed ssDNA profiles for human and six nonhuman ape telomere-to-telomere (T2T) genomes. Our analyses revealed three major findings. First, Hidden Markov Models applied to our multispecies ssDNA data demonstrated that approximately 11% of ape genomes exist in a state with a high ssDNA level that is conserved across species. These conserved ssDNA loci correspond to genomic domains with specific functions-e.g., replication, transcription, and recombination-each enriched in distinct non-B DNA types. This finding implicates non-B DNA conformations in the regulation of these fundamental genomic processes. Second, in human embryonic and cancer cells, ssDNA was decreased at promoters and enhancers but increased at transposable elements, indicating altered structural regulation during development and cancer. Third, elevated ssDNA levels were found at satellite arrays (ribosomal DNA, centromeres, HSat3, and multiple species-specific satellites), which vary widely among species and were unresolved prior to T2T assemblies. ssDNA was enriched at many satellite arrays, and we confirmed non-B DNA formation using orthogonal biophysical methods for select arrays. Thus, non-B DNA can contribute to satellite expansion and function. Taken together, our ssDNA analyses across ape T2T genomes uncovered conserved and species-specific DNA structural dynamics central to genome regulation.",
+    "species_latin": "",
+    "species_en": "human and six nonhuman apes",
+    "species_zh": "人及六种非人猿类",
+    "takeaway": "用高锰酸钾/S1足迹法分析人及六种猿T2T基因组的单链DNA，揭示约11%基因组处于保守高单链状态并关联非B DNA调控。",
+    "conclusion": "猿类基因组中约11%区域呈跨物种保守的高单链DNA状态，对应复制、转录和重组等功能域并富集特定非B DNA类型；人胚胎与癌细胞中启动子/增强子单链减少而转座子增加，卫星阵列单链富集提示非B DNA参与卫星扩张与功能。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "title-rhodaminebasedopticalsensorsforpesticidedetectiondesignstrat",
+    "title": "Rhodamine-based optical sensors for pesticide detection: design strategies, sensing mechanisms, and applications",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "RSC advances",
+    "authors": "S V, Sunil D.",
+    "publish_date": "2026-12-18",
+    "added_at": "2026-12-19",
+    "url": "https://europepmc.org/article/MED/43208267",
+    "doi": "10.1039/d6ra09370a",
+    "pmid": "43208267",
+    "abstract": "Pesticide monitoring has emerged as a critical field of study considering the ill effects of pesticides on the environment and human health. Rhodamine based sensors with their exceptional photophysical properties, have been emerging as indispensable transducers for optical pesticide sensing. This review provides a comprehensive overview of recent developments and research efforts in rhodamine-based optical sensors for the detection of different classes of pesticides. It starts with an introduction to pesticides, highlighting their significance, sources, and associated adverse effects. Subsequently, the article discusses the commonly used organic fluorophores designed for pesticide sensing, their strengths and limitations with particular emphasis on Rhodamine based sensors. It further delves into different sensing strategies within rhodamine systems, including metal ion displacement assays, FRET-based displacement, the aptamer assisted FRET approach, the enzyme-modulated method and other fluorometric techniques. For each strategy, the detection mechanism, analytical performance, advantages, limitations, and practical applications are critically examined. Finally, the review identifies the current challenges and research gaps in the field and outlines future perspectives for the development of rhodamine-based fluorescent sensors for efficient and selective pesticide detection.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述罗丹明类光学传感器检测农药的设计策略、传感机制与应用，并指出挑战与未来方向。",
+    "conclusion": "罗丹明类荧光探针凭借优异光物理性质成为农药光学检测的重要换能器；文中系统梳理金属离子置换、FRET置换、适配体辅助FRET及酶调控等策略的机制、性能与局限，为高效选择性农药传感提供参考。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43210844",
+    "title": "Enhanced efficacy of biorational pesticides against fall armyworm, Spodoptera frugiperda (J. E. Smith) [Lepidoptera: Noctuidae], through imidacloprid seed treatment in maize",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "PloS one",
+    "authors": "Sapkota U, Poudel A, Lamichhane S, Sharma B, Poudel M, Khanal D.",
+    "publish_date": "2026-12-18",
+    "added_at": "2026-12-19",
+    "url": "https://europepmc.org/article/MED/43210844",
+    "doi": "10.1371/journal.pone.0364606",
+    "pmid": "43210844",
+    "abstract": "Fall armyworm (FAW) invasion has had a substantial impact on maize production globally, with a significant yield reduction. Conventional control strategies included indiscriminate use of chemical pesticides, leading to rapid development of insecticide resistance; however, sustainable approaches to its management are lacking. In this study, we examined the efficacy of different biorational pesticides against FAW, employing a two-factor factorial randomized complete block design, with three replications. Factor A consisted of seed treatment with imidacloprid 600 FS at 5 ml kg-1 seed and a non-treated control, while factor B included field treatments with different biorational pesticides, viz., Beauveria bassiana 2% AS at 3 ml L-1, Metarhizium anisopliae 5 ml L-1, Bacillus thuringiensis var. kurstaki 0.5% WP at 2 g L-1, emamectin benzoate 5% SG at 0.4 g L-1, azadirachtin 0.15% EC at 5 ml L-1, clove oil IP at 3 ml L-1, and control. The factorial combination resulted in 14 treatment combinations. Seed treatment was done before sowing, while field spray was done three times after insect infestation, at 0, 10, and 20 days after the first application. Data on the number of damaged leaves and leaf damage score were recorded twice, at 5 and 10 days after each spray, while yield and 1000-kernel weight were measured after the harvest. The results revealed that the FAW infestation was delayed by 1 week due to imidacloprid seed treatment. The combination (imidacloprid × emamectin benzoate) resulted in the lowest crop damage and highest grain yield, followed by the (imidacloprid × azadirachtin) combination. Benefit-cost analysis (B:C ratio) followed the same pattern, with (imidacloprid × emamectin benzoate) having the highest B:C ratio of 2.67, followed by (imidacloprid × azadirachtin) (B:C = 2.47). We argue that imidacloprid seed treatment before sowing, combined with field spray of emamectin benzoate or azadirachtin, is the most effective and cost-efficient method to combat FAW in maize.",
+    "species_latin": "Spodoptera frugiperda",
+    "species_en": "fall armyworm",
+    "species_zh": "草地贪夜蛾",
+    "takeaway": "吡虫啉拌种可推迟草地贪夜蛾危害一周，配合甲维盐或印楝素田间喷施防效与收益最佳。",
+    "conclusion": "吡虫啉拌种与甲维盐或印楝素喷施组合能显著减轻玉米受害并提高产量，其中甲维盐组合效益成本比最高（2.67），印楝素次之（2.47），可作为草地贪夜蛾的可持续、经济防控方案。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43209108",
+    "title": "Engineering Macromolecular Bioinsecticides: From Molecular Mechanisms to Scalable and Sustainable Pest Management",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of agricultural and food chemistry",
+    "authors": "Kolanchi P.",
+    "publish_date": "2026-12-18",
+    "added_at": "2026-12-19",
+    "url": "https://europepmc.org/article/MED/43209108",
+    "doi": "10.1021/acs.jafc.6c15137",
+    "pmid": "43209108",
+    "abstract": "Macromolecular bioinsecticides suppress pests through RNA-mediated recognition, digestive inhibition, membrane disruption, and ion-channel modulation. Their agricultural success depends on translating molecular activity into reliable field exposure. This review connects antisense DNA, double-stranded RNA, and selected insecticidal proteins with target engagement, biological access, manufacturing, and deployment. Established protein mechanisms provide context for emerging nucleic acid technologies, while delivery research demonstrates why biochemical potency alone cannot ensure oral efficacy. Peptide engineering, microbial RNA production, nanocarriers, and engineered symbionts have broadened the available design options. However, injection assays, cellular activity, plant protection, and field suppression represent distinct validation stages. Ledprona offers a regulatory and commercial precedent for topical RNA, although its performance may not generalize across pest taxa. Platform evaluation should prioritize cost per effective field dose, persistence during exposure, and compatibility with beneficial organisms rather than molecular yield or acute mortality alone. Progress will require coordinated optimization of active molecules, manufacturing, delivery, and deployment.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述大分子生物杀虫剂的分子机制与递送、生产及田间应用，强调效力须转化为可靠田间暴露。",
+    "conclusion": "大分子生物杀虫剂通过RNA识别、消化抑制、膜破坏和离子通道调控发挥作用，但生化活性不等于口服有效。肽工程、微生物RNA生产、纳米载体与工程共生菌拓展了设计空间；评价应关注单位有效田间剂量成本、暴露持久性及对有益生物兼容性，并协同优化分子、生产、递送与部署。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261218-d96e18e2e6",
     "title": "Illinois Attorney General accuses Bayer of fraud over sales of pesticide-coated seeds",
     "type": "news",
@@ -58,6 +191,58 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43207253",
+    "title": "Sodium alginate suppresses Tetranychus urticae through acaricidal and preventive activity while maintaining tomato performance",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pest management science",
+    "authors": "Chatzaki V, Kydrou AE, Liaratsika A, Kapranas A.",
+    "publish_date": "2026-12-17",
+    "added_at": "2026-12-19",
+    "url": "https://europepmc.org/article/MED/43207253",
+    "doi": "10.1002/ps.71595",
+    "pmid": "43207253",
+    "abstract": "Background Sustainable alternatives to synthetic pesticides are needed to improve integrated pest management of Tetranychus urticae, a major pest of tomato crops with a high capacity for acaricide resistance. Sodium alginate (SA), a biodegradable seaweed-derived polysaccharide with film-forming properties, was evaluated for its effects on mite survival, population development, and tomato performance under laboratory and field conditions. Results Sodium alginate exhibited significant ovicidal and adulticidal activity against T. urticae. Abbott-corrected egg mortality reached 39.7% and 48.9% at 0.6% and 1.2% SA, respectively, while adult mortality reached 90.8% at both concentrations. In the population-development bioassay, post-infestation applications strongly reduced adult, egg, and immature abundance and feeding damage. Preventive application also reduced immature abundance and feeding damage, indicating that SA present on foliage can affect subsequent mite development. Under field conditions, preventive applications reduced early natural infestation, with estimated proportions of infested leaves of 0.15 in SA-treated plants and 0.40 in controls. At the second assessment, infestation was high in both treatments, and no significant treatment difference was detected. Repeated SA applications caused no detectable reductions in tomato growth, biomass accumulation, or measured yield parameters under laboratory and field conditions. Conclusion Sodium alginate exhibited direct acaricidal activity and preventive suppression of T. urticae without compromising tomato performance. These findings support further investigation of SA as a complementary foliar treatment for both preventive and post-infestation applications in sustainable mite-management in tomato. © 2026 The Author(s). Pest Management Science published by John Wiley & Sons Ltd on behalf of Society of Chemical Industry.",
+    "species_latin": "Tetranychus urticae",
+    "species_en": "two-spotted spider mite",
+    "species_zh": "二斑叶螨",
+    "takeaway": "海藻酸钠对二斑叶螨有杀卵杀成螨及预防作用，且不影响番茄生长与产量。",
+    "conclusion": "海藻酸钠兼具直接杀螨活性与叶面预防性抑制效果，可降低二斑叶螨种群数量及取食危害，且重复施用未对番茄生长、生物量积累和产量造成可检测的负面影响，有望作为番茄可持续螨害管理的补充叶面处理手段。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43205469",
+    "title": "Protective Effects of β-Caryophyllene against Malathion-Induced Testicular Toxicity in Rats: Involvement of Oxidative Stress, Inflammation, Apoptosis, Endoplasmic Reticulum Stress, Hormonal Alterations, and Changes in Blood-Testis Barrier-Associated Protein Expression",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Reproductive toxicology (Elmsford, N.Y.)",
+    "authors": "Karaarslan T, Arslan Sen T, Bolat M, Alat O, Bolat İ, Dereli E, Senocak EA, Tekin S, Lacin BB, Atasever A, Akarsu SA, Gur C, Cınar B, Sengul E, Halici MB.",
+    "publish_date": "2026-12-17",
+    "added_at": "2026-12-19",
+    "url": "https://europepmc.org/article/MED/43205469",
+    "doi": "10.1016/j.reprotox.2026.109444",
+    "pmid": "43205469",
+    "abstract": "Malathion is an organophosphate pesticide that can impair male reproductive function through oxidative stress, inflammation, apoptosis, endoplasmic reticulum stress, and disruption of the blood-testis barrier. This study investigated the protective effects of β-caryophyllene (BCP) against malathion-induced testicular toxicity in rats. Thirty-five rats were randomly divided into five groups (n = 7): control, BCP 200mg/kg, malathion 200mg/kg, malathion + BCP 100mg/kg, and malathion + BCP 200mg/kg. The experimental protocol was approved by the Local Animal Experiments Ethics Committee of Atatürk University (Decision No: 149, June 24, 2025). Treatments were administered for 28 days. Testicular MDA, GSH, SOD, CAT, and GPx levels and serum FSH, LH, and testosterone concentrations were measured using ELISA. The mRNA expression levels of Bax, Bcl-2, caspase-3, CHOP, ATF4, ATF6, PERK, GRP78, and XBP1 were determined by qPCR. Protein levels of Bax, Bcl-2, caspase-3, TNF-α, IL-1β, NF-κB, ZO-1, claudin, VASA, and occludin were evaluated by western blotting. Testicular histopathology was assessed by hematoxylin and eosin staining, while Keap1 and Nrf2 were examined by immunohistochemistry and HO-1 by immunofluorescence. Additionally, in silico analysis was performed to evaluate molecular interactions with acetylcholinesterase (AChE). Malathion hormonal balance, antioxidant defense, testicular architecture, and blood-testis barrier integrity, while activating inflammatory, apoptotic, and endoplasmic reticulum stress pathways. BCP treatment attenuated these alterations, with the 200mg/kg dose showing greater protective efficacy. These findings indicate that BCP protects against malathion-induced testicular injury through antioxidant, anti-inflammatory, antiapoptotic, and endoplasmic reticulum stress-modulating mechanisms.",
+    "species_latin": "Rattus norvegicus",
+    "species_en": "rat",
+    "species_zh": "大鼠",
+    "takeaway": "β-石竹烯可减轻马拉硫磷所致大鼠睾丸损伤，200mg/kg效果更佳。",
+    "conclusion": "马拉硫磷通过氧化应激、炎症、凋亡、内质网应激及血睾屏障破坏损害大鼠睾丸功能；β-石竹烯可改善激素与抗氧化状态、修复睾丸结构，并抑制上述损伤通路，具有抗氧化、抗炎、抗凋亡及调节内质网应激的保护作用。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43203213",
     "title": "Host-Associated Structuring and Shifting Mitochondrial Lineage Patterns in Cerambyx spp. Populations Revealed by the First Molecular Survey in Portugal",
     "type": "paper",
@@ -103,6 +288,58 @@
     "species_zh": "贝氏不动杆菌",
     "takeaway": "升温放大苯并烯氟菌唑对土壤中胞外抗性基因自然转化的促进作用，且SR-BEN对映体风险最高。",
     "conclusion": "升温主要通过增强受体菌膜通透性、胞内ROS、琥珀酸驱动电子传递与ATP供应，并扩大氧化应激、呼吸和DNA修复的转录响应，从而放大农药驱动的eARG转化；外源质粒磷酸骨架扰动与DNase I降解减缓在两种温度下相近。外消旋体水平测试会掩盖真正携带风险的对映体。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43207877",
+    "title": "Investigating Wolbachia Infection Across <i>Aedes caspius</i>, <i>Culex pipiens</i>, <i>Anopheles sacharovi</i>, and <i>Aedes zammitii</i> in Türkiye",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "Ecology and evolution",
+    "authors": "Bursali F, Touray M.",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-19",
+    "url": "https://europepmc.org/article/MED/43207877",
+    "doi": "10.1002/ece3.74893",
+    "pmid": "43207877",
+    "abstract": "Wolbachia is a maternally inherited endosymbiotic bacterium capable of altering mosquito reproduction and reducing pathogen transmission, making it a promising tool for vector control. However, information on the distribution of natural Wolbachia infections in certain mosquito populations from western Türkiye remains limited. This study investigated the occurrence and phylogenetic relationships of Wolbachia in field-collected populations of Aedes caspius, Ae. zammitii, Anopheles sacharovi, and Culex pipiens from the Aegean region of Türkiye. A total of 350 adult mosquitoes were identified morphologically and screened using PCR assays targeting the 16S rRNA and Wolbachia surface protein (wsp) genes. Overall, 22.3% (78/350) and 10.6% (37/350) of specimens were positive for the 16S rRNA and wsp markers, respectively. Infection prevalence varied among species, with the highest 16S-based prevalence detected in Ae. caspius (41.9%), followed by Cx. pipiens (31.6%), whereas An. sacharovi exhibited low infection rates (4.2%). Ae. zammitii yielded positive amplification only with the 16S marker. Phylogenetic analysis of wsp sequences placed all sequenced isolates within, or closely related to, the Wolbachia Supergroup B clade. These findings demonstrate the presence of natural Wolbachia infections across different mosquito species, although their distribution is uneven in the Aegean region. The detection of Wolbachia in Ae. caspius and An. sacharovi, together with the possible occurrence of infection in Ae. zammitii, expands current knowledge of mosquito-associated Wolbachia in Türkiye and provides baseline data for future studies investigating Wolbachia diversity and its potential application in mosquito-borne disease control.",
+    "species_latin": "Culex pipiens, Anopheles sacharovi, Aedes caspius, Aedes zammitii",
+    "species_en": "Culex pipiens, Anopheles sacharovi, Aedes caspius, Aedes zammitii",
+    "species_zh": "尖音库蚊、萨氏按蚊、里海伊蚊、扎米特伊蚊",
+    "takeaway": "土耳其爱琴海地区四种蚊虫中检出天然沃尔巴克氏体感染，分布不均，以Ae. caspius最高。",
+    "conclusion": "研究证实土耳其爱琴海地区四种蚊虫存在天然沃尔巴克氏体感染，但感染率因物种而异，Ae. caspius最高、An. sacharovi最低；wsp序列系统发育分析显示分离株属于或接近B超群。该结果为当地蚊媒病防控及后续沃尔巴克氏体多样性研究提供了基础数据。",
+    "keywords": [
+      "昆虫性别决定演化机制"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43205007",
+    "title": "Lower aggregate prediction error can mask severe underestimation in machine learning models of acute fish toxicity",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of hazardous materials",
+    "authors": "Lv H, Shi J, Wang S, Wang J.",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-19",
+    "url": "https://europepmc.org/article/MED/43205007",
+    "doi": "10.1016/j.jhazmat.2026.144537",
+    "pmid": "43205007",
+    "abstract": "Lower aggregate prediction error may not mean more reliable aquatic toxicity screening. We evaluated machine learning models using 8902 freshwater fish acute toxicity tests reporting 96-h median lethal concentrations (LC50), covering 1324 molecular structures. On the scaffold test set, nine models had lower structure-balanced root-mean-square error (RMSE) point estimates than a direct fingerprint network, yet showed higher structure-weighted rates of severe underestimation among tests with LC50 ≤ 1 mg/L. In the direct-residual comparison, the rate of at least tenfold LC50 overprediction rose from 29.31% to 41.34%; the paired confidence interval for the RMSE difference included zero. Two organochlorine pesticide groups with unresolved stereochemical or compositional distinctions drove the direct-residual ranking reversal under equal-test versus equal-structure weighting. Excluding these groups eliminated the reversal but not the severe-underestimation difference. For the FP pair, the combination of lower RMSE and greater severe underestimation was not consistently reproduced across repeated scaffold partitions or in the independent-reference dataset of 78 previously unused literature sources. Threshold adjustment increased sensitivity and false positives without correcting LC50 errors. Model selection for aquatic hazard screening should therefore consider chemical identity, experimental data coverage, directional errors and screening outcomes alongside aggregate prediction error.",
+    "species_latin": "",
+    "species_en": "freshwater fish",
+    "species_zh": "淡水鱼",
+    "takeaway": "8902项鱼类急性毒性试验显示，机器学习模型总体RMSE更低，却更易严重低估LC50≤1 mg/L的毒性。",
+    "conclusion": "总体预测误差低并不代表筛查更可靠；模型选择应兼顾化学结构覆盖、方向性误差与筛查后果，而非只看RMSE。",
     "keywords": [
       "新型杀虫剂"
     ],
@@ -4652,6 +4889,32 @@
       "代谢抗性",
       "新型杀虫剂"
     ]
+  },
+  {
+    "id": "pmid-43208384",
+    "title": "Larvicidal Activity of a Free or Nanoencapsulated 5‑Deoxyclitoriacetal Isolated from an Amazonian Tree against Laboratory and Wild Aedes aegypti",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "ACS omega",
+    "authors": "Cristo VDC, Bertonceli MAA, Zocateli PI, Vieira IJC, Filho RB, Nogueira TSR, Cunha BM, Fernandez JH, Lemos FJA, Amâncio Oliveira AE, Seabra SH, Fernandes KVS.",
+    "publish_date": "2026-11-28",
+    "added_at": "2026-12-19",
+    "url": "https://europepmc.org/article/MED/43208384",
+    "doi": "10.1021/acsomega.6c07269",
+    "pmid": "43208384",
+    "abstract": "The widespread emergence of insecticide resistance in Aedes aegypti populations has intensified the search for novel vector control agents derived from natural sources. In this study, bioassay-guided fractionation of Clitoria fairchildiana seed compounds led to the isolation and identification of the rotenoid 5-deoxyclitoriacetal (5Dx), whose larvicidal activity against Ae. aegypti is reported here for the first time. Structural elucidation was achieved using spectroscopic analyses. The larvicidal potential of 5Dx was evaluated against both the Rockefeller strain and a field-collected wild population of Ae. aegypti. Free 5Dx exhibited LC50 values of 28 μg/mL and 66 μg/mL against Rockefeller and wild larvae, respectively, indicating maintained efficacy despite the reduced susceptibility of the field population (resistance ratio = 2.35). As an attempt to improve its physicochemical properties, 5Dx was nanoencapsulated in β-cyclodextrin (β-CD). The resulting inclusion complex was characterized by dynamic light scattering, zeta potential measurements, scanning electron microscopy, and NMR, revealing the formation of stable nanoparticles with a mean hydrodynamic diameter of 110 nm. Molecular docking, molecular dynamics, and metadynamics simulations demonstrated that the inclusion of 5Dx within the hydrophobic cavity of β-CD is energetically favorable. Nanoencapsulation enhanced the larvicidal activity of the compound, yielding LC50 values of 26 μg/mL and 52 μg/mL against Rockefeller and wild strains, respectively, while improving aqueous dispersibility and colloidal stability. These findings indicate 5-Dx as a promising natural larvicide and provide evidence that its β-cyclodextrin nanoformulation ameliorates its overall efficiency against Ae. aegypti.",
+    "species_latin": "Aedes aegypti",
+    "species_en": "yellow fever mosquito",
+    "species_zh": "埃及伊蚊",
+    "takeaway": "从亚马逊树种子分离的5-脱氧蝶豆缩醛经β-环糊精纳米包封后，对实验室及野生埃及伊蚊幼虫杀灭活性增强。",
+    "conclusion": "5-脱氧蝶豆缩醛首次被报道具有杀埃及伊蚊幼虫活性，对野生抗性种群仍有效；β-环糊精包合形成约110 nm稳定纳米粒，改善水分散性与胶体稳定性并提升杀幼虫效力，提示其为有前景的天然杀幼虫剂。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
   },
   {
     "id": "manual-20261215-gpcr-sulfoxaflor",
@@ -37307,6 +37570,36 @@
       "稻纵卷叶螟功能基因组学"
     ],
     "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20251218-5c8b5ceb6a",
+    "title": "Multimodal out-of-distribution individual uncertainty quantification enhances binding affinity prediction for polypharmacology",
+    "type": "news",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Nature",
+    "authors": "",
+    "publish_date": "2025-12-18",
+    "added_at": "2026-12-19",
+    "url": "https://doi.org/10.1038/s42256-025-01151-2",
+    "doi": "10.1038/s42256-025-01151-2",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "提出多模态分布外个体不确定性量化方法，用于提升多药理学结合亲和力预测。",
+    "conclusion": "标题提示该研究关注多药理学场景下的结合亲和力预测，拟通过多模态的分布外个体不确定性量化来增强预测可靠性；因摘要缺失，具体机制与验证结果无法确定。",
+    "keywords": [
+      "蛋白互作预测",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "doi",
+    "journal": "Nature Machine Intelligence",
     "llm_enhanced": true
   },
   {
