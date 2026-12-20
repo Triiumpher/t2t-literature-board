@@ -1,5 +1,31 @@
 [
   {
+    "id": "pmid-43212678",
+    "title": "The Pathological YWHAG/14-3-3γ-R57H Mutation: Disrupted Client Binding and Its Rescue by Molecular Glues",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Biochemistry",
+    "authors": "Vandenboorn-Bönner EMF, Pennings MAM, Kuijpers P, Verhoeven RHHC, Miley GP, Arkin MR, Ottmann C, Brunsveld L.",
+    "publish_date": "2026-12-19",
+    "added_at": "2026-12-20",
+    "url": "https://europepmc.org/article/MED/43212678",
+    "doi": "10.1021/acs.biochem.6c00692",
+    "pmid": "43212678",
+    "abstract": "Heterozygous missense mutations in the YWHAG gene, which encodes the 14-3-3γ protein, are associated with developmental and epileptic encephalopathy (DEE), a family of severe neurodevelopmental disorders. 14-3-3 proteins rely on a conserved binding architecture to engage a broad client network. Mutations affecting this interface can therefore have wide-ranging effects that are poorly understood. Delineation of the molecular consequences of these pathogenic 14-3-3 variants is crucial for unraveling disease mechanisms and exploring therapeutic potential. Structural and in vitro biochemical characterization of the DEE-relevant 14-3-3γ-R57H variant revealed the loss of an essential binding interaction within the 14-3-3 amino acid triad that is critical for phosphorylation-dependent client recognition. The resulting reduction in 14-3-3 client affinity was observed across all evaluated client binding motifs, with phosphorylated 14-3-3 clients that interact directly with the affected binding site showing the greatest reduction. Molecular glues that act independently of this mutational site can restore the affinity gap induced by this pathogenic mutation, providing a proof of concept for small-molecule protein-protein interaction stabilization as a potential therapeutic strategy in 14-3-3-related DEE.",
+    "species_latin": "Heterozygous missense",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "14-3-3γ-R57H突变破坏磷酸化客户蛋白结合，分子胶可恢复亲和力。",
+    "conclusion": "该突变破坏14-3-3γ识别磷酸化客户蛋白的关键氨基酸三联体相互作用，导致对所有测试结合基序的亲和力下降，直接接触该位点的客户蛋白受损最重；不依赖该位点的分子胶能弥补亲和力缺口，为14-3-3相关发育性癫痫性脑病提供小分子蛋白互作稳定化治疗思路。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261218-ae23ca4109",
     "title": "GENERAL HEALTH CARE NEWS—9th Cir.: Challenge to EPA’s refusal to regulate pesticide-treated seeds dismissed for lack of jurisdiction",
     "type": "news",
@@ -51,7 +77,7 @@
     "keywords": [
       "T2T 端粒到端粒基因组"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;OpenAlex;PubMed",
     "llm_enhanced": true
   },
   {
@@ -103,7 +129,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -188,6 +214,32 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "doi-10.3390/jgbg1030023",
+    "title": "From Reference Genomes to the Pangenome: Evolution of Sugar Beet Genomic Resources and a Roadmap to Graph-Based Genotyping for Breeding",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Journal of Genome Biotechnology and Genetics",
+    "authors": "Zijian Zhang, Ru Xu, Yejiao Yang, Yongxiang Liu, Yue Chang, Mengyuan Sun",
+    "publish_date": "2026-12-17",
+    "added_at": "2026-12-20",
+    "url": "https://doi.org/10.3390/jgbg1030023",
+    "doi": "10.3390/jgbg1030023",
+    "pmid": "",
+    "abstract": "Sugar beet (Beta vulgaris ssp. vulgaris) is the second most important sugar crop, yet it was domesticated recently, and its genetic base is narrow. Over the past decade, sugar beet genomic resources have expanded from a single reference genome to multi-genotype, fully phased, haplotype-resolved assemblies and genus-wide population data, but these have not been converted into breeding tools. We review the RefBeet, EL10, IMA1, RefBeet-3.0 and FC309 assemblies and resequencing data from 656 datasets (631 non-redundant accessions), and summarize the genes and loci underlying domestication, disease resistance, stress tolerance and sugar yield. Assessed at three levels (gene content, sequence-graph structure and population-scale graph genotyping), sugar beet already has the data foundation for a graph pangenome, yet no unified graph coordinate system, no validated structural variation (SV)/presence–absence variation (PAV) catalog and no graph genotyping pipeline validated in beet populations have been reported. Four breeding routes (wild-species introgression, parent selection, pangenome-enhanced genomic selection and rapid cloning of resistance alleles) all lack direct validation in beet breeding populations. Priority directions are telomere-to-telomere (T2T) assembly, phasing of core germplasm, a unified graph coordinate system, functional dissection of variation deserts, integrated nuclear–organellar pangenomes and integration into breeding pipelines.",
+    "species_latin": "Beta vulgaris",
+    "species_en": "Sugar beet",
+    "species_zh": "甜菜",
+    "takeaway": "综述甜菜基因组资源从单一参考基因组到泛基因组的演进，指出其已具备构建图泛基因组的数据基础但缺乏统一坐标与验证流程。",
+    "conclusion": "甜菜已积累多基因型单倍型解析组装与656套重测序数据，具备构建图泛基因组的基础，但尚缺统一图坐标系统、结构变异/存在缺失变异目录及群体验证的图基因分型流程，四条育种路径也未经直接验证；未来应推进T2T组装、核心种质定相、统一图坐标、变异荒漠功能解析及核质整合泛基因组并嵌入育种流程。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "OpenAlex",
     "llm_enhanced": true
   },
   {
