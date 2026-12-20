@@ -36694,6 +36694,35 @@
     "llm_enhanced": true
   },
   {
+    "id": "news-20260423-230d200d00",
+    "title": "Opposition Grows to Farm Bill Provision That Postpones Overdue Pesticide Safety Reviews Until 2031",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Center for Biological Diversity",
+    "authors": "",
+    "publish_date": "2026-04-23",
+    "added_at": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeW1XOXZkdW5KbUwwdU8zQnpyM0xQb3hRSHpTa0syT3ZPY2pyZXNKQlNFbXBBUXkzSEZTcThsQUZyS2FzRUlBb3dWOE5SaElIamNGNm8wV0VfeV9wQi1Jb3E3cGlleXJtWEpjMFMyVXRUSkNkRENHdTN4TE1IVlVYckhfZ28wVXI4aW42NXNkeEhXazlsNEZlOFJxZHNBRkNEazdJX2hVT3diNnJmSnhlbkNYaG9iRjRoN1Z5TkxHdlFGYmFvTDFVMmd1Ql85VW1mQlBjWlFxRVVzM0owTzZWMUJkdG5rNDhxb0haUURDSTdlVnY5YlNn?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "美国农业法案拟将逾期农药安全审查推迟至2031年，引发反对。",
+    "conclusion": "标题显示，农业法案中一项将逾期农药安全审查推迟到2031年的条款正遭到反对，反映农药安全监管进度与立法安排之间的争议。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20260421-e584a21375",
     "title": "Epigenetic fingerprints link early-onset colon and rectal cancer to pesticide exposure",
     "type": "news",
