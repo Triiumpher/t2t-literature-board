@@ -26,6 +26,58 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43216339",
+    "title": "ND523 as a therapeutic modulator of the KEAP1-NRF2 Protein-Protein interaction for neuroinflammatory diseases",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Redox biology",
+    "authors": "Del Sastre E, Viqueira L, Fernández-Mendívil C, García-Yagüe AJ, Cortés-Montero E, Gómez-Mediavilla Á, Santamaría S, Cueto-Díaz EJ, Meese T, Figuerola-Asencio L, Núñez-Villanueva D, Fonseca A, Franco-González JF, Michalska P, Lagartera L, Cuadrado A, León R, Mancuso R, Rodríguez-Franco MI, López MG.",
+    "publish_date": "2026-12-18",
+    "added_at": "2026-12-21",
+    "url": "https://europepmc.org/article/MED/43216339",
+    "doi": "10.1016/j.redox.2026.104531",
+    "pmid": "43216339",
+    "abstract": "Neuroinflammation and oxidative stress are major contributors to many neurological non-communicable diseases. Nuclear factor erythroid 2-related factor 2 (NRF2) is a transcription factor that regulates cellular redox homeostasis and inflammatory responses. NRF2 inducers in clinic are electrophilic compounds, making them highly reactive molecules that can provoke off-target effects. To overcome this limitation, we investigated ND523, a non-electrophilic small molecule designed to disrupt the NRF2-Kelch-like ECH-associated protein 1 (KEAP1) interaction. Using molecular docking, molecular dynamics simulations, and surface plasmon resonance, ND523 binds the KEAP1 Kelch domain and activates NRF2 in a KEAP1 dependent manner, consistent with inhibition of the KEAP1-NRF2 interaction. Mechanistic studies in NRF2- and KEAP1-deficient cell lines validated that ND523 activates NRF2 through KEAP1 inhibition. ND523 suppressed inflammatory responses in both mouse IMG microglial cells and human induced pluripotent stem cells (hiPSC)-derived microglia using transcriptomic analysis. ND523 produces measurable systemic exposure after intraperitoneal administration and is detected in brain tissue after intravenous administration. In vivo, it ameliorates lipopolysaccharide (LPS)-induced neuroinflammation, attenuates LPS-induced weight loss, improves locomotor performance and cognitive deficits, while reducing brain cytokine expression and microgliosis at 4 and 24 h post LPS-injection. Collectively, these results demonstrate that ND523 is a non-electrophilic inhibitor of the KEAP1-NRF2 protein-protein interaction with potential therapeutic application in neuroinflammatory-related diseases.",
+    "species_latin": "Mus musculus",
+    "species_en": "mouse",
+    "species_zh": "小鼠",
+    "takeaway": "非亲电小分子ND523靶向KEAP1-NRF2蛋白互作激活NRF2，减轻小鼠神经炎症与认知损伤。",
+    "conclusion": "ND523通过结合KEAP1 Kelch结构域阻断KEAP1-NRF2互作，以KEAP1依赖方式激活NRF2，抑制小胶质细胞炎症反应；体内可入脑并改善LPS诱导的神经炎症、体重下降、运动与认知障碍及小胶质细胞增生，提示其作为非亲电性KEAP1-NRF2抑制剂治疗神经炎症疾病的潜力。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "doi-10.3390/biology15242405",
+    "title": "GARPepPI: A Dual-Branch Multimodal Collaborative Learning Architecture for Peptide–Protein Interaction Prediction",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Biology",
+    "authors": "Guangjun Zai, Junhao Wen, Xiaoyu Xing, Min Li, Meng Wang",
+    "publish_date": "2026-12-18",
+    "added_at": "2026-12-21",
+    "url": "https://doi.org/10.3390/biology15242405",
+    "doi": "10.3390/biology15242405",
+    "pmid": "",
+    "abstract": "Accurately predicting peptide–protein interactions is central to structure-based drug design, yet many existing methods overlook peptide structural information or use fixed fusion strategies. We introduce GARPepPI, a dual-branch multimodal framework that incorporates both partners’ structures and supports adaptive fusion. A shared sequence–structure architecture encodes both partners to incorporate their structural features, while residual gated progressive fusion balances sequence and structure within each molecule and adaptively combines the two partners’ representations. On Propedia-PPB, GARPepPI achieves the highest AUC (0.938) under interaction-level five-fold cross-validation. The double-disjoint AUC is 0.7437, with no statistically significant advantage over TPepPro. Joint training improves on direct cross-dataset transfer for represented sources. Controlled ablations support the contributions of peptide contact topology and adaptive fusion. Residue attribution characterizes prediction sensitivity and its relationship to feature aggregation. These findings motivate further evaluation of GARPepPI for prioritizing peptide candidates in target-specific binding assays.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "GARPepPI双分支多模态框架融合肽与蛋白序列及结构，在Propedia-PPB上AUC达0.938。",
+    "conclusion": "该框架通过共享序列-结构编码与残差门控渐进融合，自适应整合双方分子内及分子间表征；消融实验支持肽接触拓扑与自适应融合的贡献，但双不重叠评估中相对TPepPro无显著优势，仍需在靶点特异性结合实验中验证。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "OpenAlex",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261218-ae23ca4109",
     "title": "GENERAL HEALTH CARE NEWS—9th Cir.: Challenge to EPA’s refusal to regulate pesticide-treated seeds dismissed for lack of jurisdiction",
     "type": "news",
@@ -344,6 +396,32 @@
       "新型杀虫剂"
     ],
     "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43214210",
+    "title": "Insecticide-Treated Nets Utilization Disparities and Associated Factors Among Children Under Five Years in Sub-Saharan Africa: A Spatial and Multilevel Analysis",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Environmental health insights",
+    "authors": "Chekole Adane K, Demoze L, Yitageasu G, Melaku C, Bezie AE, Liyew B, Abate BJ.",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-21",
+    "url": "https://europepmc.org/article/MED/43214210",
+    "doi": "10.1177/11786302261517685",
+    "pmid": "43214210",
+    "abstract": "INTRODUCTION: Malaria is a significant public health problem in low- and middle-income countries, particularly in sub-Saharan Africa (SSA). Insecticide-treated bed nets (ITNs) are a core intervention for reducing malaria transmission and associated deaths. However, ITN use among children under 5 in SSA remains below the WHO target and varies significantly. This study assessed spatial disparities and factors associated with ITN use among under-five children in SSA. METHOD: We used a community-based cross-sectional design with a weighted sample of 119,547 under-five children. We used spatial analysis to assess spatial clustering and hotspot areas of ITN use. To identify factors associated with ITN use, we used mixed-effects logistic regression. RESULTS: ITN utilization in SSA was 52% (95% CI: 44-61), with marked regional variation. Hotspots of low utilization included Mauritania, Senegal, Gabon, Angola, and Nigeria. Media exposure (AOR=1.16, 95% CI: 1.12-1.20), visiting healthcare facilities in the last 12 months (AOR=1.20, 95% CI: 1.16-1.24), and low community distance barriers to healthcare facilities (AOR=1.19, 95% CI: 1.12-1.26) were associated with higher ITN utilization among under-five children. In contrast, unmarried (AOR=0.69, 95% CI: 0.66-0.73) and widowed/divorced (AOR=0.67, 95% CI: 0.64-0.71) marital status, no ANC visit (AOR=0.76, 95% CI: 0.72-0.79), households with five or more members (AOR=0.70, 95% CI: 0.67-0.72), low community-level education (AOR=0.75, 95% CI: 0.70-0.81), and low-wealth community (AOR=0.68, 95% CI: 0.63-0.73) were associated with lower ITN use. CONCLUSION: ITN utilization remained below the WHO-recommended 80% target, with substantial geographic disparities. Targeted, geographically tailored interventions such as promoting education and awareness of the benefits of ITN use to prevent malaria transmission, subsidizing or providing ITNs at no cost for those who cannot afford them, and prioritizing resource allocation to identified hotspot areas are needed to close the utilization gap and reduce the burden of malaria.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "撒哈拉以南非洲五岁以下儿童驱虫蚊帐使用率仅52%，存在明显地理差异，媒体接触、就医和社区条件与使用率相关。",
+    "conclusion": "该地区五岁以下儿童驱虫蚊帐使用率远低于世卫组织80%目标，且毛里塔尼亚、塞内加尔、加蓬、安哥拉和尼日利亚等地为低使用率热点。媒体接触、近期就医、社区就医距离近与较高使用率相关；未婚或丧偶离异、未做产前检查、大家庭、社区教育和财富水平低则与较低使用率相关。需针对热点地区开展因地制宜的干预。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
