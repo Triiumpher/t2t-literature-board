@@ -1,5 +1,251 @@
 [
   {
+    "id": "news-20261222-ffb474a8bd",
+    "title": "Pitch contests help Davis-based Yeast Bay Bio brew up a biopesticide startup",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "The Business Journals",
+    "authors": "",
+    "publish_date": "2026-12-22",
+    "added_at": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUNhOTltZlFFMWRQMllSR1ViZmdRVG1iblU1ZjBRbEU0TXhDdWNfbEEtNVE1SEFrbW5hOVJ4b0FOV1F6UjZmUGpyYUFHWUFvMEVzM01JV3JmMnY1Ym5lejZOdU9uc01zeTZkaUtqYVZIMWNmaG1weUp6Y21CQTNZdkJOMEZFemUwbzZhWDIyU0FRQQ?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "Yeast Bay Bio借推介竞赛推动生物农药创业项目落地。",
+    "conclusion": "标题显示，Yeast Bay Bio依托推介竞赛获得支持，推进生物农药创业项目；因无摘要，具体技术路线与效果尚不明确。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261221-e8e1d0ff36",
+    "title": "China Accounts for Nearly 80% of Argentina's New Pesticide Active Ingredient Registrations",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "AgroLatam",
+    "authors": "",
+    "publish_date": "2026-12-21",
+    "added_at": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXhPRWZ5WTRVSmNzRWwtYkc0MjJsYmN3WDYtRHRiUjZiNGtmWWhydS1CM29adjhUMFB4VHZkUS1rdENjNEVtNDFFYUU3QVlNU01adWJsaEt4dDFBQXdjRzhJYUVnWnRkTWVsRTVWcjNDZzE4aTB4SnVnaVZRTjFxWjBhUmRXUFZES1JKN2JpYTRSTTVwSmxCeVp2QzNvTGVERE1wNUhzN1RsVEZxUFV0ZkM2MzN5VHpxRC1DWXNyYy1Gdw?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "阿根廷新登记农药有效成分中，中国来源占比近八成。",
+    "conclusion": "标题显示，阿根廷新登记的农药有效成分中，中国来源占比接近80%，反映中国在阿根廷农药有效成分供应中的主导地位。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261221-8cd820d290",
+    "title": "New Zealand Approves First Pesticide Under NZ-Australia Pilot",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Global Agriculture",
+    "authors": "",
+    "publish_date": "2026-12-21",
+    "added_at": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZzFKcmU2ZmFkQ1g2S0RYdXI4ZVJOdXFlSUY3SzR3dTQ5UlZmTTZ5SDhZWGlQVnpJd2RXcmxDcHFyVV9ZN2xiZ1ZtUjF4MkdvRzFQUTFweDNHeU9ZMjF0X0Z4WG9iQ1FrVVk2ejhwdkhFSklzc3BUeERSN3dwUWl3TWhILXNFdFlKVkVEVlRYWW1KU0ZMQk1yVnZWRHYwRU9haFVwSTQ4UkFlQnFUS0NaX3l3Zw?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "新西兰依据新澳联合试点机制批准首款农药，标志两国监管协作落地。",
+    "conclusion": "新西兰在澳新联合试点框架下批准了首款农药，表明两国农药监管互认或协同评估机制进入实际应用阶段，但具体农药种类、作用对象及审批依据未在标题中说明。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261221-38689cef01",
+    "title": "Pesticide Resistance Kicks Off Webinar Series from PCT and UPMTC",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "PCT magazine.",
+    "authors": "",
+    "publish_date": "2026-12-21",
+    "added_at": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHpCaUE1ZnJQQVpfLUJPQnJlMXpNUEVmejN1ZjZzVGVTa0RkOEVDaTFxNjN0Rkw5TEI5REFtMEs2VWEydHh3Vi1lWnk0SjdyWVJ5QmRrRTBwamIxdVVCVGM1MlZTcFRRR24yWDliWkhueVdKYzBQeHVGSFRpWXhpLUZFRk4?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "PCT与UPMTC将推出网络研讨会系列，首期聚焦农药抗性。",
+    "conclusion": "该标题仅表明PCT与UPMTC联合启动网络研讨会系列，首场主题为农药抗性；未提供具体研究物种、机制或数据，故无法得出科学结论。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43222439",
+    "title": "Structure-Guided Optimization of Protein-Protein Interaction Modulators for Functional Recovery in Fragile X Syndrome",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Journal of medicinal chemistry",
+    "authors": "Miró-Rodríguez C, Aguado L, Blanco-Hernán P, Pérez-Suárez S, Fernández-Ramos L, Ulzurrun E, Campillo NE, Sánchez-Barrena MJ, Mansilla A.",
+    "publish_date": "2026-12-21",
+    "added_at": "2026-12-22",
+    "url": "https://europepmc.org/article/MED/43222439",
+    "doi": "10.1021/acs.jmedchem.6c02981",
+    "pmid": "43222439",
+    "abstract": "Fragile X syndrome (FXS), a major inherited cause of intellectual disability and autism, lacks effective disease-modifying treatments. Synaptic dysfunction is central to FXS pathophysiology, making restoration of synaptic homeostasis an attractive therapeutic strategy. The NCS-1/Ric-8A protein-protein interaction (PPI), which regulates synapse number and neurotransmitter release, provides a pharmacologically tractable target. Here, structural and mechanistic insights guided the design of a series of sulfonamide-based PPI modulators. Molecular docking, binding and cellular PPI assays identified C36-2-7 as a drug-like modulator with effective NCS-1/Ric-8A inhibition. Crystallography and molecular dynamics revealed structural determinants underlying its functional activity. C36-2-7 normalized presynaptic active-zone number in a Drosophila FXS model and showed efficient brain penetration in mice, where it ameliorated hyperactivity and impaired social interaction in the FXS model. Together with the absence of genotoxicity, these findings highlight the favorable preclinical profile of C36-2-7 and reinforce NCS-1/Ric-8A modulation as a therapeutic strategy for FXS.",
+    "species_latin": "Drosophila melanogaster; Mus musculus",
+    "species_en": "fruit fly; mouse",
+    "species_zh": "黑腹果蝇；小鼠",
+    "takeaway": "基于结构设计磺酰胺类NCS-1/Ric-8A抑制剂C36-2-7，在果蝇和小鼠FXS模型中恢复突触功能并改善行为。",
+    "conclusion": "结构指导优化的C36-2-7可有效抑制NCS-1/Ric-8A蛋白互作，恢复果蝇突触前活性区数量，并在小鼠中改善多动与社交障碍，且无遗传毒性，支持该互作调控作为脆性X综合征的潜在治疗策略。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43222349",
+    "title": "Computational characterization of WASP WH1 domain missense mutations reveals potential disruptors of the WASP-WIP interaction",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "PloS one",
+    "authors": "Makhloufi F, Hachlaf O, Essaadi H, Abidou A, Chourir A, Lafi Z, Elgharbaoui B, Eljaoudi R, Hakmi M, El Hafidi N.",
+    "publish_date": "2026-12-21",
+    "added_at": "2026-12-22",
+    "url": "https://europepmc.org/article/MED/43222349",
+    "doi": "10.1371/journal.pone.0362673",
+    "pmid": "43222349",
+    "abstract": "BACKGROUND: Wiskott-Aldrich syndrome (WAS) is a rare inborn error of immunity (IEI) caused by pathogenic variants in the WAS gene. Many of these variants cluster within the N-terminal WH1 domain of WASP, a critical region for interaction with WASP-interacting protein (WIP). WIP stabilizes WASP and preserves its cellular function, and disruption of this protein-protein interaction may contribute directly to disease pathogenesis. In the present study, we used an integrated computational workflow to investigate the effect of WH1-domain missense variants on the WASP-WIP interaction. METHODS: Missense variants were identified from ClinVar and published reports and selected according to pathogenic classification, recurrence, and available clinical or functional evidence. Their functional and pathogenic effects were evaluated using multiple prediction tools, while structural impacts and evolutionary conservation were assessed with Project HOPE and ConSurf. Structural models of the WASP WH1 and WIP C-terminal domains were generated, refined, and validated before protein-protein docking. Based on the integrated screening results, five variants were selected for molecular dynamics (MD) simulation, followed by MM-PBSA binding free energy calculations. RESULTS: 28 WH1 domain missense mutations were selected, many of which were consistently predicted to be deleterious or disease-associated. ConSurf showed that 25 of the 28 variants occurred at highly conserved residues, with scores ranging from 7 to 9, supporting their functional or structural relevance. Compared to the wild-type complex, PRODIGY predicted less favorable binding affinities for C43Y, L46P, C73Y, and Y107C, while A56V showed a slightly more favorable value. MD simulations and MM-PBSA energy calculations revealed distinct structural and energetic profiles among the simulated complexes. C43Y showed the largest deviations in RMSD, SASA, and Rg and the lowest hydrogen bond count among the simulated complexes. L46P, C73Y, and Y107C presented distinct conformational profiles, whereas A56V remained close to the wild-type profile. CONCLUSION: Our findings provide mechanistic insight into how WH1 domain mutations may affect the WASP-WIP interaction, support prioritization of variants for functional validation, and highlight this interface as a potential target for therapeutic strategies.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "计算分析28个WASP WH1错义突变，发现C43Y等可能破坏WASP-WIP结合",
+    "conclusion": "多数WH1错义突变位于高度保守残基，预测有害；C43Y、L46P、C73Y和Y107C降低WASP-WIP结合亲和力，其中C43Y结构扰动最大，A56V接近野生型，提示这些突变可能通过破坏WASP-WIP互作致病。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43196547",
+    "title": "Hub-dominated and heavy-tailed organization of protein interaction networks support context-sensitivity of membraneless-organelles",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "The Journal of chemical physics",
+    "authors": "Manjunatha KKH, Aquistapace F, Fuxreiter M.",
+    "publish_date": "2026-12-21",
+    "added_at": "2026-12-22",
+    "url": "https://europepmc.org/article/MED/43196547",
+    "doi": "10.1063/5.0354812",
+    "pmid": "43196547",
+    "abstract": "Membraneless organelles (MLOs) and protein-protein interaction (PPI) networks represent complementary aspects of cellular organization. The relationships between these two representations, however, are yet to be understood. Here, we aimed to provide insights into MLO network organization based on experimental PPI data. We found that MLO interaction networks only partially overlap with communities of the human interactome and MLO interaction hubs do not correspond to proteins annotated as scaffolds of biomolecular condensates. MLOs are heterogeneous, hub-dominated networks, which are composed of ∼8-10 interaction network communities. The analysis of node degree distributions shows that MLO interaction networks are hierarchical, heavy-tailed and can be described by power-law only within the ∼10-30 degree range. Linking these nano-clusters with the physical process of protein condensation, the heterogeneous and scale-free degree distributions suggest that the system is close to the critical point of phase transition. Thus, small perturbations by external factors, for example, changes in the cellular environment, can induce phase separation. Smaller nanoclusters, which do not follow the power-law, are probably distant from the critical point, and phase separation would require substantial restructuring of their interaction networks. Above the power-law regime, the MLOs may have passed criticality, and the environmental factors contribute to stabilizing the new state. We also find that networks of co-condensating nuclear proteins also follow similar organizational principles. Our results highlight the collective and context-dependent nature of MLO interactions, which is challenging to capture by binary interaction data. The hierarchical organization enables the MLO networks to dynamically respond and exchange components according to the cellular signals.",
+    "species_latin": "Homo sapiens",
+    "species_en": "human",
+    "species_zh": "人",
+    "takeaway": "基于实验PPI数据发现无膜细胞器互作网络呈枢纽主导、重尾层级结构，提示其接近相变临界点并具环境敏感性。",
+    "conclusion": "无膜细胞器互作网络仅部分重叠于人类互作组社区，枢纽蛋白不等同于已知支架蛋白；其度分布呈层级重尾、仅在约10-30度区间符合幂律，提示系统接近相变临界点，外部环境小扰动即可诱发相分离，而较小纳米簇需大幅重构网络。共凝聚核蛋白网络亦遵循类似组织原则，凸显MLO互作的集体性与情境依赖性。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43219263",
+    "title": "Biochemical Characterization and Catalytic Mechanism of a Novel Cyhalofop-Butyl Esterase from Bacillus altitudinis CJ-1",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of agricultural and food chemistry",
+    "authors": "Fan J, Zhang Y, Huang X, Liu X, Pan X, Cao X, Liu Y, Gong W, Tan H.",
+    "publish_date": "2026-12-21",
+    "added_at": "2026-12-22",
+    "url": "https://europepmc.org/article/MED/43219263",
+    "doi": "10.1021/acs.jafc.6c14065",
+    "pmid": "43219263",
+    "abstract": "Cyhalofop-butyl (CyB), a widely used selective herbicide, threatens nontarget aquatic species, necessitating efficient bioremediation. Here, a novel CyB-degrading strain, Bacillus altitudinis CJ-1, was isolated, which removed 77.68% of 50 mg/L CyB within 5 days. UPLC-HRMS and authentic standard validation confirmed ester-bond hydrolysis to cyhalofop acid (CyA) as the primary metabolite. Genomic annotation and qRT-PCR identified the carboxylesterase gene yvaK as the key driver. Molecular docking and MD simulations indicated Lys121 (K121) as critical for CyB recognition and orientation. Recombinant YvaK was active under various conditions and tolerated multiple metal ions, and its K121A mutant increased CyB degradation and catalytic efficiency by 1.44-fold and 2.15-fold, respectively, over the wild-type. Toxicity predictions revealed that CyA exhibits significantly lower aquatic toxicity than CyB. Furthermore, strain CJ-1 efficiently degraded CyB in natural paddy water. This research provides a promising biological resource for enzyme-mediated CyB degradation and a potential strategy for in situ pesticide residue mitigation.",
+    "species_latin": "Bacillus altitudinis",
+    "species_en": "Bacillus altitudinis",
+    "species_zh": "高地芽孢杆菌",
+    "takeaway": "从高地芽孢杆菌CJ-1中鉴定出新型羧酸酯酶YvaK，可高效水解氰氟草酯，K121A突变进一步提升降解效率。",
+    "conclusion": "菌株CJ-1通过羧酸酯酶YvaK水解氰氟草酯的酯键生成氰氟草酸，Lys121是底物识别与定向的关键位点，其丙氨酸突变使降解与催化效率分别提高1.44倍和2.15倍；产物水生毒性显著降低，且该菌可在天然稻田水中降解氰氟草酯，为农药残留原位生物修复提供资源与策略。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43218645",
+    "title": "Remote homology places bacterial and fern insecticidal proteins in a widespread superfamily",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "EMBO reports",
+    "authors": "Endo H, Kazama H.",
+    "publish_date": "2026-12-20",
+    "added_at": "2026-12-22",
+    "url": "https://europepmc.org/article/MED/43218645",
+    "doi": "10.1038/s44319-026-01046-2",
+    "pmid": "43218645",
+    "abstract": "Structural similarity alone cannot distinguish common ancestry from convergent evolution when proteins share very low sequence identity. Cry proteins from Bacillus thuringiensis, bacterial Prb proteins, and fern IPD113 proteins are insecticidal proteins that share only ~10% amino acid sequence identity and have previously been classified into distinct protein families. Here, we present evidence supporting their divergence from a common ancestor. Proteins containing Cry-like domain I-II cores are distributed far more broadly across bacteria, eukaryotes, and archaea than previously recognized. Phylogenetic analyses resolve five clades (i.e., Cry, IPD113, Prb, 2D/3D-mixed, and Photobacterium), while domain-level phylogenies reveal incongruent relationships consistent with domain II swapping among clades, with no evidence for exchange involving Prb. Conserved amino acid motifs at corresponding positions and shared secondary structure organization further support common ancestry. Phylogenetic and structural analyses also suggest horizontal transfer of IPD113 genes from bacteria to ferns, potentially via fungal symbionts, as well as recurrent horizontal gene transfer across distantly related lineages. Expanded searches identify diverse putative Cry proteins, including homologs in Pseudomonadota and amoebozoans, with sequence diversity comparable to that of previously identified Cry proteins. Our results place Cry, Prb, and IPD113 within a widespread protein superfamily shaped by horizontal gene transfer and domain diversification.",
+    "species_latin": "Bacillus thuringiensis",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "低序列相似性的细菌Cry、Prb与蕨类IPD113杀虫蛋白实为同源超家族，源于共同祖先并经历水平基因转移。",
+    "conclusion": "Cry样结构域蛋白广泛分布于细菌、真核生物和古菌，系统发育与结构证据支持Cry、IPD113、Prb等源自共同祖先，结构域II交换塑造了多样性；IPD113可能由细菌经真菌共生体水平转移至蕨类，且远缘谱系间存在反复水平基因转移。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43212678",
     "title": "The Pathological YWHAG/14-3-3γ-R57H Mutation: Disrupted Client Binding and Its Rescue by Molecular Glues",
     "type": "paper",
@@ -48,7 +294,7 @@
     "keywords": [
       "蛋白互作预测"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -399,6 +645,32 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43216575",
+    "title": "Core-shell C18 and phenyl-bonded silica packings: synthesis, performance comparison and determination of furanocoumarins in Angelica dahurica",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of chromatography. A",
+    "authors": "Zhang M, Xiao T, Liang J, Hu Y, Jiang L, Ma S, Ou J.",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-22",
+    "url": "https://europepmc.org/article/MED/43216575",
+    "doi": "10.1016/j.chroma.2026.467724",
+    "pmid": "43216575",
+    "abstract": "To overcome low mass transfer efficiency of conventional fully porous packings and the absence of systematic comparison of core-shell C18 and phenyl phases on identical substrates, radially mesoporous SiO 2 @SiO 2 microspheres were synthesized by an oil-water biphasic route, followed by surface grafting to obtain C18-SiO 2 @SiO 2 and phenyl-SiO 2 @SiO 2 packings on the same silica substrate. Characterizations verified intact core-shell structures, successful modification and excellent thermal stability. Chromatographic assays demonstrated efficient separation of diverse aromatics. Using linuron as probe, C18-SiO 2 @SiO 2 afforded 202,410 N·m⁻¹ and phenyl-SiO 2 @SiO 2 gave 149,630 N·m⁻¹. C18-SiO 2 @SiO 2 showed strong hydrophobicity and superior resolution for high-resolution separation and reliable quantification of isomers. Via synergistic hydrophobic and π-π interactions, phenyl-SiO 2 @SiO 2 enabled fast analysis with distinctive selectivity for high-throughput screening. The C18-SiO 2 @SiO 2 column could better separate imperatorin and isoimperatorin, a pair of co-elution-prone positional isomers with identical precursor ions in crude Angelica dahurica extracts. LC-MS/MS assisted peak identification, while their quantitative analysis in HPLC-UV was performed. This work systematically compares separation performance and applicable scenarios of two kinds of stationary phases on the same support, guiding column selection for complex aromatic mixtures. These core-shell packings are promising for separating natural extracts, aromatic pollutants and pesticide residues.",
+    "species_latin": "Angelica dahurica",
+    "species_en": "Dahurian angelica",
+    "species_zh": "白芷",
+    "takeaway": "同基底核壳C18与苯基硅胶填料经合成表征，C18柱分离白芷中欧前胡素与异欧前胡素更优。",
+    "conclusion": "以同一核壳SiO2@SiO2微球为基底分别接枝C18和苯基，C18柱柱效更高、疏水性强，能可靠分离白芷提取物中易共洗脱的欧前胡素与异欧前胡素位置异构体；苯基柱借疏水与π-π协同作用实现快速高选择性分析，为复杂芳香混合物柱选择提供依据。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43214210",
     "title": "Insecticide-Treated Nets Utilization Disparities and Associated Factors Among Children Under Five Years in Sub-Saharan Africa: A Spatial and Multilevel Analysis",
     "type": "paper",
@@ -421,7 +693,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -2734,6 +3006,32 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43219591",
+    "title": "Cascades of effectiveness of insecticide-treated nets in Benin: Bridging the gap between entomological efficacy and operational impact",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Current research in parasitology & vector-borne diseases",
+    "authors": "Kouderin AFL, Ngufor C, Pothin E, Champagne C.",
+    "publish_date": "2026-12-07",
+    "added_at": "2026-12-22",
+    "url": "https://europepmc.org/article/MED/43219591",
+    "doi": "10.1016/j.crpvbd.2026.100464",
+    "pmid": "43219591",
+    "abstract": "Insecticide-treated nets (ITNs) are the primary malaria vector control intervention in Benin, yet their real-world protective impact is shaped by operational and behavioral factors that extend beyond what is captured in controlled experimental settings. This modeling study aimed to quantify the successive losses in ITN protection by adapting a cascade of effectiveness framework to the specific epidemiological context of Benin, enabling a direct comparison of various WHO-prequalified ITNs under realistic field conditions. Entomological data from four experimental hut trials conducted in Covè, southern Benin, were integrated with Benin-specific behavioral and operational parameters, including net physical attrition, ITN usage and in-bed exposure, to sequentially quantify the impact of each real-world constraint on operational effectiveness. Across all net types, operational effectiveness was substantially lower than entomological efficacy alone, with cumulative losses of 40-60 percentage points from theoretical maximum protection. Net physical attrition and usage consistently emerged as the dominant drivers of this decline. Among the ITNs considered, chlorfenapyr-pyrethroid ITNs demonstrated the highest final operational effectiveness (52-66%). These findings demonstrate that physical durability and consistent usage are as critical as insecticidal potency in determining ITN operational effectiveness, with direct implications for procurement and deployment decisions in Benin and comparable settings.",
+    "species_latin": "Entomological data",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "贝宁四种实验小屋数据建模显示，杀虫剂处理蚊帐实际防护效果较理论值累计损失40-60个百分点，物理损耗与使用率是主因。",
+    "conclusion": "将贝宁行为与操作参数纳入有效性级联框架后，各类蚊帐的实际防护效果均显著低于单纯昆虫学效力，物理损耗和使用率是主要损失来源；氯虫苯甲酰胺-拟除虫菊酯蚊帐最终操作有效性最高（52-66%），提示采购与部署应同等重视耐用性和持续使用。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
