@@ -1,5 +1,93 @@
 [
   {
+    "id": "news-20261223-8f5796ec46",
+    "title": "Attorney General Paxton Secures Landmark Settlement with Ecolab to Stop the Misting of Chlorine-Based Synthetic Pesticide ProduceMaxx on Produce Nationwide",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "WTAW",
+    "authors": "",
+    "publish_date": "2026-12-23",
+    "added_at": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQa2Jaa3VqRVVvUEQwUFcxcHN0UXFRU1A1VF9uSW9WVkZyZUx3ZXlzZzVoSjJOc1QwaTlST0NVTnNmcVdYRWxac1VQbFNucF9fSWNZblZQTXdnRW9ZTS1mMG93T1hXb0NHYVJUWVdQMUYwelFuNkRMdm5QaGd4NHRCemV5akhFTGpGa1E0U3ZzTTdBdlJHV2NPc3hNY21BaUZNRUIxcGZOZDJkVmtPS3hjVzNkWGRjdk52cGZHaXk4cmxfN1lYUWg0Ym5JWmVGUGhZTGFQN3lXZ0hrU3ZQdXhpQ1ZWU0I0NlhSckpZYzQ0cW11TW4xUUNnekZMenZYY0VGMnQ4?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "得州总检察长与Ecolab达成和解，停止在全美农产品上喷洒含氯合成农药ProduceMaxx。",
+    "conclusion": "该和解要求Ecolab停止在全美农产品上喷洒含氯合成农药ProduceMaxx，属于监管执法层面的结果，未涉及具体物种或机制研究。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261222-553b718c22",
+    "title": "US farm bill delays pesticide reviews but pushes biofuels",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Chemical & Engineering News",
+    "authors": "",
+    "publish_date": "2026-12-22",
+    "added_at": "2026-12-23",
+    "url": "https://doi.org/10.47287/cen.723299.newsarticle",
+    "doi": "10.47287/cen.723299.newsarticle",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "美国农业法案推迟农药审查，同时推动生物燃料发展。",
+    "conclusion": "该法案在政策层面延后了农药的审查进程，并转向支持生物燃料，反映出农业政策在化学品监管与能源转型之间的取舍。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "doi",
+    "journal": "Chemical & Engineering News",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261222-0925776302",
+    "title": "Four Bangladesh Villages: 96% of Farmers Perceived Moderate-to-High Pesticide Risk",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Bioengineer.org",
+    "authors": "",
+    "publish_date": "2026-12-22",
+    "added_at": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNURDTUR0WUNSN194N25NNWpRUkFlZmF2NWJacEZFZGRBWVhzRk55d2xES3lIZWkxTEF3N09xSkp2aDNqMHY5akwtbWhad2pKQzdUS0tqZnRwWWRzOVlrYTBIdkFjenFFeE9MMXowQVF6ZGZZbXU3U2JkRk5mV2dxTm1LTXJuby1xUTAyaUxMdHdVaEFpTjVCUFhmWjdKYkpVTkl0S2d5T0g?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "孟加拉国四村调查显示，96%农户认为农药风险为中到高。",
+    "conclusion": "该调查覆盖孟加拉国四个村庄，结果显示绝大多数农户对农药风险有中到高度的主观认知，提示当地农药暴露风险值得关注，但具体健康影响与机制尚需进一步研究。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261222-ffb474a8bd",
     "title": "Pitch contests help Davis-based Yeast Bay Bio brew up a biopesticide startup",
     "type": "news",
@@ -26,6 +114,84 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "doi-10.1186/s13059-026-04394-3",
+    "title": "Comprehensive landscape of potential CTCF-binding sites across the complete telomere-to-telomere human genome",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Genome biology",
+    "authors": "Eleftherios Bochalis, Dionysios V. Chartoumpekis, Ilias Georgakopoulos‐Soares",
+    "publish_date": "2026-12-21",
+    "added_at": "2026-12-23",
+    "url": "https://doi.org/10.1186/s13059-026-04394-3",
+    "doi": "10.1186/s13059-026-04394-3",
+    "pmid": "",
+    "abstract": "Background CCCTC-binding factor (CTCF) is a master regulator of the human genome, directly modulating both transcription and 3D genome organization. However, previous human genome-wide maps of its binding sites have been built on an incomplete assembly, leaving out many repetitive, difficult-to-sequence regions. Results Here, we leverage the telomere-to-telomere human assembly to generate a complete catalog of potential CTCF-binding sites and characterize their function in centromeric satellites, rDNA arrays, and acrocentric short arms. Using GC-stratified permutation testing, we find that CTCF motifs are significantly enriched in the alpha-satellite active higher-order repeats of chromosomes 18, 20, and X, in rDNA arrays, and in gamma satellites. Within acrocentric short arms, CTCF motifs concentrate in the hypomethylated and accessible regions of rDNA arrays and in composite beta satellites. Although short arms share high sequence homology, most potential CTCF sites are arm-specific. Cross-arm shared sites are 1.7-fold more likely to fall in the frequently recombining pseudo-homologous regions, with density scaling with sequence mosaicism. Extending our analysis to non-human primate assemblies, we show that CTCF motif enrichment in gamma satellites and rDNA arrays is consistent across species. Subterminal heterochromatin spacer regions contain CTCF sites deriving largely from ancient LINE elements, and lineage-specific segmental duplications can act as a site transfer mechanism between species. Conclusions Our findings provide a valuable resource for future studies of CTCF’s function in the repetitive parts of the human genome.",
+    "species_latin": "Homo sapiens",
+    "species_en": "human",
+    "species_zh": "人类",
+    "takeaway": "基于端粒到端粒完整人类基因组,系统绘制潜在CTCF结合位点图谱,揭示其在重复序列中的富集特征。",
+    "conclusion": "利用完整人类基因组组装,发现CTCF基序显著富集于18、20、X号染色体α卫星活性高阶重复、rDNA阵列及γ卫星中;近端着丝粒短臂位点多为臂特异,跨臂共享位点更倾向位于假同源重组区;非人灵长类中γ卫星与rDNA富集保守,亚端粒异染色质间隔区CTCF位点主要源自古老LINE元件,谱系特异片段重复可介导物种间位点转移。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "OpenAlex",
+    "llm_enhanced": true
+  },
+  {
+    "id": "doi-10.1038/s41467-026-80718-y",
+    "title": "Comprehensive analysis of complete Asian wild boar genome provides insight into domestication",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Nature Communications",
+    "authors": "Pengxiang Xue, Chengwan Zha, Ya-Biao Luo, Ning Huang, Feng‐Hua Lv, Xue-Yan Zhao, Fan Yang, Shu-Min Zhang, Hong-Yang Wang, Xiao-Yang Yang, Wang Yu-bei, Shuai Zhao, Yao-Zhen Jia, Ye-Zhi Lan, Jinming Huang",
+    "publish_date": "2026-12-21",
+    "added_at": "2026-12-23",
+    "url": "https://doi.org/10.1038/s41467-026-80718-y",
+    "doi": "10.1038/s41467-026-80718-y",
+    "pmid": "",
+    "abstract": "Animal domestication studies help reveal genomic and phenotypic changes shaped by human-mediated selection. Here, we generate a telomere-to-telomere (T2T) genome of an Asian wild boar and whole-genome resequencing data from 30 Asian wild boars, and integrate these data with four previously published T2T genomes of Asian domestic pigs, 54 publicly available wild boar genomes, and other public suid genomic datasets. This integrated dataset enables comparative characterization of centromeres, higher-order repeats (HORs), segmental duplications (SDs), and intact long terminal repeat (LTR)-mediated structural variants across wild and domestic pig genomes. We resolve Asian wild boars into three genetic clades and detect elevated allele sharing between Sus celebensis and the northern Asian wild boar lineage. Genome-wide selection scans identify TBX19 as a candidate domestication-associated locus showing consistent selection across local domestic pig breeds, with evidence of selection dating to at least 5,000 years ago. We also identify an SFT2D2 - TBX19 chimeric transcript in the examined wild boar that may participate in the regulation of pituitary energy metabolism through interactions with V-ATPase components. Together, this study provides a framework for understanding pig domestication by integrating genome architecture, population evolutionary history, and functional genetic variation.",
+    "species_latin": "Sus scrofa",
+    "species_en": "Asian wild boar",
+    "species_zh": "亚洲野猪",
+    "takeaway": "构建亚洲野猪端粒到端粒基因组并整合重测序数据，揭示其三个遗传支系及TBX19驯化相关位点。",
+    "conclusion": "研究整合亚洲野猪T2T基因组与群体重测序数据，解析了着丝粒、高阶重复和结构变异等基因组架构，将亚洲野猪划分为三个遗传支系，并发现TBX19为跨地方家猪品种受选择的候选驯化位点，选择可追溯至至少5000年前；野猪中检测到的SFT2D2-TBX19嵌合转录本可能经与V-ATPase组分互作参与垂体能量代谢调控，为理解猪驯化提供了基因组架构、群体演化与功能变异相结合的分析框架。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "OpenAlex",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43223354",
+    "title": "Two faces of the same coin: chemodiversity, biosynthesis, and the dual roles of 17-hydroxygeranyllinalool diterpene glycosides in plant self-protection and herbivore defense",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Molecules and cells",
+    "authors": "Bourenane-Vieira J, Gaquerel E.",
+    "publish_date": "2026-12-21",
+    "added_at": "2026-12-23",
+    "url": "https://europepmc.org/article/MED/43223354",
+    "doi": "10.1016/j.mocell.2026.100430",
+    "pmid": "43223354",
+    "abstract": "17-hydroxygeranyllinalool diterpene glycosides (17-HGL-DTGs) constitute a structurally diverse class of acyclic diterpenoids found across several Solanaceae lineages and implicated in ecological interactions. 17-HGL-DTGs described in the Nicotiana, Capsicum and Lycium genera, derive from geranylgeranyl diphosphate via geranyllinalool synthase and CYP736A-mediated hydroxylation, followed by extensive glycosylation and malonylation. Mechanistic insights into this biosynthetic pathway, derived predominantly from studies in Nicotiana, together with advances in mass spectrometry-based metabolomics, have uncovered remarkable lineage-specific chemodiversity and revealed a modular biosynthetic architecture shaped by combinatorial sugar decoration and acylation. Ecological studies in Nicotiana attenuata demonstrated that 17-HGL-DTGs act as potent constitutive defenses against a broad spectrum of herbivores. Their defensive function relies on post-ingestive activation, leading to hydroxylated derivatives that interfere with insect sphingolipid biosynthesis. Genetic perturbation of 17-HGL-DTG biosynthesis has uncovered essential roles in cellular homeostasis and development, as accumulation of pathway intermediates and their hydroxylated derivatives triggers autotoxicity via interference with sphingolipid biosynthesis -- the same mechanism underlying their insecticidal activity. 17-HGL-DTGs hence provide a framework to understand how metabolic innovations are shaped by both cellular constraints and biotic interactions. Here, we review current knowledge on the chemodiversity of these acyclic diterpenes at the plant level and across producing lineages, the predominantly Nicotiana-based understanding of their biosynthesis and physiological functions, their evolutionary trajectory, and we place strong emphasis on the duality of their roles in planta and as defenses against herbivorous insects. Finally, we advocate for new perspectives to further decipher these two facets of the 17-HGL-DTG \"coin.\"",
+    "species_latin": "Lycium genera",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述17-HGL-DTGs的化学多样性、生物合成及其在植物自身稳态与抗虫防御中的双重作用。",
+    "conclusion": "17-HGL-DTGs经GGPP合成、CYP736A羟化及糖基化/丙二酰化修饰，在茄科中呈谱系特异性多样性；其抗虫活性依赖摄入后羟化衍生物干扰昆虫鞘脂合成，而同一机制也导致植物自身毒性，体现代谢创新受细胞约束与生物互作共同塑造。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -138,7 +304,7 @@
     "keywords": [
       "蛋白互作预测"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -164,7 +330,7 @@
     "keywords": [
       "蛋白互作预测"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -216,7 +382,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -242,7 +408,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -35407,6 +35573,35 @@
       "新型杀虫剂"
     ],
     "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20260707-108fde5c9a",
+    "title": "EPA Overhauled Webpage to Downplay Risks of PFAS Pesticides on Same Day Pesticide Lobby Submitted Paper Arguing for That Change",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Center for Biological Diversity",
+    "authors": "",
+    "publish_date": "2026-07-07",
+    "added_at": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxORFZab3loSHhhaEtxWGstUXM0X3dPeWJoZXo3QmFVUEpfRHlDTFJRakpMWWZJRmpZVkdiZFBMcmRLT2ExcUtRVTZhblJFZEhWTHJmWTZSQ0k1WnhWS09UZnBmQm9ZQnhCV0Y5ZDR3bTlRSGtod0czcEZEd0xtRkhFWmNIZjgxNmJwRVFRc21tcGlsX092TnA1ZHN3SGZRRTk4Sm1udmNTTjdtQ3hQWHVKQVBjQzlVeTNaS1BhZTU5NU9adFAxWXJfdGJMNDVlbzk2LWhvamEzYi1wX1ZjNmFTbzZjSVByUzBCRWtLMHludXJBeEFCbEtXQ0JSQU1IRzEtTjFmd1JqT0VkSkdsWVc5Zy12TFJPbHdmSXp0TVhn?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "美国环保署在农药游说团体提交淡化PFAS农药风险论文当天改版网页，弱化相关风险表述。",
+    "conclusion": "标题显示，美国环保署网页改版与农药行业游说论文提交同日发生，暗示监管机构可能受行业影响而淡化PFAS农药风险，但具体机制与因果关系需原文核实。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
     "llm_enhanced": true
   },
   {
