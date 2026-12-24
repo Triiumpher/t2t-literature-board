@@ -1,5 +1,57 @@
 [
   {
+    "id": "pmid-43230725",
+    "title": "Exploring the efficacy and feeding behaviour of aquatic invertebrate predators for the biocontrol of Anopheles gambiae s.l. mosquitoes in Burkina Faso",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Medical and veterinary entomology",
+    "authors": "Ouedraogo J, Sawadogo SP, Dembelé A, Ouédraogo TFX, Séré BV, Dabiré RK, Müller R, Diabaté A, Gnankine O.",
+    "publish_date": "2026-12-23",
+    "added_at": "2026-12-24",
+    "url": "https://europepmc.org/article/MED/43230725",
+    "doi": "10.1111/mve.70157",
+    "pmid": "43230725",
+    "abstract": "The spread of insecticide resistance among malaria vectors is compromising current vector control and prompting a search for new alternative strategies. One innovative alternative is the use of invertebrate predators as biological control agents. This study evaluated the efficacy of aquatic predatory macroinvertebrates on anopheline mosquito larvae in Burkina Faso. The predatory macroinvertebrates and prey used in the experiments were collected from natural aquatic habitats in the Vallée du Kou and Bobo-Dioulasso. The efficacy of nine aquatic macroinvertebrate taxa that prey on Anopheles gambiae s.l. larvae were evaluated in the laboratory. The three most effective predators were investigated individually and in combinations in terms of their effectiveness against An. gambiae s.l. larvae. Their capacity to feed on prey commonly found in aquatic habitats was also determined. Among the nine potential predators, seven significantly reduced An. gambiae s.l. larvae, and the most effective predators were Pantala flavescens (wandering glider), Diplonychus sp. (water bugs) and Anisops jaczewskii (backswimmers). Although P. flavescens was highly effective, it consumed fewer An. gambiae s.l. larvae than the other prey tested. Diplonychus sp. and A. jaczewskii have markedly higher feeding rates for An. gambiae s.l. larvae than the other prey tested. Among the combinations tested, Diplonychus sp. and A. jaczewskii combination showed a higher predation rate than other predator combinations. Taking into account the predators' dietary efficacy, Diplonychus sp. and A. jaczewskii are promising invertebrates that could be used for the biocontrol of malaria vectors in Burkina Faso. Our results provide precious data for the development of biocontrol in Burkina Faso through the use of aquatic invertebrates.",
+    "species_latin": "Anopheles gambiae",
+    "species_en": "Gambiae complex mosquitoes",
+    "species_zh": "冈比亚按蚊复合体",
+    "takeaway": "在布基纳法索，水生无脊椎捕食者对冈比亚按蚊幼虫有显著控制效果，其中水蝽与仰泳蝽组合最优。",
+    "conclusion": "九种水生大型无脊椎动物中有七种显著降低冈比亚按蚊复合体幼虫数量；黄蜻虽高效但偏好其他猎物，而Diplonychus sp.与Anisops jaczewskii对按蚊幼虫摄食率更高，二者组合捕食率最高，是布基纳法索疟疾媒介生物防治的潜力天敌。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43231628",
+    "title": "A pH/ROS Dual-Responsive Bionic Nanosilica Acaricide Based on Multicomponent Fusion Protein and TDPA-CMCS Coating for Sustainable Control of Tetranychus urticae",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of agricultural and food chemistry",
+    "authors": "Zou Y, Li F, Zhu L, Chen L, Min Y, Qiu Y, Wang Y, Liu X.",
+    "publish_date": "2026-12-23",
+    "added_at": "2026-12-24",
+    "url": "https://europepmc.org/article/MED/43231628",
+    "doi": "10.1021/acs.jafc.6c11935",
+    "pmid": "43231628",
+    "abstract": "Tetranychus urticae causes damage to crops worldwide, and chemical acaricides face the challenges of pesticide resistance and pollution. To address these issues, this study developed a multistimuli-responsive nearly monodisperse biomimetic nanosilica acaricide (MM-BNSA). This acaricide was prepared using micelle templates of multicomponent fusion proteins and a mild biomimetic silicification method, yielding nearly monodisperse silica nanoparticles. After functional coating and modification with thiodipropionic acid-modified carboxymethyl chitosan (TDPA-CMCS), it possesses dual pH/ROS stimuli-responsive release capability, enhanced leaf adhesion, and improved acaricidal activity. These enhancements were most pronounced under combined acidic pH and ROS stimulation. Under such conditions, cumulative protein release was 60.2% higher than under neutral nonstimulated conditions; the foliar residual rate after simulated rainwash was about 9.5 times that of free protein; and after 28 days of sustained release, the acaricidal potency reached 11.03 times that of free protein. This eco-friendly nanosystem with controlled release and strong adhesion enables sustainable mite control.",
+    "species_latin": "Tetranychus urticae",
+    "species_en": "two-spotted spider mite",
+    "species_zh": "二斑叶螨",
+    "takeaway": "以多组分融合蛋白为模板制备pH/ROS双响应仿生纳米二氧化硅杀螨剂，可显著提升叶面附着与持效杀螨活性。",
+    "conclusion": "该纳米体系通过TDPA-CMCS包覆实现pH/ROS双重刺激响应释放，在酸性加ROS条件下蛋白累积释放提高60.2%，模拟雨淋后叶面残留约为游离蛋白的9.5倍，28天缓释后杀螨效力达游离蛋白的11.03倍，为二斑叶螨的绿色可持续防控提供了新策略。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261223-8f5796ec46",
     "title": "Attorney General Paxton Secures Landmark Settlement with Ecolab to Stop the Misting of Chlorine-Based Synthetic Pesticide ProduceMaxx on Produce Nationwide",
     "type": "news",
@@ -26,6 +78,139 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261222-3ae389c9cd",
+    "title": "New Study Shows When Pesticides Harm Bumblebees",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Mirage News",
+    "authors": "",
+    "publish_date": "2026-12-22",
+    "added_at": "2026-12-24",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeDI3S21zUUtub09fdURac1Zoa0dkaHJpa2pZRU9pQy1SdGd6algtUjkyMUJra09nLThYNktGMFVNVkljNXpWQ2hKQUxHUDhQbnpLckthMzdVdXVNQVFoazNnY2gzU1h2LXBaTTg4MUdOdXhRZjFFN0ZzclVvaEhTYkRTbHRVNDduTmNN?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "bumblebee",
+    "species_zh": "熊蜂",
+    "takeaway": "新研究揭示农药对熊蜂产生危害的关键时间窗口。",
+    "conclusion": "该研究聚焦农药对熊蜂的危害时机，提示农药暴露的时序可能决定其对熊蜂的影响程度，为评估农药生态风险与保护传粉昆虫提供依据。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43228251",
+    "title": "SEMI-FIELD EVALUATION OF GROUND-BASED ULTRA-LOW VOLUME APPLICATIONS OF DUOVEX AGAINST PYRETHROID-RESISTANT AEDES AEGYPTI IN COLLIER COUNTY, FL",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of the American Mosquito Control Association",
+    "authors": "McDuffie D, Gutierrez I, Riles MT, Killingsworth D, Li S, Lucas KJ.",
+    "publish_date": "2026-12-22",
+    "added_at": "2026-12-24",
+    "url": "https://europepmc.org/article/MED/43228251",
+    "doi": "10.2987/26-7345",
+    "pmid": "43228251",
+    "abstract": "Pyrethroid resistance is widespread among Aedes aegypti populations in Florida and may threaten the efficacy of mosquito control adulticides. In this study, we evaluated the effectiveness of Duovex (1% deltamethrin, 1.25% prallethrin), a dual-pyrethroid adulticide, against a susceptible laboratory strain and a pyrethroid-resistant Ae. aegypti population from Collier County, Florida. Ground-based ultra-low volume (ULV) applications were evaluated under semi-field conditions at increasing distances from the spray line. Duovex was similarly effective against Collier-Ae. aegypti and the susceptible laboratory strain, with no significant differences in mortality between strains at any distance evaluated. Although mortality of Collier-Ae. aegypti was lower and more variable at greater distances, these differences were not statistically significant and coincided with variability in droplet deposition. Despite previously documented pyrethroid resistance in the Collier County population, including resistance to deltamethrin in laboratory bioassays, Duovex remained effective under semi-field conditions. These findings highlight the importance of evaluating insecticide efficacy under conditions representative of operational mosquito control and suggest that Duovex may provide an effective ULV option for managing pyrethroid-resistant Ae. aegypti populations.",
+    "species_latin": "Aedes aegypti",
+    "species_en": "yellow fever mosquito",
+    "species_zh": "埃及伊蚊",
+    "takeaway": "半田间试验显示，双拟除虫菊酯杀虫剂Duovex对佛罗里达州科利尔县抗拟除虫菊酯埃及伊蚊仍有效。",
+    "conclusion": "在模拟实际蚊虫防治的半田间条件下，地面超低容量喷洒Duovex对科利尔县抗性埃及伊蚊与敏感实验室品系的致死效果相近，各距离死亡率无显著差异；远距离死亡率偏低且波动较大，与液滴沉积变异有关。尽管该种群在实验室生物测定中对溴氰菊酯耐药，Duovex仍保持有效，提示其可作为管理抗性埃及伊蚊的超低容量防治选项。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43228212",
+    "title": "Beyond Tea tree: Comparative chemical diversity, biological activities, and future prospects of essential oils from selected Melaleuca species",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Fitoterapia",
+    "authors": "Govindarajan P, Punitha SC, Sujatha K, Bangarusamy V, Palanivel S, Sriramavaratharajan V.",
+    "publish_date": "2026-12-22",
+    "added_at": "2026-12-24",
+    "url": "https://europepmc.org/article/MED/43228212",
+    "doi": "10.1016/j.fitote.2026.107614",
+    "pmid": "43228212",
+    "abstract": "Melaleuca species are recognised as sources of essential oils with diverse pharmaceutical, cosmetic, and industrial applications. Although Melaleuca alternifolia and M. cajuputi have been extensively reviewed, evaluations of M. armillaris, M. leucadendra, and M. quinquenervia are limited, despite increasing research on their chemical composition and biological activities. This review presents a comparative synthesis of essential oil chemistry, chemotype diversity, biological activities, and future research directions for these three species. Current evidence indicates substantial interspecific variation in essential oil composition. M. armillaris demonstrates a relatively conserved profile dominated by oxygenated monoterpenes, particularly 1,8-cineole, with a few less common chemotypes, whereas M. leucadendra exhibits the greatest chemical diversity, including phenylpropanoid-, monoterpene-, and sesquiterpene-dominated chemotypes. M. quinquenervia occupies an intermediate position, with principal chemotypes dominated by oxygenated monoterpenes and oxygenated sesquiterpenes, particularly 1,8-cineole, viridiflorol, and (E)-nerolidol. Comparative analyses integrating geographical distribution, heatmap visualization, and a proposed chemotype hierarchy provide a framework for interpreting chemical diversity among these species. The reviewed essential oils exhibit broad biological activities, including antibacterial, antifungal, antioxidant, anti-inflammatory, antiviral, antiparasitic, insecticidal, cytotoxic, enzyme inhibitory, photoprotective, and several other pharmacological effects. Significant variation among chemotypes and geographical populations highlights the importance of rigorous chemical characterisation in bioactivity studies. Most evidence is based on correlations between chemical composition and biological activity, while few studies have established direct mechanistic relationships. This review identifies knowledge gaps and lays the groundwork for future research on chemotype validation, mechanism-based pharmacological investigations, standardisation, and sustainable utilisation of these selected essential oils.",
+    "species_latin": "Melaleuca spp.",
+    "species_en": "Melaleuca species",
+    "species_zh": "白千层属植物",
+    "takeaway": "综述比较三种白千层属植物精油化学型与生物活性，发现种间化学多样性差异显著。",
+    "conclusion": "三种白千层属植物精油化学组成种间差异明显：M. armillaris以含氧单萜为主且较保守，M. leucadendra化学型最多样，M. quinquenervia居中。精油具抗菌、抗炎、杀虫等多种活性，但多为成分与活性相关性证据，机制研究不足，需加强化学型验证与标准化。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43228082",
+    "title": "Source contributions and nonlinear driver-response relationships govern neonicotinoid insecticide residues in surface waters",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Environmental research",
+    "authors": "Wang J, Pan F, Huang Y, Hou J, Han B, Zhu Y, Zhang Y, Liu W.",
+    "publish_date": "2026-12-22",
+    "added_at": "2026-12-24",
+    "url": "https://europepmc.org/article/MED/43228082",
+    "doi": "10.1016/j.envres.2026.126496",
+    "pmid": "43228082",
+    "abstract": "Long-term and widespread use of neonicotinoid insecticides (NNIs) has resulted in their ubiquitous occurrence in aquatic environments worldwide, yet the relative contributions of different emission sources and the nonlinear controls governing NNIs residues remain poorly understood. In this study, source contributions were quantified, and nonlinear relationships between NNIs residues and multiple influencing factors were evaluated in surface waters of a watershed influenced by both urban and agricultural activities in central China. Results showed that NNIs were ubiquitously detected in surface waters (100% detection; 3.0-9025 ng/L, median 380 ng/L), with distinct seasonal and spatial variations across the basin. The annual NNI export load from the basin was estimated at 7.4 metric tons. Source apportionment indicated that urban-associated sources accounted for 59.6% of NNIs residues, approximately twice the contribution of agriculture-associated sources (30.5%). Electrical conductivity was positively associated with NNI residues, whereas pH and elevation exhibited significant nonlinear associations with NNI residues. Incorporating nonlinear terms for elevation and pH into the generalized additive mixed model reduced Akaike Information Criterion by 26.6 and increased marginal R 2 from 0.46 to 0.57 compared with an all-linear model, highlighting the importance of accounting for nonlinear associations in explaining NNI residues in surface waters. These findings highlight urban-associated discharges as a priority for NNI monitoring and source control in watersheds influenced by both urban and agricultural activities.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "中国中部流域地表水新烟碱类农药普遍检出，城市来源贡献近六成，电导率、pH与海拔呈非线性驱动关系。",
+    "conclusion": "该流域地表水新烟碱类农药检出率100%，年输出负荷约7.4吨；城市相关排放占59.6%，约为农业来源的两倍。电导率与残留正相关，pH和海拔呈显著非线性关联，纳入非线性项可显著提升模型解释力，提示城市排放应作为监测与源头管控重点。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43228078",
+    "title": "Candidate molecular links between imidacloprid and colorectal cancer: a network toxicology and machine learning analysis",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Environmental research",
+    "authors": "Wu M, Ma G, Li S, Shen Z, Wang P, Wang D, Fu W.",
+    "publish_date": "2026-12-22",
+    "added_at": "2026-12-24",
+    "url": "https://europepmc.org/article/MED/43228078",
+    "doi": "10.1016/j.envres.2026.126499",
+    "pmid": "43228078",
+    "abstract": "Imidacloprid is a widely used neonicotinoid insecticide that can disrupt intestinal barrier and inflammatory homeostasis, but its molecular relationship with colorectal cancer (CRC) is unclear. We integrated imidacloprid-associated genes from ChEMBL, the Similarity Ensemble Approach, SwissTargetPrediction, and the Comparative Toxicogenomics Database with CRC transcriptomes from GSE100179, GSE156355, and GSE305538. Differential-expression analysis and weighted gene co-expression network analysis defined CRC-related genes, followed by enrichment analysis, screening of 113 machine-learning pipelines, exact permutation SHAP, receiver operating characteristic analysis, and focused molecular docking. The compound evidence layer contained 501 genes. Intersecting 414 differentially expressed genes with the tumor-associated turquoise module yielded 164 CRC core genes, eight of which overlapped the imidacloprid-associated set: CCND1, CDK4, CFB, F2RL2, IL1B, NAMPT, PDK4, and PTGS2. Enrichment highlighted cell-cycle regulation, inflammatory and prostaglandin signaling, complement activity, and metabolic processes. An elastic-net model achieved the highest mean area under the curve across the training set, GSE110224, and GSE23878 (0.963) and retained seven genes. SHAP prioritized CCND1, CDK4, CFB, PDK4, and IL1B; their AUCs in the Validation set ranged from 0.608 to 0.783. Focused docking yielded Vina scores ranging from -7.581 to -5.702 kcal/mol. These findings define a CRC-specific molecular hypothesis linking imidacloprid-associated evidence to proliferative, immune-inflammatory, and metabolic programs. Because the CRC transcriptomes were not derived from imidacloprid-exposed samples, the candidates require direct validation in exposure models.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "整合网络毒理与机器学习，筛选出8个吡虫啉相关结直肠癌候选基因，其中CCND1、CDK4等7个被模型保留。",
+    "conclusion": "研究提出吡虫啉暴露与结直肠癌增殖、免疫炎症及代谢程序相关的分子假说，锁定CCND1、CDK4、CFB、PDK4、IL1B等候选基因；但转录组并非来自吡虫啉暴露样本，需在暴露模型中直接验证。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
