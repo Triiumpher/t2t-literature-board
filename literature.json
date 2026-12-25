@@ -1,5 +1,60 @@
 [
   {
+    "id": "news-20261224-9ec8150dcc",
+    "title": "Salad crops receive up to 30 pesticide sprays in a season",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "New Age BD",
+    "authors": "",
+    "publish_date": "2026-12-24",
+    "added_at": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQXzJfTktiZTZ6b3dCNWtfRGhzR1FQY0RQcXA5ZlNiMVBCX1FweW9TZTZNT3BoR09PODBfdnVmWmR3OVBVTEVYMkxBampyMGZBc2p5TWIxSk9jbTd4Y2hUMFNzcW9KenllamE3RW14akFBbHl1Ul94ZW80X3c0ektlaFdhY3RwcnlfaDNMVHBneFBiUGRQN2NfOTJfU0o0TnlKSkhj?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "沙拉作物单季最多接受30次农药喷洒，提示叶菜农药暴露风险高。",
+    "conclusion": "标题指出沙拉类作物一个生长季内可被喷洒多达30次农药，反映叶菜生产中的高频用药现象，提示需关注其农药残留与食品安全风险。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43235921",
+    "title": "Comparing host resistance to insecticides for management of barley yellow dwarf in wheat",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Plant disease",
+    "authors": "Cowger C, Read QD, Reisig D, Huseth A, Murphy JP, Boyles RE.",
+    "publish_date": "2026-12-23",
+    "added_at": "2026-12-25",
+    "url": "https://europepmc.org/article/MED/43235921",
+    "doi": "10.1094/pdis-07-26-1305-re",
+    "pmid": "43235921",
+    "abstract": "Barley yellow dwarf (BYD) disease can be a serious economic problem for wheat producers in various parts of the U.S.A. It is difficult to time insecticide applications to target aphids, the vectors of BYD viruses, and seed treatments are expensive and have only early-season efficacy. Bdv2 is a gene introgressed from Thinopyrum intermedium, or intermediate wheatgrass, into commercial wheat germplasm. A field experiment was conducted with soft red winter wheat lines to compare the efficacy of Bdv2 and insecticides for BYD control. Two experimental Bdv2-containing lines developed at North Carolina State University were grown along with a susceptible commercial variety, SS 8641, in six North Carolina environments between 2021 and 2025. An untreated control was compared with insecticide applied as seed treatment or as a foliar spray in November or in February. Aphids were sampled during the growing season in each trial and were not abundant in any environment. All three insecticide treatments reduced BYD severity and increased yield significantly in the susceptible SS 8641 but had little to no effect on those parameters in the two Bdv2 experimental lines. In the absence of insecticides, Bdv2 lines out-yielded SS 8641 by a mean of ~12 bushels per acre. Altogether, the results indicate that Bdv2 may have a protective effect against BYD in wheat that is comparable to insecticide applied either as a prophylactic seed treatment or by foliar spray during the growing season.",
+    "species_latin": "Triticum aestivum",
+    "species_en": "wheat",
+    "species_zh": "小麦",
+    "takeaway": "田间比较显示，导入Bdv2基因的小麦品系抗大麦黄矮病效果与杀虫剂相当，且无需施药即可增产。",
+    "conclusion": "在蚜虫不密集的田间条件下，三种杀虫剂处理均显著减轻感病品种SS 8641的大麦黄矮病并提高产量，但对两个含Bdv2品系几乎无影响；不施药时Bdv2品系平均比SS 8641增产约12蒲式耳/英亩，表明Bdv2对BYD的保护作用可与预防性种子处理或生长期叶面喷施相当。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43230725",
     "title": "Exploring the efficacy and feeding behaviour of aquatic invertebrate predators for the biocontrol of Anopheles gambiae s.l. mosquitoes in Burkina Faso",
     "type": "paper",
@@ -48,7 +103,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "PubMed",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -78,6 +133,58 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "doi-10.3389/fpls.2026.2002893",
+    "title": "Genome polyploidization and reversion shape genetic variation in Oryza sativa",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Frontiers in Plant Science",
+    "authors": "Yan Ye, Honglin Yuan, Yingkai Wang, Muhammad Zulqar Nain Dara, Weilong Meng, Minghong Xu, Qingxi Gao, Guan Wang, Guohua Duan, Jian Ma",
+    "publish_date": "2026-12-22",
+    "added_at": "2026-12-25",
+    "url": "https://doi.org/10.3389/fpls.2026.2002893",
+    "doi": "10.3389/fpls.2026.2002893",
+    "pmid": "",
+    "abstract": "Polyploidization is a major evolutionary force in plants, yet the genomic consequences of autopolyploid formation and its subsequent spontaneous reversion to the diploid cytotype remain poorly understood. Here, we sequenced and assembled the genomes of three Oryza sativa lines representing distinct ploidy states: a wild-type diploid (GFD-2X), a field-identified spontaneous autotetraploid (GFD-4X), and a spontaneous cytotype revertant (GFD-2R). We achieved a telomere-to-telomere (T2T) -level collapsed monoploid assembly for the autotetraploid and high-quality chromosome-level assemblies for both diploids. Comparative analyses revealed that structural variations, predominantly inversions, duplications, and translocations, were non-randomly distributed, with chromosome 10 exhibiting exceptional conservation devoid of any detectable structural variation across all three genomes. GFD-4X displayed substantially elevated single-nucleotide polymorphism (SNP) and insertion/deletion (InDel) frequencies relative to GFD-2R, and variant inheritance from tetraploid to reverted diploid followed chromosome-specific patterns. Transposable element (TE) dynamics were markedly affected by ploidy: GFD-4X underwent extensive TE turnover, and a statistically significant genome-wide correlation between newly inserted TE density and newly emerged SNP density was detected specifically in the tetraploid context (r=0.064, P = 5.56×10 -5) and reversed to a weak negative correlation in the reverted diploid,implicating polyploidy-associated epigenetic perturbation in the coupling of TE mobilization and point mutation accumulation. Gene family analysis at the representation level revealed pervasive contraction rather than expansion following whole-genome duplication, with lineage-specific functional divergence among the three genomes. Characterization of coding-region SNPs in two disease-resistance gene families, WRKY and NLR, uncovered a striking dichotomy: premature stop mutations were exclusively restricted to the reversible variant class and eliminated upon diploidization, whereas heritable variants were uniformly moderate-effect missense mutations, providing direct evidence for purifying selection during ploidy stabilization. Collectively, our findings establish a high-resolution framework for understanding the genomic consequences of polyploid evolution and subsequent cytotype reversion in a major crop, and identify heritable variants with potential utility in rice improvement.",
+    "species_latin": "Oryza sativa",
+    "species_en": "rice",
+    "species_zh": "水稻",
+    "takeaway": "对水稻二倍体、同源四倍体及回复二倍体进行T2T基因组比较，揭示多倍化与回复过程中的遗传变异规律。",
+    "conclusion": "同源四倍体水稻结构变异非随机分布，第10号染色体高度保守；四倍体中转座子动员与点突变累积显著相关，回复二倍体后转为弱负相关，提示多倍化相关表观遗传扰动参与二者耦合；全基因组加倍后基因家族以收缩为主，抗病基因中提前终止突变仅存在于可逆变异类并在二倍化后消除。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "OpenAlex",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43235071",
+    "title": "The genome of Aquarius najas reveals conserved chromosome organization in Gerridae and stable epigenetic and splicing landscapes",
+    "type": "paper",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "BMC genomics",
+    "authors": "Palahí A, Müller IA, Gudmunds E, Hufton J, Husby A.",
+    "publish_date": "2026-12-22",
+    "added_at": "2026-12-25",
+    "url": "https://europepmc.org/article/MED/43235071",
+    "doi": "10.1186/s12864-026-13691-x",
+    "pmid": "43235071",
+    "abstract": "Background Chromosome-level genome assemblies are essential tools for understanding how gene regulation and structural variation shape adaptation and genetic diversity in natural populations. Water striders (Hemiptera: Gerromorpha: Gerridae) exhibit several fascinating traits associated with their semi-aquatic lifestyle and adaptation to seasonal environments, including development into short-winged and long-winged morphs in many species. However, the genetic basis of these adaptations and their genetic consequences remain largely unknown, partly due to the limited genomic resources available for this lineage. Results Here, we present an annotated chromosome-level genome assembly for Aquarius najas, where we combine PacBio HiFi, Omni-C and Iso-Seq data to assemble the nuclear and mitochondrial genomes and characterize patterns of DNA methylation and alternative splicing. The assembly spanned 883 Mb anchored into 11 autosomes and an X, with a N50 of 73.5 Mb and high BUSCO completeness. The annotation revealed that around 50% of the genome consists of repeats, with LINEs being the most abundant class, alongside 14,465 functionally annotated protein-coding genes. Comparing this genome to the only other two chromosome-level Gerridae genomes, we find stable karyotypes with smaller rearrangements. Iso-Seq libraries across development and sexes identified extensive transcriptomic complexity and substantial proportions of differentially used isoforms, yet relatively consistent splicing patterns between developmental stages and sexes. Genome-wide DNA methylation levels were on average 13%, with higher levels in exons. Conclusions The stability of the karyotype is consistent with earlier findings which highlighted rather stable autosomal karyotypes in semi-aquatic insects but variation in sex chromosome size. The prevalence of DNA methylation and alternative splicing are also consistent with previous reports in insects, with a majority of hypomethylated CpG sites and a smaller proportion of hypermethylated ones. The high-quality genome and associated methylome and spliceome provide a robust foundation for future functional and evolutionary studies in water striders, offering a resource to unravel how genomic architecture and post-transcriptomic and epigenetic processes interact to govern ecological novelties and shape genetic diversity in natural populations.",
+    "species_latin": "Aquarius najas",
+    "species_en": "water strider",
+    "species_zh": "水黾",
+    "takeaway": "结合HiFi、Omni-C与Iso-Seq组装水黾染色体级基因组，揭示其核型保守、甲基化与剪接格局稳定。",
+    "conclusion": "Aquarius najas基因组约883 Mb，锚定11条常染色体与X染色体，重复序列约占一半，注释14,465个蛋白编码基因。与另两种水黾比较显示核型稳定、重排较少；发育阶段与性别间剪接模式相对一致，全基因组DNA甲基化平均约13%且外显子偏高。",
+    "keywords": [
+      "昆虫性别决定演化机制"
+    ],
+    "via": "EuropePMC",
     "llm_enhanced": true
   },
   {
@@ -620,6 +727,32 @@
       "蛋白互作预测"
     ],
     "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43233743",
+    "title": "Genome-wide identification of the BBX gene family in Physalis pruinosa and functional characterization of PpBBX16 in cold tolerance through PpHY5 interaction",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Plant physiology and biochemistry : PPB",
+    "authors": "Zhou Q, Luo Y, Yang S, Yang B.",
+    "publish_date": "2026-12-18",
+    "added_at": "2026-12-25",
+    "url": "https://europepmc.org/article/MED/43233743",
+    "doi": "10.1016/j.plaphy.2026.112093",
+    "pmid": "43233743",
+    "abstract": "The BBX (B-box) transcription factor family plays important roles in plant development and stress responses, yet BBX genes in Physalis (Physalis pruinosa) have not been characterized. Here, we identified 26 PpBBX genes from the Physalis genome and classified them into four subgroups (Groups I-IV). Time-ordered gene co-expression network (TO-GCN) analysis prioritized five candidate cold-responsive PpBBX genes (PpBBX2, PpBBX3, PpBBX5, PpBBX16, and PpBBX20). Among them, PpBBX16 was the most strongly induced by low-temperature (LT) stress. Overexpression of PpBBX16 in transgenic Physalis significantly enhanced cold tolerance, as evidenced by reduced electrolyte leakage and malondialdehyde (MDA) content, increased proline accumulation and antioxidant enzyme activities, and maintained photosynthetic capacity. Protein-protein interaction assays (Y2H, Split-LUC, and BiFC) demonstrated that PpBBX16 physically interacts with PpHY5 in the nucleus. Furthermore, TRV-based virus-induced gene silencing of PpHY5 in the PpBBX16-overexpressing background partially compromised the cold tolerance advantage and reduced the expression of CBF-COR pathway genes. These findings suggest that PpBBX16 acts as a positive regulator of cold tolerance in Physalis and is associated with CBF-dependent cold signaling, potentially through its interaction with PpHY5, providing new insights into the light-cold crosstalk mechanism in the cold stress response.",
+    "species_latin": "Physalis pruinosa",
+    "species_en": "husk tomato",
+    "species_zh": "毛酸浆",
+    "takeaway": "在酸浆中鉴定26个BBX基因，发现PpBBX16通过与PpHY5互作增强耐寒性。",
+    "conclusion": "PpBBX16是酸浆耐寒性的正调控因子，其通过与核内PpHY5互作，促进CBF-COR通路基因表达，从而增强抗氧化能力、维持光合作用并减轻膜损伤，揭示了光-冷信号交叉调控机制。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
@@ -1456,6 +1589,32 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43238519",
+    "title": "Phenotypic, Nutritional, and Transcriptomic Characterization of β-Cypermethrin-Resistant Pleurotus Strains Obtained via Stepwise Domestication",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of fungi (Basel, Switzerland)",
+    "authors": "Qiu Q, Zhang F, Xu P, Hou L, Lin J, Li H, Jiang N, Qu S, Wang W, Ma L, Li F.",
+    "publish_date": "2026-12-15",
+    "added_at": "2026-12-25",
+    "url": "https://europepmc.org/article/MED/43238519",
+    "doi": "10.3390/jof12120951",
+    "pmid": "43238519",
+    "abstract": "Cultivation of Pleurotus spp. is frequently threatened by pest infestations, and beta-cypermethrin (β-CP) is widely applied for pest control, yet excessive use suppresses mycelial growth, reduces yield, and causes pesticide residues. In this study, parental strains ZA3 and XBP were subjected to stepwise concentration-gradient domestication, yielding resistant derivatives XZA3 and XXBP capable of stable growth on PDA plates containing 5 g/L β-CP. The domesticated strains exhibited enhanced mycelial growth, improved resistance, and greater yield stability under β-CP stress compared to parental strains. Residue analysis showed that β-CP dissipation occurred predominantly during the mycelium-full-bag stage, with significantly lower residues in domesticated strains' fruiting bodies. Nutritional quality remained stable or improved under pesticide stress. Transcriptomic profiling revealed a shift from passive tolerance, characterized by translational and ribosomal suppression in parental strains, to active defense via systemic activation of metabolic pathways and secondary metabolite biosynthesis in domesticated strains. Two distinct adaptive strategies were observed: XZA3 employed synergistic enhancement of secondary metabolism and oxidoreductase systems, while XXBP adopted anabolic activation coupled with streamlined oxidoreduction and transport. Core transcription factor families were stably maintained, whereas mid- to low-abundance families expanded. Three candidate genes-PLEOSDRAFT_1035372, EYR40_010950, and EYR40_008391-were consistently upregulated and implicated in ABC transporter and glutathione metabolism pathways. These findings provide resistant germplasm and transcriptomic resources for edible fungus breeding.",
+    "species_latin": "Pleurotus ostreatus",
+    "species_en": "Oyster mushroom",
+    "species_zh": "平菇",
+    "takeaway": "通过梯度驯化获得耐5 g/L β-氯氰菊酯的平菇菌株，其生长、产量与农残表现更优，并揭示主动防御型转录重编程。",
+    "conclusion": "梯度驯化使平菇从翻译与核糖体受抑的被动耐受转向代谢与次生代谢系统激活的主动防御，形成两种适应策略；驯化菌株子实体农药残留更低、营养品质稳定或提升，并鉴定出ABC转运与谷胱甘肽代谢相关的三个候选基因，为抗性育种提供种质与转录组资源。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
@@ -32848,6 +33007,32 @@
       "蛋白互作预测"
     ],
     "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43236676",
+    "title": "Re-analysis of CLAP supports prior evidence of PRC2 as an RNA-binding protein",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Patterns (New York, N.Y.)",
+    "authors": "Lee Y, Das P, Kesner B, Rosenberg M, Blum R, Lee JT.",
+    "publish_date": "2026-08-21",
+    "added_at": "2026-12-25",
+    "url": "https://europepmc.org/article/MED/43236676",
+    "doi": "10.1016/j.patter.2026.101641",
+    "pmid": "43236676",
+    "abstract": "Using crosslinking heat-activated purification (CLAP), Guo et al. recently concluded that polycomb repressive complex 2 (PRC2) is not an RNA-binding protein (RBP), attributing prior reports to UV-crosslinked immunoprecipitation (CLIP)-related artifacts. Here, our re-analysis of raw datasets yields different results. Using an in-house computational pipeline, we detect substantial PRC2 enrichment throughout the transcriptome, including XIST. Implementation of the authors' published pipeline also reaffirms PRC2 as an RBP. Closer examination of the authors' computational workflow reveals several non-standard analytical practices. First, reads originated from non-target species and other unmappable sequences were retained to derive normalization factors. Second, PCR duplicate removal was applied selectively to the mappable read fraction but not to the unmappable reads. Third, a stringent enrichment threshold was imposed during visualization, resulting in near-zero PRC2 profiles and contradicting the positive PRC2 enrichment in the underlying intermediate outputs and their GEO table. These analytical choices reduced the signal-to-background ratio of the PRC2 interactome and influenced their interpretation of PRC2's RNA-binding activity.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "重分析CLAP数据发现PRC2在转录组（含XIST）显著富集，支持其为RNA结合蛋白。",
+    "conclusion": "作者原流程存在非标准分析：保留非目标物种及不可比对序列计算归一化、仅对可比对reads去PCR重复、可视化时设过严阈值，导致信号背景比被压低；重新分析及采用原流程均证实PRC2具RNA结合活性。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
