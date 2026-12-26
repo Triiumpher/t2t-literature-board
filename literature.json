@@ -58,6 +58,35 @@
     "llm_enhanced": true
   },
   {
+    "id": "news-20261225-06ddc88fe8",
+    "title": "Pesticides sprayed on salad crops up to 30 times a season: study",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "New Age BD",
+    "authors": "",
+    "publish_date": "2026-12-25",
+    "added_at": "2026-12-26",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS3B1QUt2MW8yNTk3TTFqUkoxRWlNQ1AweWFCWDhJZU54cUpmZkhNckg5VjJBWlIyMmFOai15MzlQekNfV0dncUF2ZGJhd3hKX2pBaGNCaUJ2YlZIZXJsYW45Z2hCb2lJX051bEpQc3NTd19lLURISkF0TThYYTBLQWRwMkVtZWYzN1ZVSGhSWm5mVzdWMnV4MFhvT25TbjdDSlgyU1djVUNMNHJO?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "研究报道沙拉作物一季最多喷洒农药30次，提示农药使用强度高。",
+    "conclusion": "标题显示沙拉作物单季农药喷洒次数可高达30次，反映该类作物农药施用频繁，可能带来残留与生态风险，但具体作物、药剂及健康影响需原文数据确认。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261224-9ec8150dcc",
     "title": "Salad crops receive up to 30 pesticide sprays in a season",
     "type": "news",
