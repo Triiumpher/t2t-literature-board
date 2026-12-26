@@ -1,5 +1,63 @@
 [
   {
+    "id": "news-20261225-aa3f8d27d6",
+    "title": "Pesticide Residues Found in Ouagadougou Fish, Risk Estimates Remain Low",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Bioengineer.org",
+    "authors": "",
+    "publish_date": "2026-12-25",
+    "added_at": "2026-12-26",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTjEyZ0Rvd1NXRGgyY2dYTVppZUo2c3JsX3ZheDV2WjhRMF9udldrdjJqVXhkVWxXRkpMb3RYT3ZqTWlfSm02Rk1TbUMxSmhENThkUC1GeTZxb0FwZlVhSHZ3dUVTT2lxTmwzOGRrZUZmM1lwN3d5NmFxRkk5TUNUZ25yVk80cUxHQ2RjTHE2UkdjZUlJZ1oxaWt0WQ?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "瓦加杜古鱼类检出农药残留，但风险评估显示风险仍低。",
+    "conclusion": "标题表明，在布基纳法索瓦加杜古的鱼类中检测到农药残留，但据此进行的风险评估结果仍处于低水平；摘要缺失，具体残留种类、浓度与评估方法无法确认。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20261225-7ccf91a7c7",
+    "title": "BARCIK conducts three studies on pesticide threats to food, health and biodiversity",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "The Climate Watch",
+    "authors": "",
+    "publish_date": "2026-12-25",
+    "added_at": "2026-12-26",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSmFZU28tWUpJTGs1VmcxTF9xX01BZm9jRUtTcklGamJrRHhRc01fb2pydnRaZ2xCUVNEOVpjRG1sQnRYM3phTHk2bTExQzVFLTRlODJNNzlUR1UtYjQ2WkRsSkJJcWxrZDRmaERxajEzX0hBNEtYR0hFeGhfbF8ydGQ4SUZ0VzRNb3JYT3UtMXJRV3dVRnRMWENTbDNNWXRaSl9aWGNKV0FqOUczQndOdw?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "BARCIK开展三项研究，评估农药对食物、健康与生物多样性的威胁",
+    "conclusion": "该研究围绕农药对食物安全、人类健康和生物多样性的潜在威胁展开三项调查，提示需关注农药使用的生态与健康风险。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261224-9ec8150dcc",
     "title": "Salad crops receive up to 30 pesticide sprays in a season",
     "type": "news",
