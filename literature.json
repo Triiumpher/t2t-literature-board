@@ -1,5 +1,31 @@
 [
   {
+    "id": "pmid-43241985",
+    "title": "Discovery and preliminary evaluation of FM-4021 as a difluoromethoxy-substituted phenylpyrazole insecticidal and acaricidal lead bearing an N-(1-Cyanocyclopropyl)nicotinamide moiety",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pest management science",
+    "authors": "Zhang C, Du X, Liu D, Meng F, Fu Q, Zhang J, Zhang L.",
+    "publish_date": "2026-12-25",
+    "added_at": "2026-12-27",
+    "url": "https://europepmc.org/article/MED/43241985",
+    "doi": "10.1002/ps.71556",
+    "pmid": "43241985",
+    "abstract": "Background Phenylpyrazoles are an established class of insecticidal chemotypes, but continued resistance pressure and the need for differentiated pest-control profiles motivate further structural diversification. Using nicofluprole as a reference scaffold, we designed and synthesized two matched series of difluoromethoxy-substituted phenylpyrazoles bearing N-cyclopropyl or N-(1-cyanocyclopropyl)nicotinamide motifs to explore insecticidal and acaricidal structure-activity relationships. Results Twenty-four analogues were evaluated against Plutella xylostella, Tetranychus cinnabarinus, Chilo suppressalis and Myzus persicae. N-(1-Cyanocyclopropyl) incorporation improved activity in several matched structural contexts but was not uniformly beneficial across pest species. FM-4021 (B9) showed the most favorable overall profile, giving 93.3% mortality against P. xylostella at 0.078 mg L -1 , 72.1% mortality against T. cinnabarinus at 0.156 mg L -1 and 43.2% mortality against C. suppressalis at 0.625 mg L -1 . Its LC 50 values were 0.027, 0.095 and 0.722 mg L -1 , respectively, whereas activity against M. persicae was lower (LC 50 = 6.699 mg L -1 ) than that of nicofluprole (LC 50 = 3.010 mg L -1 ). Molecular docking and density functional theory calculations were used for exploratory comparison of predicted ligand orientations and molecular electronic properties, respectively; neither approach establishes target engagement or mode of action. Conclusion FM-4021 is a species-dependent insecticidal and acaricidal lead that warrants further optimization. Its molecular target, non-target safety and practical development potential remain to be established. © 2026 Society of Chemical Industry.",
+    "species_latin": "Plutella xylostella, Tetranychus cinnabarinus, Chilo suppressalis, Myzus persicae",
+    "species_en": "diamondback moth, carmine spider mite, striped stem borer, green peach aphid",
+    "species_zh": "小菜蛾、朱砂叶螨、稻纵卷叶螟、桃蚜",
+    "takeaway": "以nicofluprole为参照设计二氟甲氧基苯基吡唑类化合物，FM-4021对小菜蛾和朱砂叶螨活性突出。",
+    "conclusion": "在24个类似物中，N-(1-氰基环丙基)修饰并非对所有害虫都有益；FM-4021综合表现最佳，对小菜蛾、朱砂叶螨和稻纵卷叶螟的LC50分别为0.027、0.095和0.722 mg/L，但对桃蚜活性弱于nicofluprole。该化合物是物种依赖性的杀虫杀螨先导，其靶标、非靶标安全性和开发潜力尚待明确。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261225-aa3f8d27d6",
     "title": "Pesticide Residues Found in Ouagadougou Fish, Risk Estimates Remain Low",
     "type": "news",
