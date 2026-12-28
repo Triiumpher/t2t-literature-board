@@ -1,5 +1,57 @@
 [
   {
+    "id": "pmid-43243577",
+    "title": "Dinotefuran resistance in German cockroaches (Blattodea: Ectobiidae) collected from the eastern United States: magnitude, stability, and relationship to product performance",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of economic entomology",
+    "authors": "Blevins HF, Thomas GM, Zimmerman KB, DeVries ZC.",
+    "publish_date": "2026-12-27",
+    "added_at": "2026-12-28",
+    "url": "https://europepmc.org/article/MED/43243577",
+    "doi": "10.1093/jee/toag374",
+    "pmid": "43243577",
+    "abstract": "German cockroaches (Blattella germanica L.) are one of the most prevalent and pervasive indoor pest species worldwide. Infestations can increase allergic and asthmatic symptoms, degrade mental health, and potentially spread diseases. German cockroach treatment failures have been observed globally, with high resistance levels to many insecticide active ingredients (AIs), such as pyrethroids, being cited as the driving force. Studies have found relatively low levels of neonicotinoid resistance in German cockroaches, despite indoor use since the 1990's. However, there is limited information available on neonicotinoid resistance stability and its potential impact on product efficacy in German cockroaches. In this study, we investigated neonicotinoid (specifically, dinotefuran) resistance in German cockroach populations collected from homes and businesses throughout the eastern United States. We then evaluated the efficacy of commercial dinotefuran-based German cockroach products to determine the relationship between resistance and laboratory product performance. Furthermore, we reassessed resistance levels following selection via sublethal insecticide exposure. Our results support that while a significant positive relationship exists between resistance and residual spray efficacy, most populations (11 out of 13) tested met or exceeded the EPA efficacy standard for product performance. Additionally, no significant relationship was shown between resistance and bait efficacy, likely due to rapid mortality following bait exposure. Preliminary selection data suggests that slight increases in resistance (up to 4-fold) may be observed following a single round of selection. These results support that the continued efficacy of dinotefuran for German cockroach control is dependent on integrated pest management (IPM) strategies aimed to mitigate resistance development.",
+    "species_latin": "Blattella germanica",
+    "species_en": "German cockroach",
+    "species_zh": "德国小蠊",
+    "takeaway": "美国东部德国小蠊对呋虫胺抗性普遍存在，但多数种群仍达EPA药效标准，抗性可经选择小幅上升。",
+    "conclusion": "呋虫胺抗性与残留喷雾药效呈正相关，但与饵剂药效无关，可能因饵剂致死迅速；单轮亚致死选择可使抗性升高至4倍。呋虫胺持续有效依赖综合害虫管理以延缓抗性发展。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43243029",
+    "title": "RiePair-PPI: Riemannian pair modeling for multi-label protein-protein interaction type prediction",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Computational biology and chemistry",
+    "authors": "Pham DT, Nguyen DD, Van Pham H.",
+    "publish_date": "2026-12-26",
+    "added_at": "2026-12-28",
+    "url": "https://europepmc.org/article/MED/43243029",
+    "doi": "10.1016/j.compbiolchem.2026.109678",
+    "pmid": "43243029",
+    "abstract": "Multi-label protein-protein interaction (PPI) type prediction, i.e. assigning one or more interaction types to protein pairs already known to interact, is of considerable importance for protein function annotation, the analysis of disease mechanisms, and the discovery of new therapeutic targets. The hyperbolic HI-PPI model captures the hierarchical structure of PPI networks, but it relies on handcrafted sequence features, builds interaction-type adjacency that can depend on the order in which edges are stored, and does not directly exploit the local geometric structure of protein pairs on the manifold. The proposed RiePair-PPI framework extends HI-PPI with three components. Protein-level representations from the ESM2 protein language model replace handcrafted sequence features, and the relation-specific adjacency is symmetrized to ensure consistent message passing. A Riemannian local tangent pair head extracts the local geometric relation between two hyperbolic representations and integrates it with the pair feature of HI-PPI's gated interaction network through gated residual fusion. RiePair-PPI was evaluated on the SHS27K and SHS148K benchmarks under the BFS and DFS partitions using the inherited transductive evaluation protocol and official-code reruns of five baseline methods. Compared with the official-code rerun of HI-PPI, RiePair-PPI improved Micro-F1 by 6.69-9.15 percentage points and AUPR by 3.76-8.70 percentage points across the four benchmark settings, while also outperforming the recent DMG-PPI baseline. Of the three components, removing ESM2 causes the largest drop on most splits, whereas the Riemannian branch provides an additional, split-dependent pair-level signal on top of the strengthened hyperbolic backbone; on SHS148K-BFS, this gain lies within seed-to-seed variation. These results support local Riemannian pair modeling as a complementary mechanism for multi-label interaction-type prediction in hyperbolic PPI networks.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "RiePair-PPI用ESM2特征与黎曼局部切空间配对头改进双曲PPI模型，多标签互作类型预测显著提升。",
+    "conclusion": "在SHS27K与SHS148K基准上，RiePair-PPI较HI-PPI的Micro-F1提升6.69-9.15个百分点、AUPR提升3.76-8.70个百分点，并优于DMG-PPI；ESM2特征贡献最大，黎曼分支提供依赖数据划分的补充配对信号，支持局部黎曼配对建模作为双曲PPI网络中多标签互作类型预测的互补机制。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43241985",
     "title": "Discovery and preliminary evaluation of FM-4021 as a difluoromethoxy-substituted phenylpyrazole insecticidal and acaricidal lead bearing an N-(1-Cyanocyclopropyl)nicotinamide moiety",
     "type": "paper",
