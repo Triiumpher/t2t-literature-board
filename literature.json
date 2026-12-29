@@ -1,5 +1,83 @@
 [
   {
+    "id": "pmid-43245290",
+    "title": "An MSN-Based Delivery System Enhances the Leaf-to-Base Transport and In Planta Efficacy of the Targeted Fungicide L-Val-PCA",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of agricultural and food chemistry",
+    "authors": "Shi J, Yin P, Li L, Zhang X, Tian Y, Mao G, Huang Q, Yu L, Chen X, Xiao Y, Zhu X, Li J.",
+    "publish_date": "2026-12-28",
+    "added_at": "2026-12-29",
+    "url": "https://europepmc.org/article/MED/43245290",
+    "doi": "10.1021/acs.jafc.6c11511",
+    "pmid": "43245290",
+    "abstract": "Phenazine-1-carboxylic acid (PCA), a microbial fungicide against rice sheath blight, has limited basipetal mobility after foliar application. Although our group previously synthesized phloem-mobile L-Valine-PCA (L-Val-PCA), premature hydrolysis after application releases PCA before effective phloem transport, potentially limiting active ingredient delivery to basal tissues. We constructed L-Val-PCA@MSN and compared it with free L-Val-PCA and PCA@MSN-KH560-Val for release, hydrolysis, and basipetal transport. L-Val-PCA@MSN showed rapid initial followed by sustained release and delayed early L-Val-PCA hydrolysis. Its concentration in castor bean phloem exudate reached 53.1 μmol/L. In rice, accumulation peaked at 0.508 μmol/kg in stems and 0.578 μmol/kg in roots, exceeding both comparators. At 400 μmol/L, it achieved the highest curative efficacy (80.8%). Overall, L-Val-mediated targeting and MSN-controlled release reduced premature hydrolysis, promoted basipetal delivery to basal tissues, and enhanced disease control efficacy, providing a promising strategy for phloem-mobile pesticide delivery.",
+    "species_latin": "Oryza sativa",
+    "species_en": "Rice",
+    "species_zh": "水稻",
+    "takeaway": "介孔二氧化硅负载L-Val-PCA可延缓水解、促进向基部运输，并提高水稻纹枯病防效。",
+    "conclusion": "L-Val靶向与MSN控释协同减少L-Val-PCA过早水解，使其在蓖麻韧皮部渗出液中达53.1 μmol/L，并在水稻茎、根中显著积累，400 μmol/L时防效达80.8%，为韧皮部移动型农药递送提供新策略。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43243874",
+    "title": "PHENOTYPIC SUSCEPTIBILITY AND RESISTANCE INTENSITY TO PUBLIC HEALTH INSECTICIDES IN CULEX QUINQUEFASCIATUS FROM LETICIA, AMAZONAS, COLOMBIA",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of the American Mosquito Control Association",
+    "authors": "Vega-Suárez CA, Grisales-Nieto JC, López-Medina YJ, Bolaños-Barrientos RA, Franco-Ferreira H, Murcia-Montaño LM, Vega-Ferreira M.",
+    "publish_date": "2026-12-28",
+    "added_at": "2026-12-29",
+    "url": "https://europepmc.org/article/MED/43243874",
+    "doi": "10.2987/26-7321",
+    "pmid": "43243874",
+    "abstract": "Insecticide resistance represents a growing challenge for vector control, particularly in urban and peri-urban environments subjected to high selection pressure. This study evaluated phenotypic susceptibility and resistance intensity to insecticides used in public health in a population of Culex quinquefasciatus from the municipality of Leticia, Amazonas, Colombia. Adult females were evaluated using Centers for Disease Control and Prevention (CDC) bottle bioassays at diagnostic concentrations and resistance intensity assays (2X, 5X, and 10X the diagnostic dose). Mortality dynamics at diagnostic concentrations were assessed using Kaplan-Meier survival analysis and comparisons among insecticides, while resistance intensity was evaluated according to mortality at increasing multiples of the diagnostic dose at 2 h and 24 h post-exposure. Distinct response patterns were observed among the insecticides. Deltamethrin exhibited very high-intensity resistance, with mortality remaining below 25% even at the 10X concentration. Permethrin showed a clear dose-dependent response, reaching 100% mortality at the 10X concentration. Lambda-cyhalothrin produced high mortality at elevated concentrations but showed partial recovery following knockdown after 24 h. In contrast, malathion exhibited delayed mortality, with incomplete mortality at the diagnostic time but complete mortality after extended post-exposure observation. Collectively, these findings provide evidence of multiple insecticide resistance and highlight the importance of incorporating resistance intensity assessments and post-exposure analyses to improve the operational interpretation of insecticide resistance in vector control programs.",
+    "species_latin": "Culex quinquefasciatus",
+    "species_en": "southern house mosquito",
+    "species_zh": "致倦库蚊",
+    "takeaway": "哥伦比亚莱蒂西亚致倦库蚊对多种杀虫剂表现抗性，溴氰菊酯抗性强度极高。",
+    "conclusion": "CDC瓶式生物测定显示该种群存在多重杀虫剂抗性：溴氰菊酯即使10倍诊断剂量死亡率仍低于25%，氯氰菊酯击倒后部分复苏，马拉硫磷死亡延迟；提示抗性强度测定与暴露后观察对媒介控制决策至关重要。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43244466",
+    "title": "Neonicotinoid insecticides in crapemyrtle pollen following treatment for crapemyrtle bark scale (Hemiptera: Eriococcidae) create hazards for flower-visiting insects",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pest management science",
+    "authors": "Kilburn A, Held DW, Ranger CM, Vinson AR, Carroll EP.",
+    "publish_date": "2026-12-27",
+    "added_at": "2026-12-29",
+    "url": "https://europepmc.org/article/MED/43244466",
+    "doi": "10.1002/ps.71601",
+    "pmid": "43244466",
+    "abstract": "Background Crapemyrtle bark scale (CMBS, Acanthococcus lagerstroemiae (Kuwana)) is an introduced pest in the United States that colonizes crapemyrtle (Lagerstroemia spp. L. (Myrtales: Lythraceae)), a dominant ornamental tree in urban landscapes. Neonicotinoid insecticides are widely used to manage CMBS. Because crapemyrtle flowers attract beneficial floral visiting insects, we evaluated whether soil-applied imidacloprid and dinotefuran translocate into pollen, how concentrations change between 1- and 2-years post-application, and exposure risks for floral visitors across a rural-to-urban gradient. We quantified insecticide residues in leaves to assess whether leaf concentrations reflect pollen residues. Soil applications were made at maximum label rates during three timings: post-bloom/pre-dormancy (fall), pre-bud break (winter), and post-bud break/pre-bloom (spring). Floral visitors were sampled using 10-min sweep net surveys across sites differing in urbanization. Results Both insecticides produced hazardous pollen concentrations during the first flowering after treatment based on existing honeybee oral and contact toxicological thresholds. Pollen residues declined by 69-95% in the second year. In contrast, leaf residues increased in the second year suggesting leaf residues are a poor proxy for estimating pollen residues. Floral visitor abundance did not differ across urbanization levels, but community composition shifted, with Halictidae associated with rural sites and Syrphidae and Bombus spp. characteristic of suburban sites. Conclusion Systemic neonicotinoid use against CMBS poses exposure risks to insects visiting treated crapemyrtle blooms, particularly during the first year after application. Mitigation strategies that reduce non-target exposure are needed to protect pollinators and sustain the ecological and economic value of crapemyrtle. © 2026 Society of Chemical Industry. This article has been contributed to by U.S. Government employees and their work is in the public domain in the USA.",
+    "species_latin": "Lagerstroemia spp.",
+    "species_en": "crapemyrtle",
+    "species_zh": "紫薇",
+    "takeaway": "土壤施用吡虫啉和呋虫胺后，紫薇花粉中残留量在首年达到对蜜蜂有害水平，次年下降69-95%。",
+    "conclusion": "防治紫薇绒蚧的土壤施用新烟碱类杀虫剂会在施药后首个花期的花粉中形成对访花昆虫有害的浓度，次年显著下降；叶片残留不能反映花粉残留，且访花昆虫群落随城市化程度变化，需采取减少非靶标暴露的措施。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43243577",
     "title": "Dinotefuran resistance in German cockroaches (Blattodea: Ectobiidae) collected from the eastern United States: magnitude, stability, and relationship to product performance",
     "type": "paper",
@@ -162,6 +240,58 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43245823",
+    "title": "Optimally synthesized highly stable dithiothreitol-mediated copper nanoclusters for fluorescence sensing of environmental pollutants",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "RSC advances",
+    "authors": "Sen S, Saha A, Das S, Sanyal A, Devi PS, Dutta K.",
+    "publish_date": "2026-12-24",
+    "added_at": "2026-12-29",
+    "url": "https://europepmc.org/article/MED/43245823",
+    "doi": "10.1039/d6ra12198e",
+    "pmid": "43245823",
+    "abstract": "Ultrasmall copper nanoclusters (CuNCs) offer attractive opportunities for low-cost fluorescent sensing, but their synthesis and resistance to oxidation remain challenging. Herein, we report a facile one-pot synthesis of highly stable (∼6 months) dithiothreitol (DTT)-protected CuNCs, in which DTT serves simultaneously as a reducing and surface-stabilizing ligand. The optimized DTT@CuNCs exhibited intense orange photoluminescence with an emission maximum at 630 nm upon excitation at 380 nm, and a photoluminescence quantum yield of 26.5%. TEM, NMR, and mass-spectrometric analyses support the formation of ultrasmall DTT-capped copper clusters, with Cu9(DTT)3 as the predominant cluster composition. The fluorescence responses were investigated toward a series of environmental pollutants, including metal ions and pesticides, showing mainly concentration-dependent quenching. In contrast, dicofol, an insecticide, showed a 'turn-on' response, in comparison to the turn-off behaviour observed for the other tested analytes. The dicofol-induced enhancement was quantified using two linear calibration regimes of 1-20 µM (R2 = 0.9973) and 40-400 µM (R2 = 0.9798), with a detection limit of 0.97 µM. Overall, this study demonstrated that the surface chemistry and photophysical properties of DTT@CuNCs can be exploited to generate analyte-dependent fluorescence responses, with particular potential for simple optical detection of dicofol in aqueous environmental analysis.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "以DTT一步法合成高稳定铜纳米簇，实现三氯杀螨醇的荧光开启检测。",
+    "conclusion": "DTT兼作还原剂与表面配体，制得稳定约6个月、量子产率26.5%的橙色发光铜纳米簇，主成分为Cu9(DTT)3；多数污染物致荧光猝灭，而三氯杀螨醇呈开启响应，线性范围1-20与40-400 µM，检出限0.97 µM，可用于水环境光学检测。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43245633",
+    "title": "Neem-leaf-extract-mediated synthesis of Ag-Cu bimetallic nanoparticles for colorimetric thiram detection in water: composition optimization and analytical validation",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "RSC advances",
+    "authors": "Sher M, Majeed A, Fatima A, Abbas A, Ashraf S, Almutairi AM.",
+    "publish_date": "2026-12-24",
+    "added_at": "2026-12-29",
+    "url": "https://europepmc.org/article/MED/43245633",
+    "doi": "10.1039/d6ra10714a",
+    "pmid": "43245633",
+    "abstract": "In addition to instrumental analytical methods, there is a need for easy-to-use technologies that can quickly assess the presence of pesticide residues in water. This study focused on the synthesis of Ag-Cu bimetallic nanoparticles (BMNPs) using the leaf extract of neem (Azadirachta indica) with systematically varied precursor compositions for the colorimetric detection of the thiram (dithiocarbamate) fungicide. The sample with a nominal Ag : Cu precursor ratio of 7 : 3 exhibited the highest optical response, which was characterized using UV-visible spectroscopy, FTIR spectroscopy, XRD, SEM-EDX, elemental mapping, dynamic light scattering (DLS), and zeta-potential analysis. The mean SEM-resolved feature diameter for the selected formulation was 114.70 ± 22.52 nm (n = 100), the DLS Z-average diameter was 346.7 nm, and the localized surface plasmon resonance maximum was 450 nm, with a zeta potential of approximately -18 mV. Upon thiram exposure, plasmon band attenuation, a red-shift of ∼19 nm at 20 ppm exposure, and a visible colour change from yellowish orange to reddish purple were observed. The assay was conducted for 20 minutes at a pH of 7.0. The low-concentration calibration used a blank solution, and nonzero thiram calibration standards ranged from 0.2 to 2.0 ppm, with the estimated limits of detection and quantification of 0.0486 and 0.1621 ppm, respectively. Solvent-matched control experiments revealed that optical attenuation was quite high compared with ethanol and was thiram-sensitive. Water recovery for the fortified deionized, tap, and canal water ranged from 97.8% to 100.6%, and for the mixed-pesticide experiments, spectroscopic signal recovery ranged from 96.5% to 100.9%. Only slight changes occurred in the optical response and colloidal properties after seven days of refrigerated storage. This study proposes a spectrophotometric and colorimetric thiram screening platform based on neem-leaf-extract-mediated Ag-Cu BMNPs, which works well under the studied analytical conditions.",
+    "species_latin": "Azadirachta indica",
+    "species_en": "neem",
+    "species_zh": "印楝",
+    "takeaway": "以印楝叶提取物合成Ag-Cu双金属纳米颗粒，实现水中福美双的比色检测，检出限约0.049 ppm。",
+    "conclusion": "印楝叶提取物介导合成的Ag-Cu双金属纳米颗粒（Ag:Cu前体比7:3）具有最佳光学响应；福美双暴露引起等离激元带衰减、约19 nm红移及黄橙至红紫色变化，检测限0.0486 ppm，水样回收率97.8%–100.6%，7天冷藏稳定性良好，可作为便捷的福美双比色筛查平台。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
     "llm_enhanced": true
   },
   {
