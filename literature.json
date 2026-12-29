@@ -973,6 +973,32 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43249537",
+    "title": "Standardized Methods for Assessing Acaricide Susceptibility in the Two-Spotted Spider Mite, <i>Tetranychus urticae</i> Koch (Acari: Tetranychidae)",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Bio-protocol",
+    "authors": "Li XR, Chen JC, Li HJ, Kang JJ, Gong YJ, Xu H, Wei SJ.",
+    "publish_date": "2026-12-20",
+    "added_at": "2026-12-29",
+    "url": "https://europepmc.org/article/MED/43249537",
+    "doi": "10.21769/bioprotoc.5921",
+    "pmid": "43249537",
+    "abstract": "The two-spotted spider mite, Tetranychus urticae Koch (Acari: Tetranychidae), is a globally distributed polyphagous pest characterized by a short generation time, high reproductive capacity, and resistance to acaricides representing almost all modes of action. Standardized and reproducible susceptibility bioassays are therefore essential for evaluating the toxicity of new acaricides and for monitoring resistance in field populations. Because susceptibility to a given acaricide varies among eggs, immature stages, and adults, the bioassay method must be matched to the target developmental stage. Here, we describe two complementary bioassays covering the egg and motile stages of T. urticae. In the slide-dip assay for eggs, eggs deposited within a 24-h oviposition period are affixed individually to adhesive-coated microscope slides, immersed in serial acaricide concentrations for 5 s, and incubated under controlled conditions until a predefined endpoint. In the spray-tower assay for motile stages, mites are transferred to leaf-disc arenas prepared with common bean (Phaseolus vulgaris) leaves and treated with serial acaricide concentrations using a Potter precision spray tower. Mortality of the test mites is scored at endpoints set according to the speed of action of the test compound, corrected for the control response using Abbott's formula, and analyzed by probit regression. Together with explicit scoring rules and predefined quality-control criteria, these procedures provide a standardized framework designed to support reproducible assessment of stage-specific acaricide susceptibility and resistance monitoring in T. urticae. Key features • Two complementary bioassays were described for bioassays of T. urticae, with a slide-dip method for eggs and a Potter spray-tower method for motile stages. • Double-sided adhesive tape immobilizes individual eggs on a microscope slide, allowing eggs to be dipped and scored individually. • A Potter precision spray tower is used to generate uniform and calibratable spray deposits on leaf discs, approximating field spray exposure while improving experimental consistency.",
+    "species_latin": "Tetranychus urticae",
+    "species_en": "two-spotted spider mite",
+    "species_zh": "二斑叶螨",
+    "takeaway": "针对二斑叶螨卵与活动期分别建立玻片浸渍法和喷雾塔法,实现分发育阶段标准化杀螨剂敏感性测定。",
+    "conclusion": "该研究提出两套互补生物测定流程:卵用双面胶固定于载玻片后浸药,活动期螨置于菜豆叶盘上用Potter喷雾塔定量施药;配合明确判读规则与质控标准,可提高杀螨剂毒力评价和田间抗性监测的可重复性。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43218645",
     "title": "Remote homology places bacterial and fern insecticidal proteins in a widespread superfamily",
     "type": "paper",
