@@ -1,0 +1,89 @@
+[
+  {
+    "id": "manual-20261231-hucho-near-t2t",
+    "title": "中国水产科学研究院长江所在川陕哲罗鲑基因组研究方面取得新进展",
+    "type": "wechat",
+    "boards": [
+      "t2t"
+    ],
+    "source": "食品伙伴网",
+    "authors": "",
+    "publish_date": "2026-12-30",
+    "added_at": "2026-12-31",
+    "url": "http://news.foodmate.net/2026/12/wap_760353.html",
+    "doi": "",
+    "pmid": "",
+    "abstract": "中国水产科学研究院长江所长江珍稀濒危鱼类保护创新团队综合 PacBio HiFi、ONT 长读长、Hi-C 与 Illumina 数据，构建了川陕哲罗鲑（Hucho bleekeri）总长 3.34 Gb、挂载 45 条染色体的近 T2T 水平染色体基因组，预测蛋白编码基因 44,168 个、重复序列占比 55.75%，并解析了端粒与着丝粒序列分布。成果发表于 Scientific Data。",
+    "species_latin": "Hucho bleekeri",
+    "species_en": "Sichuan taimen",
+    "species_zh": "川陕哲罗鲑",
+    "takeaway": "极危鲑科鱼类获得近 T2T 染色体水平参考基因组，为保护遗传学、人工繁育与种质管理提供高分辨率基础。",
+    "conclusion": "该组装在连续性、染色体完整性和注释深度上均优于既有版本，为解析川陕哲罗鲑基因组结构、演化历史与适应性特征提供了高分辨率参考。",
+    "keywords": [
+      "T2T",
+      "近T2T基因组",
+      "染色体水平组装",
+      "川陕哲罗鲑",
+      "Hucho bleekeri",
+      "濒危鱼类保护"
+    ]
+  },
+  {
+    "id": "manual-20261231-pedigree-t2t-centromere",
+    "title": "王艇/Karen H. Miga/Nathan O. Stitziel/崔晓霞团队Cell:着丝粒位置稳定，表观状态可变——通过三代家系研究揭示跨代与分化规律",
+    "type": "wechat",
+    "boards": [
+      "t2t"
+    ],
+    "source": "腾讯新闻（CellPress细胞科学）",
+    "authors": "",
+    "publish_date": "2026-12-09",
+    "added_at": "2026-12-31",
+    "url": "http://news.qq.com/rain/a/20261209A0D49Q00",
+    "doi": "",
+    "pmid": "",
+    "abstract": "研究以一个三代家系 8 套单倍型分辨 T2T 基因组为参照，结合外周血单核细胞、iPSC 及分化细胞的长读长表观基因组数据，追踪着丝粒在代际传递、重编程与分化中的变化。着丝粒低甲基化区域（CDR）在活跃高阶重复中的位置沿单倍型稳定（甲基化面积评分 MARS 代际变异系数约 0.01），而重编程为 iPSC 后 CDR 宽度由约 306 kb 缩至 217.5 kb，分化时低甲基化状态又逐步恢复。",
+    "species_latin": "Homo sapiens",
+    "species_en": "human",
+    "species_zh": "人",
+    "takeaway": "T2T 家系基因组证明着丝粒序列坐标高度稳定、表观状态随细胞状态可塑，为着丝粒生物学与临床基因组解析提供新框架。",
+    "conclusion": "着丝粒 CDR 位置在代际传递中稳定，但其低甲基化范围、染色质开放度与 CENP-A 占据在重编程与分化中显著重塑，且与 X 染色体失活状态相对独立。",
+    "keywords": [
+      "T2T",
+      "家系基因组",
+      "着丝粒",
+      "CDR",
+      "表观遗传",
+      "CENP-A"
+    ]
+  },
+  {
+    "id": "manual-20261231-idpfold2-ensemble",
+    "title": "上海交大陈海峰课题组开发多结构域蛋白及复合物构象系综预测模型IDPFold2获得重要进展",
+    "type": "wechat",
+    "boards": [
+      "ppi"
+    ],
+    "source": "上海交通大学新闻学术网",
+    "authors": "",
+    "publish_date": "2026-12-17",
+    "added_at": "2026-12-31",
+    "url": "https://news.sjtu.edu.cn/jdzh/20261217/228628.html",
+    "doi": "",
+    "pmid": "",
+    "abstract": "上海交通大学陈海峰课题组与哥本哈根大学合作在 Nature 发表 IDPFold2，融合混合专家（MoE）架构与流匹配生成框架，从氨基酸序列直接预测折叠结构域、天然无序区、多结构域蛋白乃至蛋白质复合物的跨尺度构象系综。模型在 SAXS、NMR 化学位移等多源实验基准上全面超越现有深度学习方法，并在 88 个异源多聚体 SAXS 基准上显著优于 AlphaFold3 的溶液散射曲线拟合。",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "蛋白质复合物预测从单一静态结构走向动态构象系综，为互作网络与无序区结合机制建模提供新工具。",
+    "conclusion": "IDPFold2 仅凭序列即可生成兼具局部精度与全局多样性的构象系综，可区分“结合诱导折叠”与保留残余柔性的模糊复合物，拓展了复合物结构与相互作用建模的边界。",
+    "keywords": [
+      "蛋白互作",
+      "蛋白质复合物",
+      "构象系综",
+      "深度学习",
+      "AlphaFold3",
+      "流匹配"
+    ]
+  }
+]
