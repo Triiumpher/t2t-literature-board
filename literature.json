@@ -1,5 +1,83 @@
 [
   {
+    "id": "pmid-43252519",
+    "title": "Laboratory evaluation of alternative insecticides against deltamethrin-susceptible and -resistant Triatoma infestans from Argentina",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Medical and veterinary entomology",
+    "authors": "Lobbia PA, Remón C, Fronza G, Carbajal-de-la-Fuente AL, Marti GA, Manteca-Acosta M.",
+    "publish_date": "2026-12-29",
+    "added_at": "2026-12-30",
+    "url": "https://europepmc.org/article/MED/43252519",
+    "doi": "10.1111/mve.70160",
+    "pmid": "43252519",
+    "abstract": "The emergence and geographic spread of pyrethroid resistance in Triatoma infestans (Klug) (Hemiptera: Reduviidae) across the endemic zone of Argentina compromise the long-term effectiveness of current control strategies and highlight the need to identify alternative insecticides. The contact toxicity of two commercial formulations belonging to insecticide classes classified for exclusive public health use in Argentina (fipronil 20% SC and pirimiphos-methyl 30% CS) was evaluated against pyrethroid-susceptible and -resistant T. infestans. Fifth-instar nymphs were exposed to insecticide-treated surfaces following the World Health Organization (WHO) protocol. Fipronil was evaluated at 0.0625-31.25 g/m 2 for 1- and 24-h exposure on filter paper, whereas pirimiphos-methyl was evaluated at 0.25-2 g/m 2 with a 1-h exposure on filter paper, brick and adobe. Mortality was recorded at 24, 48 and 72 h post-exposure in all bioassays, including the 1-h fipronil exposure, and concentration-response relationships were analysed by probit regression. Fipronil showed no detectable contact toxicity after 1 h; after 24 h, mortality remained below 20% (susceptible) and 3.3% (resistant). Pirimiphos-methyl produced concentration-dependent mortality in both strains, with 100% mortality on filter paper at ≥1 g/m 2 within 24 h. Susceptibility to pirimiphos-methyl was comparable between strains on brick and adobe, and resistance ratios indicated no phenotypic cross-resistance between deltamethrin and pirimiphos-methyl. These results suggest that pirimiphos-methyl CS is a promising alternative for managing pyrethroid resistance in T. infestans.",
+    "species_latin": "Triatoma infestans",
+    "species_en": "kissing bug",
+    "species_zh": "温带锥蝽",
+    "takeaway": "在阿根廷，拟除虫菊酯抗性与敏感温带锥蝽对甲基嘧啶磷均高度敏感，而氟虫腈接触毒性极低。",
+    "conclusion": "甲基嘧啶磷微胶囊悬浮剂对溴氰菊酯抗性和敏感温带锥蝽均产生浓度依赖性致死效果，在滤纸、砖和土坯表面表现相近，且无交叉抗性表型，可作为应对拟除虫菊酯抗性的有前景替代药剂；氟虫腈接触毒性不足。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43251216",
+    "title": "Stage-dependent chromatin accessibility remodeling defines an architectural state in facioscapulohumeral muscular dystrophy myoblasts",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Genome research",
+    "authors": "Losi F, Fosso B, Tupler R, Salsi V.",
+    "publish_date": "2026-12-28",
+    "added_at": "2026-12-30",
+    "url": "https://europepmc.org/article/MED/43251216",
+    "doi": "10.1101/gr.282057.126",
+    "pmid": "43251216",
+    "abstract": "Facioscapulohumeral muscular dystrophy (FSHD) has been linked to alterations in higher-order genome organization, yet how these structural perturbations shape chromatin accessibility across muscle developmental stages remains unclear. Here, we identify a stage-specific architectural chromatin accessibility state that defines proliferating FSHD myoblasts. Using genome-wide ATAC-seq profiling of primary human myoblasts and differentiated myotubes, analyzed using the telomere-to-telomere (T2T-CHM13) human reference genome, we map the genome-wide distribution and hierarchical organization of this state. We detect extensive chromatin accessibility remodeling, with more than 12,000 differentially accessible regions in myoblasts and marked attenuation of this state upon terminal differentiation. Remodeling predominantly affects intronic and distal intergenic regions enriched in noncoding and repeat-proximal sequences, indicating redistribution of regulatory accessibility beyond promoter-centered regulation. At the chromosome scale, accessibility losses cluster within megabase domains enriched in heterochromatin- and nucleolus-associated regions, revealing coordinated reorganization of nuclear architecture. No reproducible accessibility changes occur within the D4Z4 repeat array or canonical DUX4 target loci, demonstrating that early architectural remodeling in FSHD myoblasts is largely uncoupled from DUX4-driven programs. These findings define a transient architectural chromatin accessibility state that emerges in proliferating FSHD myoblasts and is largely resolved upon terminal differentiation. Our work supports a model in which disruption of higher-order genome organization represents a stage-restricted determinant of disease susceptibility.",
+    "species_latin": "Homo sapiens",
+    "species_en": "human",
+    "species_zh": "人",
+    "takeaway": "ATAC-seq揭示FSHD增殖期成肌细胞存在阶段特异性染色质可及性重塑，终末分化后基本消退。",
+    "conclusion": "FSHD增殖期成肌细胞出现逾1.2万个差异可及区域，主要位于内含子及远端基因间区，染色体尺度上可及性丢失集中于异染色质和核仁相关兆碱基结构域；D4Z4重复阵列及经典DUX4靶位点未见可重复变化，提示早期结构重塑基本独立于DUX4程序，属阶段限制性易感因素。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43250005",
+    "title": "Essential oils of Cymbopogon citratus, Lavandula dentata, and Salvia rosmarinus as eco-friendly alternatives to synthetic acaricides against Tetranychus urticae",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "PloS one",
+    "authors": "Chafiki S, Oukarroum A, Qessaoui R, El Assri S, Lahchimi H, Alouani M, El Arroussi H, Elaini R, Bouharroud R.",
+    "publish_date": "2026-12-28",
+    "added_at": "2026-12-30",
+    "url": "https://europepmc.org/article/MED/43250005",
+    "doi": "10.1371/journal.pone.0364884",
+    "pmid": "43250005",
+    "abstract": "In this study, we investigated the acaricidal activity of essential oils (EOs) extracted from Salvia rosmarinus Spenn., Lavandula dentata L., and Cymbopogon citratus (DC.) Stapf, against the two-spotted spider mite Tetranychus urticae Koch (Acari: Tetranychidae) under laboratory and greenhouse conditions on tomato plants (Solanum lycopersicum L.). The EOs were extracted from the leaves of the three plants by hydro-distillation. The in vitro acaricidal activity of EOs on T. urticae adults was assessed using the leaf dip bioassay. The results showed that the EOs of three plants exhibited significant mortality of T. urticae in a dose-dependent manner. EOs of C. citratus were highly toxic to adults, with a lower LD50 (LD50 = 0.656 µL/mL) than the other treatments. Under greenhouse conditions, the application of EOs reduced the incidence and the severity of T. urticae on tomato plants compared to the control. C. citratus EOs were the most efficient, showing an average of 60% and 12.80% for incidence and severity, respectively. However, untreated plants were the most infested, showing the highest incidence and severity values (100% and 75.20%, respectively). The principal component analysis confirmed that C. citratus is the most effective candidate both in vitro and in vivo, thanks to its position in the oxygenated monoterpenes quadrant. Moreover, the application of EOs may present phytotoxic properties to the plants themselves. The results showed that none of the EOs tested caused significant damage to any of the tested plants compared to the control. These findings highlight the potential of the EOs from the plant tested as an effective and environmentally friendly alternative for controlling T. urticae.",
+    "species_latin": "Tetranychus urticae",
+    "species_en": "two-spotted spider mite",
+    "species_zh": "二斑叶螨",
+    "takeaway": "三种植物精油对二斑叶螨有剂量依赖性杀螨活性，柠檬草精油效果最佳且对番茄无显著药害。",
+    "conclusion": "柠檬草、齿叶薰衣草和迷迭香精油均能显著降低二斑叶螨成虫存活率，其中柠檬草精油LD50最低（0.656 µL/mL），温室中使番茄受害发生率与严重度降至60%和12.80%，且未对植株造成明显药害，可作为合成杀螨剂的环保替代。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43245290",
     "title": "An MSN-Based Delivery System Enhances the Leaf-to-Base Transport and In Planta Efficacy of the Targeted Fungicide L-Val-PCA",
     "type": "paper",
@@ -52,6 +130,35 @@
     "llm_enhanced": true
   },
   {
+    "id": "news-20261227-8e31efc86a",
+    "title": "Experts call for a national shift towards pesticide management",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "New Age BD",
+    "authors": "",
+    "publish_date": "2026-12-27",
+    "added_at": "2026-12-30",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc2xzTGVKYzBiZUtUZHhhNTc0WEl6Nlpxa2t1aDJBQlhTUlVMRXhGdXZTdUluYnRGbHNjNDBrX2o1VVFMWnVESTFKdVVwMVNLTUdzb2wyQ2RvelR2TTlfY3RaTTFsTnFtTS10WEo2OHFYU0pHSVF1d2V1VUJraTUwWnlDRUJxOElIQTVVMjhpc2RaRnVLTGNGNnVITklWNWllQlNUZEx5cXNLSUJBcDVDbA?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "专家呼吁国家层面从农药使用转向农药管理",
+    "conclusion": "该文为观点性呼吁，主张国家政策应由单纯农药使用转向系统化农药管理，但未提供具体机制或实证数据。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43244466",
     "title": "Neonicotinoid insecticides in crapemyrtle pollen following treatment for crapemyrtle bark scale (Hemiptera: Eriococcidae) create hazards for flower-visiting insects",
     "type": "paper",
@@ -97,6 +204,32 @@
     "species_zh": "德国小蠊",
     "takeaway": "美国东部德国小蠊对呋虫胺抗性普遍存在，但多数种群仍达EPA药效标准，抗性可经选择小幅上升。",
     "conclusion": "呋虫胺抗性与残留喷雾药效呈正相关，但与饵剂药效无关，可能因饵剂致死迅速；单轮亚致死选择可使抗性升高至4倍。呋虫胺持续有效依赖综合害虫管理以延缓抗性发展。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43250646",
+    "title": "Design and synthesis of 1,2,4-triazine hybrids as insect growth regulators targeting Spodoptera littoralis: biological profiles, molecular docking simulations and preliminary field assessment",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Bioorganic chemistry",
+    "authors": "Ghaith EA, Ali HA, Ismail MA, El Salam MA.",
+    "publish_date": "2026-12-26",
+    "added_at": "2026-12-30",
+    "url": "https://europepmc.org/article/MED/43250646",
+    "doi": "10.1016/j.bioorg.2026.110982",
+    "pmid": "43250646",
+    "abstract": "Insect growth regulators (IGRs) offer a promising strategy to overcome the traditional resistance challenges in cotton leafworm control. The development of new spatially acting IGRs is critical for effective pest control in agriculture. Consequently, we disclosed numerous triazine analogues and screened them for mortality against 3rd instar cotton leafworms, Spodoptera littoralis. Laboratory bioassays identified compounds 8, 4, 6, and 11 as potent leads, exhibiting LC50 values of 39.24, 53.48, 73.01, and 100.29 mg/L, respectively, approaching the potency of the commercial standard cyromazine (LC50 = 29.10 mg/L). Conversely, scaffold 1 exhibited marginal activity, underscoring the critical role of fused and binary rings in driving biological performance. Furthermore, exposure of the larvae to cyromazine and hybrids, 8, 4, 6, and 11, resulted in significant AChE inhibition of 50.47%, 44.00%, 28.49%, 17.35%, and 9.92%, respectively. Also, significantly disrupted metabolic and digestive enzymes, including amylase, trehalase, invertase, and chitinase, alongside substantial alterations in total protein and lipid profiles. Additionally, biological assessments confirmed latent toxicity, marked by prolonged larval and pupal durations, reduced pupal weight, elevated deformities, impaired adult emergence, and substantial reductions in fecundity, fertility, and lifespan. To ensure field efficacy against cotton foliage, hybrid 8 was formulated to achieve an outstanding population reduction of 93.88%. Subsequently, molecular docking delineated favorable binding conformations and key noncovalent interactions within active sites of S4V9L5, A0A9P0MZ32 and G3CM71 receptors. In addition, molecular dynamics simulations were employed to complement the docking predictions, providing critical atomic-level insights into the conformational fluctuations, atomic mobility, and overall thermodynamic stability of the complexed systems. These findings pave the path for subsequent design, structural refinement, and advancement of 1,2,4-triazine frameworks as potent insecticidal agents.",
+    "species_latin": "Spodoptera littoralis",
+    "species_en": "cotton leafworm",
+    "species_zh": "斜纹夜蛾",
+    "takeaway": "合成1,2,4-三嗪杂合体对斜纹夜蛾三龄幼虫具杀虫活性，化合物8田间防效达93.88%。",
+    "conclusion": "三嗪杂合体通过抑制乙酰胆碱酯酶、干扰代谢与消化酶及蛋白脂质代谢，产生迟发性毒性，降低化蛹率、羽化率与繁殖力；分子对接与动力学模拟揭示其与靶标受体的稳定结合，为新型昆虫生长调节剂设计提供依据。",
     "keywords": [
       "新型杀虫剂"
     ],
@@ -241,6 +374,35 @@
     "via": "Google News:en",
     "link_kind": "",
     "llm_enhanced": true
+  },
+  {
+    "id": "manual-20261230-nyuwa-t2t-10k",
+    "title": "Nat Commun | 徐涛/何顺民团队构建NyuWa Global 10K资源，基于T2T基因组实现人类遗传变异的全面解析",
+    "type": "wechat",
+    "boards": [
+      "t2t"
+    ],
+    "source": "梅斯医学",
+    "authors": "",
+    "publish_date": "2026-12-24",
+    "added_at": "2026-12-30",
+    "url": "https://www.medsci.cn/article/show_article.do?id=9dd39e1706ee",
+    "doi": "",
+    "pmid": "",
+    "abstract": "中国科学院生物物理研究所徐涛、何顺民团队提出基于T2T的人类基因组资源NyuWa Global 10K，整合NyuWa-CN、1KGP、HGDP、SGDP共10,457名个体的全基因组测序数据，建立可同时检出13类遗传变异的分析框架。共识别2.132亿个高质量变异，其中251万个位于T2T特异区域，并构建纳入复杂变异的T2T单倍型参考panel与基于T2T的调控注释。",
+    "species_latin": "Homo sapiens",
+    "species_en": "human",
+    "species_zh": "人",
+    "takeaway": "以完整T2T参考为底座重分析万人级WGS数据，使重复序列与复杂变异可直接用于变异填补、调控注释与GWAS定位。",
+    "conclusion": "NyuWa Global 10K把T2T基因组从“完整序列”转化为可用的群体遗传资源，在T2T特异区新检出大量变异，并鉴定出11.6万余个与7,238种表型相关的重复序列变异，为基因组研究向T2T过渡提供分析与注释框架。",
+    "keywords": [
+      "T2T基因组",
+      "NyuWa Global 10K",
+      "人类遗传变异",
+      "单倍型参考panel",
+      "重复序列变异",
+      "结构变异"
+    ]
   },
   {
     "id": "pmid-43245823",
@@ -1051,6 +1213,37 @@
     "llm_enhanced": true
   },
   {
+    "id": "manual-20261230-cmed-cmgna-luf-epf",
+    "title": "RNA干扰介导的CmGNA沉默与虱螨脲协同增强昆虫病原真菌对稻纵卷叶螟的致病力",
+    "type": "wechat",
+    "boards": [
+      "cmed",
+      "insecticide"
+    ],
+    "source": "生物通",
+    "authors": "",
+    "publish_date": "2026-12-18",
+    "added_at": "2026-12-30",
+    "url": "https://n.ebiotrade.com/newsf/2026-12/20261218000133636.htm",
+    "doi": "",
+    "pmid": "",
+    "abstract": "该文介绍 Journal of Agriculture and Food Research 上关于稻纵卷叶螟（Cnaphalocrocis medinalis）的研究：沉默几丁质合成通路基因CmGNA的RNAi与昆虫生长调节剂虱螨脲（lufenuron）协同，可显著提高绿僵菌、白僵菌等昆虫病原真菌对该虫的毒力。协同处理破坏表皮超微结构、降低几丁质含量、诱导氧化应激，导致幼虫死亡率升高并抑制体重、化蛹与成虫羽化。",
+    "species_latin": "Cnaphalocrocis medinalis",
+    "species_en": "rice leaffolder",
+    "species_zh": "稻纵卷叶螟",
+    "takeaway": "RNAi靶向几丁质合成基因与虱螨脲、昆虫病原真菌三者联用，为稻纵卷叶螟的RNAi-生物农药组合防控提供了可操作的增效路径。",
+    "conclusion": "CmGNA沉默与虱螨脲协同可削弱稻纵卷叶螟表皮屏障并加剧氧化胁迫，从而增强昆虫病原真菌的侵染与致死效果。",
+    "keywords": [
+      "稻纵卷叶螟",
+      "CmGNA",
+      "RNA干扰",
+      "虱螨脲",
+      "昆虫病原真菌",
+      "几丁质",
+      "生物防治"
+    ]
+  },
+  {
     "id": "pmid-43233743",
     "title": "Genome-wide identification of the BBX gene family in Physalis pruinosa and functional characterization of PpBBX16 in cold tolerance through PpHY5 interaction",
     "type": "paper",
@@ -1448,6 +1641,36 @@
     ],
     "via": "EuropePMC;PubMed",
     "llm_enhanced": true
+  },
+  {
+    "id": "manual-20261230-sd56-aphid-cytc",
+    "title": "农学院韩小强教授团队在棉蚜杀虫剂新靶标发现与作用机制研究取得新进展",
+    "type": "wechat",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "石河子大学农学院",
+    "authors": "",
+    "publish_date": "2026-12-16",
+    "added_at": "2026-12-30",
+    "url": "https://nxy.shzu.edu.cn/2026/1216/c11589a239619/page.htm",
+    "doi": "",
+    "pmid": "",
+    "abstract": "石河子大学韩小强团队以天然萜类化合物tschimganin为先导优化获得新型萜类酯化合物SD56，对棉蚜的LC50为0.407 mg/L。研究结合转录组测序、DARTS-MS、分子模拟与定点突变，确定细胞色素c（AgCytC）为SD56的作用靶标（KD为2.46 μmol/L，关键残基Y47、Y49、W60、Y68），并发现其降低ATP含量与线粒体膜电位、破坏线粒体结构，干扰能量代谢。",
+    "species_latin": "Aphis gossypii",
+    "species_en": "cotton aphid",
+    "species_zh": "棉蚜",
+    "takeaway": "把昆虫线粒体可溶性电子传递蛋白细胞色素c作为杀蚜剂作用靶标，为新型杀虫剂先导挖掘开辟了线粒体能量代谢这一新方向。",
+    "conclusion": "SD56通过靶向AgCytC干扰棉蚜线粒体能量代谢发挥杀虫作用，田间防效与啶虫脒相当且对蜜蜂、小鼠急性毒性低，具备进一步开发潜力。",
+    "keywords": [
+      "新型杀虫剂",
+      "作用靶标",
+      "细胞色素c",
+      "线粒体能量代谢",
+      "棉蚜",
+      "萜类化合物",
+      "抗性治理"
+    ]
   },
   {
     "id": "pmid-43216575",
@@ -1911,6 +2134,35 @@
     "via": "Google News:en",
     "link_kind": "",
     "llm_enhanced": true
+  },
+  {
+    "id": "manual-20261230-lep-sexchrom-review",
+    "title": "鳞翅目昆虫性染色体的起源与演化",
+    "type": "wechat",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "浙江大学学报（农业与生命科学版）",
+    "authors": "",
+    "publish_date": "2026-12-15",
+    "added_at": "2026-12-30",
+    "url": "https://www.academax.com/ZDXBNSB/doi/10.3785/j.issn.1008-9209.2025.02.131",
+    "doi": "",
+    "pmid": "",
+    "abstract": "该综述系统梳理鳞翅目昆虫性染色体的起源与演化研究进展，讨论性染色体的两种起源假说、W染色体的三种起源模式（Z染色体转换、Z染色体与常染色体融合等）以及“快速Z效应”对Z染色体演化的影响。文章指出鳞翅目是拥有最多染色体水平基因组的动物类群之一，为ZW型雌性异配系统的演化研究提供了独特模型。",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "把W染色体的三种起源模式与“快速Z效应”并置，为鳞翅目性别决定机制解析和基于性别的害虫防控提供演化框架。",
+    "conclusion": "鳞翅目性染色体多次独立起源，W染色体可经Z染色体转换、Z-常染色体融合等不同路径形成，“快速Z效应”进一步塑造Z染色体演化，相关认识可为性别决定机制研究与害虫防治策略提供理论基础。",
+    "keywords": [
+      "昆虫性别决定",
+      "鳞翅目",
+      "性染色体",
+      "W染色体",
+      "快速Z效应",
+      "性染色体起源"
+    ]
   },
   {
     "id": "pmid-43238519",
@@ -5237,6 +5489,35 @@
       "HiFi",
       "超长读长",
       "人类基因组"
+    ]
+  },
+  {
+    "id": "manual-20261230-chicken-diploid-t2t",
+    "title": "科研进展!Cell Reports | 中心徐洛浩课题组解析鸡二倍体T2T基因组",
+    "type": "wechat",
+    "boards": [
+      "t2t"
+    ],
+    "source": "西南大学科学中心种质创制大科学中心",
+    "authors": "",
+    "publish_date": "2026-12-01",
+    "added_at": "2026-12-30",
+    "url": "https://zzcz.swu.edu.cn/info/1132/2433.htm",
+    "doi": "",
+    "pmid": "",
+    "abstract": "西南大学徐洛浩课题组以家系（trio）测序结合PacBio HiFi、ONT超长读长与Pore-C技术，构建单倍型解析的二倍体鸡基因组GGswu2，全基因组仅残留14个缺口，并新解析超过50 Mb此前无法组装的复杂区域，补全W染色体及近端着丝粒染色体短臂。测序样本为一只雌性雏鸡（父本大宁河鸡、母本南川鸡）。",
+    "species_latin": "Gallus gallus",
+    "species_en": "chicken",
+    "species_zh": "鸡",
+    "takeaway": "从“坍缩单倍型”升级为单倍型解析的二倍体T2T，首次让鸡W染色体与近端着丝粒短臂的复杂区域进入可比较分析范围。",
+    "conclusion": "接近完整的二倍体鸡基因组GGswu2为鸟类基因组演化、等位基因差异与结构变异研究提供了二倍体参考，也补齐了此前缺失的W染色体与短臂复杂序列。",
+    "keywords": [
+      "T2T基因组",
+      "二倍体基因组",
+      "单倍型解析",
+      "鸡基因组",
+      "W染色体",
+      "Pore-C"
     ]
   },
   {
