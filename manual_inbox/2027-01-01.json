@@ -1,0 +1,89 @@
+[
+  {
+    "id": "manual-20270101-lotus-japonicus-t2t",
+    "title": "Nat. Commun.崖州湾实验室杨维才/刘慧茹/王海峰团队整合T2T基因组与单核转录组揭示百脉根结瘤调控新因子",
+    "type": "wechat",
+    "boards": [
+      "t2t"
+    ],
+    "source": "贝纳基因（崖州湾实验室成果解读）",
+    "authors": "",
+    "publish_date": "2026-12-29",
+    "added_at": "2027-01-01",
+    "url": "https://www.benagen.com/sys-nd/450.html",
+    "doi": "",
+    "pmid": "",
+    "abstract": "研究完成豆科模式植物百脉根（Lotus japonicus）Gifu 与 MG20 两套无缺口端粒到端粒基因组（552.11 Mb 与 573.88 Mb，各 6 条染色体端粒到端粒），填补约 10.6 Mb 组装缺口、新增 362.9 Mb 序列，并分别新定义或校正 5,159 与 9,295 个基因注释。结合 bulk RNA-seq 与 50,923 个单细胞核转录组定位接种后 48 h 的稀有早期共生响应细胞状态，经毛状根实验验证 LjSYN1、LjSYN2 参与结瘤发育，并搭建多组学平台 LotusDB。",
+    "species_latin": "Lotus japonicus",
+    "species_en": "Lotus japonicus",
+    "species_zh": "百脉根",
+    "takeaway": "豆科模式植物首次获得双材料无缺口 T2T 基因组，扩展共生基因空间并把候选调控因子推进到功能验证层面。",
+    "conclusion": "两套 T2T 组装解析了约 22.8 Mb 染色体重排及其区域转录分化，LjSYN1 与 LjSYN2 被证实参与根瘤早期建立，LotusDB 为豆科共生研究提供可复用数据平台。",
+    "keywords": [
+      "T2T",
+      "无缺口基因组",
+      "百脉根",
+      "Lotus japonicus",
+      "单细胞核转录组",
+      "根瘤共生"
+    ]
+  },
+  {
+    "id": "manual-20270101-medfly-dsx-reporter",
+    "title": "基于 dsx 内含子性别特异性剪接构建地中海果蝇雄性特异性荧光报告系统",
+    "type": "wechat",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "生物通",
+    "authors": "",
+    "publish_date": "2026-12-19",
+    "added_at": "2027-01-01",
+    "url": "https://n.ebiotrade.com/newsf/2026-12/20261219031834643.htm",
+    "doi": "",
+    "pmid": "",
+    "abstract": "研究利用保守的 doublesex（dsx）基因性别特异性可变剪接，将截短的 dsx 内含子构建到荧光报告基因中，获得仅在雄性表达 DsRed、同时组成型表达 GFP 的地中海实蝇（Ceratitis capitata）品系。三个独立纯合转基因品系的荧光表型均符合预期且与性别完全一致，RNA-seq 显示工程化内含子剪接具明显性别偏向，雄性特异 DsRed 信号最早在蛹期即可检出。",
+    "species_latin": "Ceratitis capitata",
+    "species_en": "Mediterranean fruit fly",
+    "species_zh": "地中海实蝇",
+    "takeaway": "保守 dsx 剪接元件足以驱动稳定雄性特异标记，为果实蝇类不育昆虫技术（SIT）的遗传性别鉴定提供可复用策略。",
+    "conclusion": "dsx 内含子介导的性别特异剪接可实现雄性特异荧光报告，但信号强度弱于既往基于 transformer 的雌性特异品系，自动化性别分离与系统可扩展性仍待验证。",
+    "keywords": [
+      "性别决定",
+      "doublesex",
+      "dsx",
+      "性别特异性剪接",
+      "地中海实蝇",
+      "不育昆虫技术"
+    ]
+  },
+  {
+    "id": "manual-20270101-world-pesticide-2026-12",
+    "title": "《世界农药》2026年第12期：天维菌素B对小菜蛾的作用特性及亚致死效应等",
+    "type": "wechat",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "中国农药工业网（《世界农药》）",
+    "authors": "",
+    "publish_date": "2026-12-28",
+    "added_at": "2027-01-01",
+    "url": "https://www.ccpia.com.cn/sjnyqikan/85556.html",
+    "doi": "",
+    "pmid": "",
+    "abstract": "新一期《世界农药》刊出多项杀虫剂研究：新型大环内酯类杀虫剂天维菌素 B 对小菜蛾触杀与渗透毒力显著强于阿维菌素（LD50 0.072 μg/头、LC50 0.543 mg/L），但无根部内吸活性；LC20 处理使 F0 代单雌产卵量由 60.83 粒降至 41.21 粒，并显著压低 F1 代孵化率、化蛹率、羽化率与内禀增长率。同期还载有基于 RNAi 的第四代生物农药专利分析、纳米与真菌农药质量评价标准解读、氯虫苯甲酰胺·溴虫氟苯双酰胺悬浮剂助剂筛选等。",
+    "species_latin": "Plutella xylostella",
+    "species_en": "diamondback moth",
+    "species_zh": "小菜蛾",
+    "takeaway": "天维菌素 B 具强触杀与渗透活性、无内吸性，亚致死剂量即可跨代抑制小菜蛾种群增长。",
+    "conclusion": "天维菌素 B 的亚致死效应通过延长幼虫历期与雌成虫寿命、降低孵化率/化蛹率/羽化率及雌性比来压低 F1 代种群增长，可为其开发、科学使用与抗性治理提供理论依据。",
+    "keywords": [
+      "新型杀虫剂",
+      "天维菌素B",
+      "大环内酯",
+      "亚致死效应",
+      "小菜蛾",
+      "RNAi生物农药"
+    ]
+  }
+]
