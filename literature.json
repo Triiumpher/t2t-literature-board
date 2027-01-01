@@ -1,5 +1,317 @@
 [
   {
+    "id": "pmid-43158180",
+    "title": "Collision Cross Sections and Primary Sequence Information of Non-Covalent Protein Complexes Studied by Integrated Collision-Induced Dissociation and Ion Mobility",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Journal of mass spectrometry : JMS",
+    "authors": "Rathore D, Aboufazeli F, Hage DS, Dodds ED.",
+    "publish_date": "2027-01-01",
+    "added_at": "2027-01-01",
+    "url": "https://europepmc.org/article/MED/43158180",
+    "doi": "10.1002/jms.70137",
+    "pmid": "43158180",
+    "abstract": "The use of mass spectrometry for the structural analysis of non-covalent protein complexes is usually limited to determining subunit composition and stoichiometry and often does not include primary structure characterization. Here, we describe a method in which top down proteomics is combined with native mass spectrometry, as enabled by an integration of tandem mass spectrometry and ion mobility. The goal is to perform mass-mapping at every level of protein organization (i.e., complex, sub-complex, and subunit); amino acid sequence analysis; and ion-neutral collision cross section (CCS) measurements for the intact complex and for constituent subunits of varying charges and conformations. This is accomplished by directly infusing the protein samples under native-like conditions and subjecting the mass-selected oligomer to collision-induced dissociation, both before and after ion mobility separation, leading to fragmentation of the released subunit from the activated complex. Various model proteins are analyzed by this approach under similar experimental conditions and on the same instrument platform, including both homogeneous and heterogeneous non-covalent protein complexes ranging from 11 to 60 kDa (oligomeric masses). For each protein assembly, b- and y-type product ions are obtained upon covalent dissociation and fragmentation of collisionally released subunits, giving up to 44% sequence coverage. CCS measurements are used to reveal multiple conformations for the native-like precursor complex, the activated precursor complex, and the constituent subunits released via collision-induced dissociation. The ability to capture several types of information at multiple levels of protein complex structure makes this a uniquely information-rich method that can be employed to study protein interactomics.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "结合碰撞诱导解离与离子迁移质谱，可在天然条件下同时获取非共价蛋白复合物的序列信息与碰撞截面。",
+    "conclusion": "该方法将自上而下蛋白质组学与天然质谱整合，可在复合物、亚复合物和亚基多个层级实现质量映射、氨基酸序列分析及碰撞截面测定，获得最高44%的序列覆盖度，并揭示前体复合物及解离亚基的多种构象，为蛋白质相互作用组研究提供信息丰富的手段。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43121941",
+    "title": "In-Depth Interaction Proteomics Defines Global GABA&lt;sub&gt;A&lt;/sub&gt; Receptor Interactome and Reveals Novel Receptor Associated Proteins",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "International journal of biological sciences",
+    "authors": "Chen M, Koopmans F, Gonzalez-Lozano MA, Smit AB, Li KW.",
+    "publish_date": "2027-01-01",
+    "added_at": "2027-01-01",
+    "url": "https://europepmc.org/article/MED/43121941",
+    "doi": "10.7150/ijbs.132239",
+    "pmid": "43121941",
+    "abstract": "GABA A receptors (GABA A Rs) are pentameric ligand-gated ion channels that mediate the vast majority of fast inhibitory synaptic transmission in the brain. Their functional diversity and distinct pharmacological properties stem from variations in subunit composition, as well as dynamic interactions with auxiliary and scaffolding proteins. However, the combinatorial complexity of native receptor assemblies, coupled with the low endogenous abundance of many candidate interactors, has posed a major obstacle to achieving a comprehensive, molecular-level characterization of the native GABA A R protein complex. To address this, we conducted a systematic, large-scale mapping of GABA A R protein networks using the high-sensitivity, quantitative mass spectrometry-based interaction proteomics approach. Each immunoprecipitation yielded tens to hundreds of significantly enriched proteins, enabling the reconstruction of subunit-resolved receptor interactomes. GABA A R subunits and key adhesion molecules were robustly identified that tightly clustered within the interaction networks. The intersection of Gabra1, Gabrb2/3, Gabrg2, Nlgn2, and Lhfpl4 interactomes revealed six novel interactors, Gpc1, Gpc6, Sdc4, Camkv, Rack1, Srrm2. The novel interactors were also present in Gabra3 immunoprecipitate. The association of Camkv and Gpc1 with GABA A R were validated using co-expression and co-immunoprecipitation assays in heterologous systems. Camkv knockdown in primary hippocampal neuronal cultures resulted in a marked decrease in surface-expressed GABA A R indicating a specific role for Camkv in regulating GABA A R trafficking to, or stabilization at, the plasma membrane.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "用高灵敏定量互作蛋白质组学绘制GABA_A受体互作网络，发现Camkv等新互作蛋白并证实其调控受体膜表面表达。",
+    "conclusion": "研究系统重建了亚基分辨的GABA_A受体互作组，鉴定出Gpc1、Gpc6、Sdc4、Camkv、Rack1、Srrm2六个新互作蛋白；其中Camkv与受体结合，其敲低显著降低海马神经元表面GABA_A受体水平，提示Camkv参与受体向质膜转运或膜上稳定。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43052660",
+    "title": "Prediction of Human-Virus Protein-Protein Interactions",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Methods in molecular biology (Clifton, N.J.)",
+    "authors": "Ye X, Li Y, Huang T.",
+    "publish_date": "2027-01-01",
+    "added_at": "2027-01-01",
+    "url": "https://europepmc.org/article/MED/43052660",
+    "doi": "10.1007/978-1-0716-5695-2_16",
+    "pmid": "43052660",
+    "abstract": "Human-Virus Protein-Protein Interactions (HV-PPIs) are the core mechanisms underlying viral invasion of host cells, completion of the viral life cycle, and induction of pathological responses. Predicting HV-PPIs in higher accuracy is of great significance for elucidating viral pathogenic mechanisms, developing antiviral drugs, and designing vaccines. However, traditional experimental methods such as Yeast Two-Hybrid (Y2H) and Affinity Purification-Mass Spectrometry (AP-MS) face bottlenecks including low throughput, high cost, high false positive rates, and incomplete data in the identification of cross-species interactions. In recent years, computational biology approaches, especially deep learning-based multimodal fusion frameworks, have emerged as the primary driving force for accelerating HV-PPIs prediction. This review systematically summarizes the latest advances in the field of HV-PPIs prediction, elaborates on key aspects such as data construction, feature engineering, deep learning architectures, and performance evaluation, summarizes the technical essentials, advantages, and limitations of existing methods, discusses the development trends of the field by integrating representative research findings from recent years, and serves as a reference for future investigations in this domain.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述人-病毒蛋白互作预测的计算方法，重点梳理数据构建、特征工程与深度学习融合框架。",
+    "conclusion": "传统Y2H和AP-MS实验受限于通量低、成本高、假阳性高及数据不全，而计算生物学尤其是深度学习多模态融合框架已成为加速人-病毒蛋白互作预测的主要动力；本文系统总结数据构建、特征工程、模型架构与性能评估等关键环节，为阐明致病机制、开发抗病毒药物和设计疫苗提供参考。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-42955675",
+    "title": "Comparative Analysis of Hyperparameter Optimization Strategies for RNA-RNA Interaction Prediction",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Methods in molecular biology (Clifton, N.J.)",
+    "authors": "Jaganath B, Varadarajan S.",
+    "publish_date": "2027-01-01",
+    "added_at": "2027-01-01",
+    "url": "https://europepmc.org/article/MED/42955675",
+    "doi": "10.1007/978-1-0716-5567-2_8",
+    "pmid": "42955675",
+    "abstract": "RNA-RNA interactions (RRIs) play a fundamental role in numerous biological processes, including gene regulation, viral replication, and RNA-based therapeutics. In recent years, deep learning approaches have emerged as powerful tools for predicting RRIs, offering improved performance over traditional computational methods. This study presents a comprehensive comparative analysis of hyperparameter optimization strategies in deep learning models for RNA-RNA interaction prediction. We evaluate prominent architectures, including Convolutional Neural Networks (CNNs), Long Short-Term Memory (LSTM) networks, hybrid LSTM-CNN models, attention-based Transformers, and Graph Neural Networks (GNNs), in conjunction with optimization techniques such as Genetic Algorithms, Bayesian Optimization, random search, and transfer learning. The comparison is conducted using benchmark RRI datasets, considering performance metrics such as precision, recall, F1-score, computational efficiency, and convergence behavior. Additionally, we analyze feature representation strategies, including sequence encoding, secondary structure integration, and thermodynamic properties, and examine their interaction with hyperparameter configurations. The results highlight the strengths and limitations of different optimization strategies across model architectures, providing insights into their impact on prediction accuracy, generalizability, and training efficiency. This study serves as a guide for selecting appropriate deep learning and hyperparameter optimization frameworks for RNA interactome analysis, paving the way for more scalable and robust RRI prediction systems.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "系统比较多种深度学习架构与超参数优化策略在RNA-RNA相互作用预测中的表现与效率。",
+    "conclusion": "不同深度学习架构与超参数优化策略各有优劣，其与序列编码、二级结构及热力学特征表示的搭配会显著影响预测精度、泛化能力和训练效率，可为RNA相互作用组分析选择合适框架提供参考。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-42955673",
+    "title": "A Hybrid of LSTM-CNN for RNA-RNA Interaction Prediction",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Methods in molecular biology (Clifton, N.J.)",
+    "authors": "Kanchanapalli L, Varadarajan S.",
+    "publish_date": "2027-01-01",
+    "added_at": "2027-01-01",
+    "url": "https://europepmc.org/article/MED/42955673",
+    "doi": "10.1007/978-1-0716-5567-2_6",
+    "pmid": "42955673",
+    "abstract": "RNA-RNA interactions (RRIs) are fundamental to a wide array of cellular functions, including the regulation of gene expression, RNA splicing, and viral genome replication. Accurate prediction of these interactions is essential for understanding RNA-mediated regulatory mechanisms and advancing RNA-targeted therapeutic development. In this study, we investigate a hybrid deep learning model that synergistically combines Long Short-Term Memory (LSTM) networks and Convolutional Neural Networks (CNNs) to enhance the prediction accuracy of RRIs. The LSTM component captures long-range dependencies and sequential context inherent in RNA sequences, while the CNN component effectively extracts local spatial patterns from sequence and secondary structure features. By integrating these complementary capabilities, the proposed hybrid model achieves improved precision and recall compared to existing state-of-the-art methods. Training and evaluation were performed on benchmark RRI datasets, demonstrating superior computational efficiency and robustness. Additionally, we incorporate feature importance visualization techniques, providing interpretability and biological insights into the predictive factors driving RNA interactions. This hybrid LSTM-CNN architecture presents a powerful framework for analyzing RNA interactomes, contributing valuable tools for biomedical research and RNA therapeutics design.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "提出LSTM-CNN混合深度学习模型预测RNA-RNA相互作用，精度与召回率优于现有方法。",
+    "conclusion": "LSTM捕捉RNA序列的长程依赖与顺序上下文，CNN提取序列及二级结构的局部模式，二者互补使模型在基准数据集上精度、召回率和计算效率均优于现有方法，并通过特征重要性可视化增强可解释性，为RNA互作组分析与RNA靶向治疗设计提供工具。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-42734768",
+    "title": "Decoding Nano-Bio Interactions: Gene Regulatory Networks in Advanced Drug Loading",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Methods in molecular biology (Clifton, N.J.)",
+    "authors": "Alvani A, Mottaghi-Dastjerd N, Ghorbani A, Gholami A, Pazhoohesh Z.",
+    "publish_date": "2027-01-01",
+    "added_at": "2027-01-01",
+    "url": "https://europepmc.org/article/MED/42734768",
+    "doi": "10.1007/978-1-0716-5539-9_28",
+    "pmid": "42734768",
+    "abstract": "Conventional treatments often face challenges such as the limited ability to penetrate the blood-brain barrier (BBB). The Doxorubicin-loaded graphene oxide/magnetite (DOX/GO/Fe 3 O 4 ) nanocomplex offers a promising platform due to GO's high surface area and pH-sensitive release, and Fe 3 O 4 's magnetic properties. This protocol describes the methodology for evaluating the cytotoxicity of free DOX versus the DOX/GO/Fe 3 O 4 nanocomplex in the A-172 glioblastoma cell line, followed by advanced bioinformatics analysis to identify gene networks and indirect pathways that enhance the nanomaterial's biocompatibility. The methodology integrates the MTT assay, real-time PCR for apoptosis genes (Casp3, Bax, and Bcl-2), and advanced analysis, including protein-protein interaction (PPI) networking, clustering, and promoter motif analysis. The analysis indicated that miR-92a-2-5p is a potential therapeutic target for preventing myocardial damage and enhancing biocompatibility. The findings highlight key regulatory pathways that indirectly boost nanodrug biocompatibility through the modulation of secondary components like miRNAs and cellular stress mechanisms.",
+    "species_latin": "Homo sapiens",
+    "species_en": "human",
+    "species_zh": "人",
+    "takeaway": "以A-172胶质母细胞瘤细胞比较游离DOX与DOX/GO/Fe3O4纳米复合物毒性，结合生物信息学揭示miR-92a-2-5p等间接调控通路提升生物相容性。",
+    "conclusion": "该方案整合MTT、凋亡基因实时PCR与PPI网络、聚类及启动子基序分析，发现miR-92a-2-5p是潜在治疗靶点，可通过调控miRNA及细胞应激等次级组分间接增强纳米药物生物相容性，为跨越血脑屏障的纳米递送提供机制线索。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43257703",
+    "title": "Phytochemical Analysis and Insecticidal Activities of Artemisia maritima Against Aphis craccivora (Hemiptera: Aphididae) Under Laboratory and Greenhouse Conditions",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Chemistry & biodiversity",
+    "authors": "Reddy SGE, Chauhan N.",
+    "publish_date": "2027-01-01",
+    "added_at": "2027-01-01",
+    "url": "https://europepmc.org/article/MED/43257703",
+    "doi": "10.1002/cbdv.72091",
+    "pmid": "43257703",
+    "abstract": "Aphis craccivora Koch is a major sucking pest of leguminous crops that affects growth and yield. Indiscriminate application of synthetic insecticides for controlling aphids has led to resistance, harming natural enemies and the environment. In this study, Artemisia maritima ethanolic extract (AME) and its fractions prepared from different altitudes/stages were screened for their toxicity against aphids under laboratory and greenhouse conditions. AME was found to be more effective against A. craccivora when the plant material was collected at a lower altitude in September (LC 50 = 4131.89 mg/L) and a higher altitude in August (LC 50 = 4164.67 mg/L), coinciding with the peak vegetative/maturity stage. Among the fractions, the n-hexane fraction reported promising toxicity to A. craccivora (LC 50 = 613.91 mg/L) after 96 h compared to the butanol and ethyl acetate fractions (LC 50 = 1034.1-1056.8 mg/L). The combination of AME + neem oil at a higher concentration (5000 + 5000 mg/L) recorded 96% mortality after 96 h, followed by AME + neembaan (5000 + 5000 mg/L) (86% mortality). Higher concentrations of AME significantly inhibited acetylcholinesterase in aphids. However, glutathione S-transferase, carboxylesterase, and mixed-function oxidase enzymes were induced. AME at 30 000 mg/L was more effective against A. craccivora on cowpea under greenhouse.",
+    "species_latin": "Aphis craccivora",
+    "species_en": "cowpea aphid",
+    "species_zh": "豆蚜",
+    "takeaway": "海滨蒿乙醇提取物及其正己烷组分对豆蚜有显著毒杀作用，与印楝油联用可增效。",
+    "conclusion": "海滨蒿提取物对豆蚜的毒力受采集海拔、月份和生育期影响，正己烷组分毒力最强；与印楝油或印楝制剂联用可显著提高死亡率，其作用机制涉及抑制乙酰胆碱酯酶并诱导解毒酶，温室条件下对豇豆上的豆蚜亦有效。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43256626",
+    "title": "Flavonoids, Chromenes, and Benzoic Acids From Piper mastersianum C.DC. (Piperaceae) With Multi-Target Larvicidal Activity Against Aedes aegypti (Culicidae)",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Chemistry & biodiversity",
+    "authors": "da Silva CVA, de Souza TA, Lins JDS, da Costa MLL, Roque RA, da Silva FMA, Tavares JF, Koolen HHF, de Oliveira AC.",
+    "publish_date": "2027-01-01",
+    "added_at": "2027-01-01",
+    "url": "https://europepmc.org/article/MED/43256626",
+    "doi": "10.1002/cbdv.72097",
+    "pmid": "43256626",
+    "abstract": "Aedes aegypti, the dengue vector, exhibits increasing resistance to insecticides, necessitating control alternatives. In this study, seven compounds isolated from the aerial parts of Piper mastersianum were evaluated for larvicidal activity, oxidative stress, enzymatic responses, neurotoxicity, and in silico interaction. All compounds showed larvicidal activity against Ae. aegypti larvae, with LC 50 values ranging from 48.5 to 57.8 µg/mL. Exposure induced increased hydrogen peroxide production, lipid peroxidation, protein oxidation, and activation of the enzymes superoxide dismutase, catalase, and glutathione S-transferase, indicating oxidative imbalance and an antioxidant response. Compounds 1, 2, and 7 did not alter acetylcholinesterase activity, whereas compounds 3, 4, 5, and 6 inhibited it, suggesting neurotoxicity. Molecular docking suggested higher affinity of these active compounds (3, 4, 5, and 6) for the catalytic gorge of the enzyme, outperforming the reference control (α-cypermethrin). Thus, compounds from P. mastersianum stand out as promising botanical larvicides possessing a dual mode of action through enzymatic neurotoxicity and oxidative stress induction.",
+    "species_latin": "Aedes aegypti",
+    "species_en": "yellow fever mosquito",
+    "species_zh": "埃及伊蚊",
+    "takeaway": "从Piper mastersianum分离的7种化合物对埃及伊蚊幼虫有杀灭活性，兼具氧化应激与神经毒性双重机制。",
+    "conclusion": "7种化合物均对埃及伊蚊幼虫具杀幼虫活性（LC50 48.5–57.8 µg/mL），可诱导过氧化氢升高、脂质与蛋白氧化及抗氧化酶激活；其中化合物3–6抑制乙酰胆碱酯酶，分子对接显示其与酶催化口袋亲和力高于α-氯氰菊酯，提示氧化失衡与酶性神经毒性双重作用模式。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43217701",
+    "title": "Transfluthrin Resistance as Risk for Mosquitoborne Disease Control using Spatial Emanators",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Emerging infectious diseases",
+    "authors": "Kokkas E, Jones J, Weetman D, Lycett G, Paine MJI, Anastasaki E, Martins WF, Hill T, Cowlishaw R, Anthousi A, Colman F, Ismail H, Logan RAE, Milonas P, Vontas J, Ranson H, Lees RS, Grigoraki L.",
+    "publish_date": "2027-01-01",
+    "added_at": "2027-01-01",
+    "url": "https://europepmc.org/article/MED/43217701",
+    "doi": "10.3201/eid3301.260783",
+    "pmid": "43217701",
+    "abstract": "Transfluthrin-based spatial repellents are the most operationally advanced supplementary intervention to contact insecticides for malaria control. Yet, fundamental questions remain regarding their entomological mode of action and the extent to which widely circulating resistance mechanisms might compromise their performance. Our multilevel investigation, which includes toxicity bioassays, metabolism assays, and behavioral tests, provides strong functional evidence that resistance to contact pyrethroid insecticides affects mosquitoes' toxic and behavioral responses to transfluthrin. We show that target-site mutations and P450 enzymes can confer transfluthrin resistance. Furthermore, resistant mosquitoes showed reduced flight activation and blood-feeding inhibition compared with sensitive mosquitoes; those responses correlated with resistance intensity. Our findings indicate a risk for operational failure of transfluthrin-based spatial emanators in areas that have mosquitoes with high pyrethroid resistance. That risk must be urgently considered to guide evidence-based deployment of transfluthrin emanators and accelerate development of spatial emanators that have alternative modes of action.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "接触性拟除虫菊酯抗性会削弱蚊虫对四氟苯菊酯的毒性与行为反应，威胁空间驱避器防控效果。",
+    "conclusion": "靶标位点突变和P450酶可介导四氟苯菊酯抗性；抗性蚊虫的飞行激活与吸血抑制均减弱，且与抗性强度相关。在拟除虫菊酯高抗地区，四氟苯菊酯空间驱避器存在失效风险，需据此指导部署并加快开发替代作用机制产品。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43170873",
+    "title": "Synthesis, Characterization, and Application of Hollow Mesoporous Silica Nanoparticles (HMSNs) as pH-Responsive Nanocarriers for Pesticide Nanoformulation",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Methods in molecular biology (Clifton, N.J.)",
+    "authors": "Zhou N, Zhao Y.",
+    "publish_date": "2027-01-01",
+    "added_at": "2027-01-01",
+    "url": "https://europepmc.org/article/MED/43170873",
+    "doi": "10.1007/978-1-0716-5715-7_8",
+    "pmid": "43170873",
+    "abstract": "As important chemical or biological agents in agricultural production, pesticides are often underutilized due to loss or degradation during application. Inorganic nanomaterials-based pesticide delivery systems can impart unique properties to pesticides, thereby increasing their utilization efficiency. Here, we describe a pH-responsive pesticide nanoformulation that utilizes hollow mesoporous silica nanoparticles (HMSNs) as a nanocarrier. The pesticide prochloraz is loaded into HMSNs by the impregnation method and combined with ZnO quantum dots (ZnO QDs) through electrostatic interactions. ZnO QDs serve as both response elements for stimulus release and prochloraz enhancers. The constructed pH-responsive nanopesticide system described here effectively targets rice plant blast disease sites and releases prochloraz and Zn 2+ with synergistic antibacterial effects. The nanopesticide formulation also improves the photostability, deposition, absorption, and conduction ability of prochloraz.",
+    "species_latin": "Oryza sativa",
+    "species_en": "Rice",
+    "species_zh": "水稻",
+    "takeaway": "以中空介孔二氧化硅载咪鲜胺并复合ZnO量子点，构建pH响应纳米农药，可靶向水稻稻瘟病位点协同释放。",
+    "conclusion": "该纳米农药系统利用ZnO量子点作为pH响应释放元件和咪鲜胺增效剂，能在稻瘟病位点释放咪鲜胺与Zn2+产生协同抗菌作用，同时提升咪鲜胺的光稳定性、沉积、吸收与传导能力，从而提高农药利用效率。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43262606",
+    "title": "Product Context Reframes Aquatic Toxicity and Structural Alerts of Pesticides",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Environmental science & technology",
+    "authors": "Wang Q, Zhang Y, Chen L, Mu H, Zhou H, Wu X, Li S, Bu Y, Wu B.",
+    "publish_date": "2026-12-31",
+    "added_at": "2027-01-01",
+    "url": "https://europepmc.org/article/MED/43262606",
+    "doi": "10.1021/acs.est.6c09009",
+    "pmid": "43262606",
+    "abstract": "Differences in toxicity between pesticide formulations and their active ingredients complicate product-level hazard assessment. However, proprietary formulation compositions limit systematic investigation. To address this gap, we used acute toxicity data for Raphidocelis subcapitata, Daphnia magna, and Danio rerio to develop Toxicity Prediction and Structural Alert Identification (TPSAI), an interpretable machine-learning framework with complementary pathways for active ingredients and formulated products. The formulated-product pathway incorporates formulation type and active-ingredient concentration. 5-Fold cross-validation under record-level random splitting yielded mean test R2 values of 0.576-0.714. In matched prediction scenarios, predicted E(L)C50 values for formulations and their active ingredients differed by more than 3.16-fold in 70.4% of the 734 observed species-specific active ingredient-formulation combinations. Under recorded product conditions, residual uncertainty left the contrast direction unresolved for 295 of 297 records within both models' applicability domains. For interpolation-supported pesticide products registered in China, all point predictions were classified as moderately or highly toxic, and every residual-based interval crossed at least one hazard-category boundary. The analysis identified 562 distinct structural alerts (SAs) across 750 species-SA records. Of 2520 comparisons between formulation types and SAs, 15 met the core criteria. The TPSAI therefore supports product-context aquatic toxicity screening within its applicability domain and identifies structural hypotheses for experimental evaluation.",
+    "species_latin": "Raphidocelis subcapitata",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "构建TPSAI机器学习框架，结合制剂类型与有效成分浓度预测农药水生毒性并识别结构警示。",
+    "conclusion": "制剂与其有效成分的预测毒性在多数组合中差异超过3.16倍，说明产品情境显著改变毒性评估；模型可支持适用域内的产品级水生毒性筛查，并提出待实验验证的结构警示假设。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43262576",
+    "title": "Inferring a novel insecticide resistance metric and exposure variability in mosquito bioassays across Africa",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "PLoS computational biology",
+    "authors": "Denz A, Kont MD, Sanou A, Churcher TS, Lambert B.",
+    "publish_date": "2026-12-31",
+    "added_at": "2027-01-01",
+    "url": "https://europepmc.org/article/MED/43262576",
+    "doi": "10.1371/journal.pcbi.1015048",
+    "pmid": "43262576",
+    "abstract": "Malaria claims approximately 500,000 lives each year, and insecticide-treated nets (ITNs), which kill mosquitoes that transmit the disease, remain the most effective intervention. However, resistance to pyrethroids, the primary insecticide class used in ITNs, has risen dramatically in Africa, making it difficult to assess the current public health impact of pyrethroid-ITNs. Past work has modelled the relation between pyrethroid susceptibility measured in discriminating-dose susceptibility bioassays and ITN effectiveness in experimental hut trials. Here, we introduce a new predictive approach that accounts for heterogeneity in insecticide resistance within wild mosquito populations, for example, due to genetic variability, by incorporating data from newly recommended intensity-dose susceptibility bioassays. We fit our mathematical model to a comprehensive data set that combines discriminating dose bioassays from all over Africa, intensity dose bioassays from Burkina Faso, and concurrent experimental hut trials. Our analysis estimates location- and insecticide-specific variation in resistance heterogeneity in Burkina Faso and quantifies differences in insecticide exposure in bioassays and experimental huts. By providing a mechanistic understanding of these experimental data, our approach could be integrated into malaria transmission models to account for the public health impact of insecticide resistance detected by surveillance programmes.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "结合区分剂量与强度剂量生物测定数据建模，量化非洲蚊虫抗性异质性及暴露差异。",
+    "conclusion": "该模型纳入野生蚊群抗性异质性，估计布基纳法索不同地点和杀虫剂的抗性异质性差异，并量化生物测定与实验小屋中杀虫剂暴露的差别，可为疟疾传播模型纳入监测抗性的公共卫生影响提供机制依据。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261231-557bd6876c",
     "title": "Review Maps Pesticide Evidence on Parkinson’s and Later-Life Neurological Disease",
     "type": "news",
@@ -87,6 +399,84 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43259377",
+    "title": "Residue levels and dietary risk assessment of deltamethrin, dinotefuran and its metabolites in cabbage under open field conditions",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Journal of environmental science and health. Part. B, Pesticides, food contaminants, and agricultural wastes",
+    "authors": "Xu S, Hu J.",
+    "publish_date": "2026-12-30",
+    "added_at": "2027-01-01",
+    "url": "https://europepmc.org/article/MED/43259377",
+    "doi": "10.1080/03601234.2026.2784378",
+    "pmid": "43259377",
+    "abstract": "To evaluate the residue levels and dietary risks of deltamethrin, dinotefuran, and its metabolites (UF and DN) in cabbage, supervised field trials with a commercial formulation (20% oil dispersion (OD), 5% deltamethrin + 15% dinotefuran) were conducted in 12 representative regions across China in accordance with the recommended Good Agricultural Practices (GAP) (recommended dose of 60 g a.i. ha -1 , sprayed once, and pre-harvest interval (PHI) of 10 d). The mean recoveries of the four analytes ranged from 77% to 94%, with relative standard deviations ≤ 8.8%, and the limit of quantification (LOQ) was 0.01 mg kg -1 for each compound. The terminal residues of deltamethrin and dinotefuran in cabbage across the 12 regions were ≤ 0.034 and ≤ 0.020 mg kg -1 on the recommended PHI (10 d), respectively, both of which fell below the corresponding maximum residue limits (MRLs) established in China. Risk quotients (RQs) were applied to assess dietary exposure, and both chronic and acute RQ values were found to be below 100%. Accordingly, the application of the 20% OD formulation to cabbage under the recommended GAP poses an acceptable risk to Chinese consumers. These findings support the rational use supervision and pesticide registration of deltamethrin and dinotefuran in cabbage.",
+    "species_latin": "Brassica oleracea",
+    "species_en": "cabbage",
+    "species_zh": "甘蓝",
+    "takeaway": "中国12地甘蓝田间试验显示，溴氰菊酯与呋虫胺及其代谢物残留低于限量，膳食风险可接受。",
+    "conclusion": "按推荐良好农业规范施用20%油悬浮剂后，甘蓝中溴氰菊酯和呋虫胺残留均低于中国最大残留限量，急性和慢性膳食风险商均低于100%，表明该用药方案对中国消费者风险可接受，可为农药登记与合理使用监管提供依据。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43258773",
+    "title": "Nanoformulation Reduces Metribuzin Bioaccumulation and Accelerates Elimination With Limited Effects on Earthworms Toxicity",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Environmental pollution (Barking, Essex : 1987)",
+    "authors": "Cardoso BC, Takeshita V, de Werk Pinácio C, Munhoz-Garcia GV, Fraceto LF, Tornisielo VL.",
+    "publish_date": "2026-12-30",
+    "added_at": "2027-01-01",
+    "url": "https://europepmc.org/article/MED/43258773",
+    "doi": "10.1016/j.envpol.2026.129823",
+    "pmid": "43258773",
+    "abstract": "Herbicides account for nearly 54% of global pesticide use and strongly affect soil ecosystems. Nanoformulations may reduce application rates and improve delivery, but their effects on non-target soil organisms remain poorly understood. We assessed the toxicity of nanoencapsulated metribuzin (PCL-MTZ) in the soil bioindicator Eisenia andrei, compared with its commercial analogue (MTZ). Acute and chronic toxicity were evaluated using two formulations at five environmentally relevant application rates (120-1920 g a.i. ha -1 ), plus an untreated control. Bioaccumulation was evaluated at 120 g a.i. ha -1 over five time points (1-21 days after exposure) using radiometric techniques to calculate the bioaccumulation factor (BAF). Acute, chronic, and bioaccumulation assays used 10 earthworms per 500 g soil, 15 per 800 g, and 8 per 400 g per replicate, respectively. Across all tested doses, biomass loss ranged from 24 to 46%, with significantly greater biomass reduction for PCL-MTZ at some concentrations, whereas reproduction reduction ranged from 3.9 to 8.4% and did not differ significantly between formulations. Peak recovery of 14 C-derived radioactivity in earthworms at 7 DAE reached 0.22% of the applied dose for MTZ and 0.13% for PCL-MTZ, representing approximately 41% lower uptake with the nanoformulation. Across all sampling times, the mean BAF was 1.14 for PCL-MTZ and 2.17 for conventional MTZ, corresponding to an approximately 47% lower BAF for the nanoformulation, while apparent elimination of metribuzin-derived radioactivity was 20.8 percentage points higher for PCL-MTZ. Enzymatic biomarkers indicated mild and time-dependent oxidative stress responses, with catalase being more responsive than superoxide dismutase, and PCL-MTZ generally maintained activities closer to control levels than MTZ. Overall, PCL-MTZ did not increase metribuzin toxicity to E. andrei under the tested conditions and was associated with lower bioaccumulation and enhanced elimination relative to conventional metribuzin. These findings provide new insights into the ecotoxicological behavior of nanoformulated herbicides in non-target soil organisms.",
+    "species_latin": "Eisenia andrei",
+    "species_en": "red wiggler",
+    "species_zh": "赤子爱胜蚓",
+    "takeaway": "纳米包封嗪草酮降低蚯蚓体内富集并加快清除，毒性未增加。",
+    "conclusion": "在测试条件下，纳米包封嗪草酮对赤子爱胜蚓的急慢性毒性未高于常规制剂，生物富集因子降低约47%，表观清除率提高20.8个百分点，氧化应激更接近对照，提示纳米制剂可减少非靶标土壤生物暴露。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43258702",
+    "title": "Endocytosis and apoptosis involved in Bacillus thuringiensis Vip3Aa toxin killing mechanism in Helicoverpa armigera",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Insect biochemistry and molecular biology",
+    "authors": "Liu L, Wang L, Zhang M, Wang C, Yang Y, He YZ.",
+    "publish_date": "2026-12-30",
+    "added_at": "2027-01-01",
+    "url": "https://europepmc.org/article/MED/43258702",
+    "doi": "10.1016/j.ibmb.2026.104725",
+    "pmid": "43258702",
+    "abstract": "Bacillus thuringiensis (Bt) is a widely used bacterial entomopathogen that produces a variety of insecticidal toxins, some of which are deployed in insect-resistant transgenic crops. The Vip3Aa toxin is vital for controlling many key lepidopteran pests, yet its killing mechanism is not fully understood. Here, we investigated the roles of endocytosis and apoptosis in Vip3Aa toxicity in the cotton bollworm Helicoverpa armigera. We found that ingestion of Vip3Aa upregulates the expression of endocytosis- and apoptosis-related genes in the larval midgut. Vip3Aa is rapidly internalized into midgut epithelial cells after binding to the brush border membrane. Chlorpromazine (CPZ), a commonly used pharmacological inhibitor of clathrin-mediated endocytosis (CME), reduced both the internalization and insecticidal activity of Vip3Aa, whereas inhibitors of caveolin-dependent endocytosis and macropinocytosis had no significant effect. Importantly, inhibiting apoptosis, either pharmacologically with the pan-caspase inhibitor Z-VAD-FMK or genetically by knocking out apoptotic protease-activating factor 1 (APAF1), also decreased larval susceptibility to Vip3Aa. Furthermore, inhibition of CME with CPZ attenuated Vip3Aa-induced TUNEL-positive signals in the midgut, supporting a sequential endocytosis-apoptosis killing mechanism for this toxin. Our findings provide in vivo evidence that CME and APAF1-dependent apoptosis contribute to Vip3Aa toxicity, and may guide strategies to enhance and prolong the field efficacy of this important Bt toxin.",
+    "species_latin": "Helicoverpa armigera",
+    "species_en": "cotton bollworm",
+    "species_zh": "棉铃虫",
+    "takeaway": "Vip3Aa经网格蛋白介导内吞进入棉铃虫中肠细胞并激活APAF1依赖的凋亡，从而杀虫。",
+    "conclusion": "Vip3Aa结合中肠刷状缘膜后经网格蛋白介导内吞进入上皮细胞，随后引发APAF1依赖的细胞凋亡；抑制内吞或凋亡均降低幼虫敏感性，且抑制内吞可减弱凋亡信号，表明内吞—凋亡序贯机制是Vip3Aa杀虫的关键，可为提升该Bt毒素田间效力提供思路。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "manual-20261231-hucho-near-t2t",
     "title": "中国水产科学研究院长江所在川陕哲罗鲑基因组研究方面取得新进展",
     "type": "wechat",
@@ -143,6 +533,35 @@
     "via": "Google News:en",
     "link_kind": "",
     "llm_enhanced": true
+  },
+  {
+    "id": "manual-20270101-lotus-japonicus-t2t",
+    "title": "Nat. Commun.崖州湾实验室杨维才/刘慧茹/王海峰团队整合T2T基因组与单核转录组揭示百脉根结瘤调控新因子",
+    "type": "wechat",
+    "boards": [
+      "t2t"
+    ],
+    "source": "贝纳基因（崖州湾实验室成果解读）",
+    "authors": "",
+    "publish_date": "2026-12-29",
+    "added_at": "2027-01-01",
+    "url": "https://www.benagen.com/sys-nd/450.html",
+    "doi": "",
+    "pmid": "",
+    "abstract": "研究完成豆科模式植物百脉根（Lotus japonicus）Gifu 与 MG20 两套无缺口端粒到端粒基因组（552.11 Mb 与 573.88 Mb，各 6 条染色体端粒到端粒），填补约 10.6 Mb 组装缺口、新增 362.9 Mb 序列，并分别新定义或校正 5,159 与 9,295 个基因注释。结合 bulk RNA-seq 与 50,923 个单细胞核转录组定位接种后 48 h 的稀有早期共生响应细胞状态，经毛状根实验验证 LjSYN1、LjSYN2 参与结瘤发育，并搭建多组学平台 LotusDB。",
+    "species_latin": "Lotus japonicus",
+    "species_en": "Lotus japonicus",
+    "species_zh": "百脉根",
+    "takeaway": "豆科模式植物首次获得双材料无缺口 T2T 基因组，扩展共生基因空间并把候选调控因子推进到功能验证层面。",
+    "conclusion": "两套 T2T 组装解析了约 22.8 Mb 染色体重排及其区域转录分化，LjSYN1 与 LjSYN2 被证实参与根瘤早期建立，LotusDB 为豆科共生研究提供可复用数据平台。",
+    "keywords": [
+      "T2T",
+      "无缺口基因组",
+      "百脉根",
+      "Lotus japonicus",
+      "单细胞核转录组",
+      "根瘤共生"
+    ]
   },
   {
     "id": "pmid-43254615",
@@ -299,6 +718,35 @@
     ],
     "via": "EuropePMC;PubMed",
     "llm_enhanced": true
+  },
+  {
+    "id": "manual-20270101-world-pesticide-2026-12",
+    "title": "《世界农药》2026年第12期：天维菌素B对小菜蛾的作用特性及亚致死效应等",
+    "type": "wechat",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "中国农药工业网（《世界农药》）",
+    "authors": "",
+    "publish_date": "2026-12-28",
+    "added_at": "2027-01-01",
+    "url": "https://www.ccpia.com.cn/sjnyqikan/85556.html",
+    "doi": "",
+    "pmid": "",
+    "abstract": "新一期《世界农药》刊出多项杀虫剂研究：新型大环内酯类杀虫剂天维菌素 B 对小菜蛾触杀与渗透毒力显著强于阿维菌素（LD50 0.072 μg/头、LC50 0.543 mg/L），但无根部内吸活性；LC20 处理使 F0 代单雌产卵量由 60.83 粒降至 41.21 粒，并显著压低 F1 代孵化率、化蛹率、羽化率与内禀增长率。同期还载有基于 RNAi 的第四代生物农药专利分析、纳米与真菌农药质量评价标准解读、氯虫苯甲酰胺·溴虫氟苯双酰胺悬浮剂助剂筛选等。",
+    "species_latin": "Plutella xylostella",
+    "species_en": "diamondback moth",
+    "species_zh": "小菜蛾",
+    "takeaway": "天维菌素 B 具强触杀与渗透活性、无内吸性，亚致死剂量即可跨代抑制小菜蛾种群增长。",
+    "conclusion": "天维菌素 B 的亚致死效应通过延长幼虫历期与雌成虫寿命、降低孵化率/化蛹率/羽化率及雌性比来压低 F1 代种群增长，可为其开发、科学使用与抗性治理提供理论依据。",
+    "keywords": [
+      "新型杀虫剂",
+      "天维菌素B",
+      "大环内酯",
+      "亚致死效应",
+      "小菜蛾",
+      "RNAi生物农药"
+    ]
   },
   {
     "id": "pmid-43251216",
@@ -1486,6 +1934,35 @@
     ],
     "via": "EuropePMC;PubMed",
     "llm_enhanced": true
+  },
+  {
+    "id": "manual-20270101-medfly-dsx-reporter",
+    "title": "基于 dsx 内含子性别特异性剪接构建地中海果蝇雄性特异性荧光报告系统",
+    "type": "wechat",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "生物通",
+    "authors": "",
+    "publish_date": "2026-12-19",
+    "added_at": "2027-01-01",
+    "url": "https://n.ebiotrade.com/newsf/2026-12/20261219031834643.htm",
+    "doi": "",
+    "pmid": "",
+    "abstract": "研究利用保守的 doublesex（dsx）基因性别特异性可变剪接，将截短的 dsx 内含子构建到荧光报告基因中，获得仅在雄性表达 DsRed、同时组成型表达 GFP 的地中海实蝇（Ceratitis capitata）品系。三个独立纯合转基因品系的荧光表型均符合预期且与性别完全一致，RNA-seq 显示工程化内含子剪接具明显性别偏向，雄性特异 DsRed 信号最早在蛹期即可检出。",
+    "species_latin": "Ceratitis capitata",
+    "species_en": "Mediterranean fruit fly",
+    "species_zh": "地中海实蝇",
+    "takeaway": "保守 dsx 剪接元件足以驱动稳定雄性特异标记，为果实蝇类不育昆虫技术（SIT）的遗传性别鉴定提供可复用策略。",
+    "conclusion": "dsx 内含子介导的性别特异剪接可实现雄性特异荧光报告，但信号强度弱于既往基于 transformer 的雌性特异品系，自动化性别分离与系统可扩展性仍待验证。",
+    "keywords": [
+      "性别决定",
+      "doublesex",
+      "dsx",
+      "性别特异性剪接",
+      "地中海实蝇",
+      "不育昆虫技术"
+    ]
   },
   {
     "id": "pmid-43212678",
