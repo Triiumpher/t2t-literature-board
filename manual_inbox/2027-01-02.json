@@ -1,0 +1,31 @@
+[
+  {
+    "id": "manual-20270102-alphafold-kinome",
+    "title": "AlphaFold推出新模型：绘制细胞内部路线图，推进虚拟细胞，获得诺奖团队湿实验验证",
+    "type": "wechat",
+    "boards": [
+      "ppi"
+    ],
+    "source": "生物世界（新浪财经镜像）",
+    "authors": "",
+    "publish_date": "2026-12-12",
+    "added_at": "2027-01-02",
+    "url": "https://cj.sina.com.cn/articles/view/6724296984/190cca11801901f4ex",
+    "doi": "",
+    "pmid": "",
+    "abstract": "2026 年 12 月 10 日谷歌 DeepMind 发布基于 AlphaFold3 的新模型 AlphaFold Kinome，把激酶、全长靶蛋白与关键化学辅因子放在三维空间中共同建模，预测激酶对底物蛋白的磷酸化调控关系并给出置信度，从静态结构预测迈向细胞信号网络。模型与 EMBL-EBI 合作在 AlphaFold 数据库开放覆盖人类及小鼠、果蝇、线虫、芽殖酵母、裂殖酵母 6 个物种的 1.5 亿余条激酶信号预测，非商业研究免费使用；在 372 种人类激酶测试中已知激酶通常进入前 12 位，优于传统多肽湿实验筛选的前 33 位，并在裂殖酵母 Ark1 关闭实验中获新靶标去磷酸化的实验支持。",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "蛋白互作预测从单结构走向互作网络：AlphaFold Kinome 以结构建模优先排序激酶-底物互作，首次在多靶点评测中超过湿实验多肽筛选。",
+    "conclusion": "AlphaFold Kinome 可用于给激酶-底物互作候选排序、压缩实验验证范围，并在活体酵母中获得若干此前未知调控关系的支持；但预测仅用于确定实验优先级，具体调控关系仍需湿实验确认。",
+    "keywords": [
+      "蛋白互作预测",
+      "AlphaFold3",
+      "AlphaFold Kinome",
+      "激酶-底物互作",
+      "互作网络",
+      "深度学习"
+    ]
+  }
+]
