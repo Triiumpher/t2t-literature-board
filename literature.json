@@ -312,6 +312,35 @@
     "llm_enhanced": true
   },
   {
+    "id": "news-20261231-29d7bcd1c4",
+    "title": "China boosts use of artificial intelligence and gene editing in pesticide industry",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "TV BRICS",
+    "authors": "",
+    "publish_date": "2026-12-31",
+    "added_at": "2027-01-01",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMVNtR3J6RkkzbmJsR05LZDF4NlRnbWlSSURtMzdmRFhNbnV5NTlhTHpORFdzZXY1SVRhVnVJbzRma2syRElXZHp4dmJ4cEhxTnRFV3A5V1BFT0R3cW5QOC1qQkEtcTF0MkJfN0pmRzBfcVB3NVBqZ3ZBamVrWnAybk9RNFZEc09hMXJILVNGZE5yamM1UHgtcVJuMWdpQVdrZEZFQ2p2aHUwcGFYUXVqUg?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "中国推动人工智能与基因编辑在农药产业中的应用",
+    "conclusion": "标题显示中国正加大人工智能和基因编辑在农药产业中的使用力度，但未提供具体技术路径、研究结果或机制信息，无法得出更具体的科学结论。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20261231-557bd6876c",
     "title": "Review Maps Pesticide Evidence on Parkinson’s and Later-Life Neurological Disease",
     "type": "news",
@@ -41565,6 +41594,36 @@
     "link_kind": "doi"
   },
   {
+    "id": "news-20230815-8399d33e59",
+    "title": "Deep transfer learning for inter-chain contact predictions of transmembrane protein complexes",
+    "type": "news",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Nature",
+    "authors": "",
+    "publish_date": "2023-08-15",
+    "added_at": "2027-01-01",
+    "url": "https://doi.org/10.1038/s41467-023-40426-3",
+    "doi": "10.1038/s41467-023-40426-3",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "Deep transfer",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "提出深度迁移学习方法，用于预测跨膜蛋白复合物的链间接触。",
+    "conclusion": "该研究针对跨膜蛋白复合物链间接触预测难题，引入深度迁移学习策略，有望提升此类复合物结构建模的准确性，为膜蛋白相互作用研究提供计算工具。",
+    "keywords": [
+      "蛋白互作预测",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "doi",
+    "journal": "Nature Communications",
+    "llm_enhanced": true
+  },
+  {
     "id": "news-20230803-70626fee48",
     "title": "Susceptibility of Wolbachia mosquito control to temperature shifts",
     "type": "news",
@@ -42405,6 +42464,36 @@
       "en"
     ],
     "via": "Google News:en",
+    "llm_enhanced": true
+  },
+  {
+    "id": "news-20200803-1979923c32",
+    "title": "Wolbachia Inhibits Binding of Dengue and Zika Viruses to Mosquito Cells",
+    "type": "news",
+    "boards": [
+      "sexdet"
+    ],
+    "source": "Frontiers",
+    "authors": "",
+    "publish_date": "2020-08-03",
+    "added_at": "2027-01-01",
+    "url": "https://doi.org/10.3389/fmicb.2020.01750",
+    "doi": "10.3389/fmicb.2020.01750",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "沃尔巴克氏体可抑制登革病毒和寨卡病毒与蚊细胞的结合。",
+    "conclusion": "标题提示沃尔巴克氏体对登革病毒和寨卡病毒感染蚊细胞具有抑制作用，且该作用发生在病毒与蚊细胞结合的环节；具体机制与实验证据需参见正文。",
+    "keywords": [
+      "昆虫性别决定演化机制",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "doi",
+    "journal": "Frontiers in Microbiology",
     "llm_enhanced": true
   },
   {
