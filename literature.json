@@ -1,5 +1,86 @@
 [
   {
+    "id": "news-20270101-55c73e9a36",
+    "title": "2027 Brings New Pesticide Labels, Restrictions, Compliance Requirements",
+    "type": "news",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Madison's Country Q106",
+    "authors": "",
+    "publish_date": "2027-01-01",
+    "added_at": "2027-01-02",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbGpTVUNCNEVIT0ZGQVRSWXE0d01FSlFXYUZNMmc0SzUtb28xc1NydkVOaHVXc0RsWFBUQnBwZUc0THlJQnZNSWxsZVVjUU5UQS1IQ3JqbVpRdmFDYUN6ZUlYc2paYVFYQUVDdHppZjhOb3luX3NLVE1rMTNJVFVsU1Z2WHhteGRBeFJXQk56UmRYSzZTNkxyUkRJd1diXzZKNVd4Qg?oc=5",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "2027年将实施新的农药标签、使用限制与合规要求，涉及农药监管。",
+    "conclusion": "标题提示2027年农药标签、限制措施和合规要求将有新变化，但无摘要，具体内容与科学意义无法确定。",
+    "keywords": [
+      "新型杀虫剂",
+      "全球资讯",
+      "en"
+    ],
+    "via": "Google News:en",
+    "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "title-agapfreereferencegenomefortheornamentalplanttoreniafournieri",
+    "title": "A gap-free reference genome for the ornamental plant Torenia fournieri",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Frontiers in plant science",
+    "authors": "Hu Y, Fan S, Zhang Z, An B, Huang M, Yang H, Zhang L.",
+    "publish_date": "2027-01-01",
+    "added_at": "2027-01-02",
+    "url": "",
+    "doi": "",
+    "pmid": "",
+    "abstract": "",
+    "species_latin": "Torenia fournieri",
+    "species_en": "wishbone flower",
+    "species_zh": "蓝猪耳",
+    "takeaway": "为观赏植物蓝猪耳构建了无间隙参考基因组。",
+    "conclusion": "该研究报道了观赏植物蓝猪耳的完整无间隙参考基因组，可为该物种的基因组学、遗传育种及观赏性状研究提供高质量基础数据。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43263906",
+    "title": "VDG-PPIS: Virtual-Node-Enhanced Dual-Space Equivariant Graph Learning for Protein-Protein Interaction Site Prediction",
+    "type": "paper",
+    "boards": [
+      "ppi"
+    ],
+    "source": "Journal of chemical information and modeling",
+    "authors": "Liu Y, Zhang Z, Jiao Z.",
+    "publish_date": "2027-01-01",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43263906",
+    "doi": "10.1021/acs.jcim.6c03228",
+    "pmid": "43263906",
+    "abstract": "Protein-protein interaction site (PPIS) prediction remains limited by incomplete modeling of three-dimensional geometry and information oversquashing in deep graph models. To address these issues, we developed a virtual-node-enhanced dual-space equivariant graph learning framework for PPIS prediction (VDG-PPIS). It consists of the Euclidean and spherical-harmonic branches coupled through a dual-space gating mechanism, complementing Euclidean distance representations with angular geometric relationships. The routing virtual nodes aggregate global context and alleviate propagation bottlenecks in deep graph networks. A meta-classifier fuses prediction outputs from base models built on handcrafted and SaProt features to generate the final residue-level PPIS prediction probabilities. On the principal benchmark set (Test_60), VDG-PPIS achieved an area under the precision-recall curve (AUPRC) of 0.704 and a Matthews correlation coefficient (MCC) of 0.580. This framework fuses complementary geometric representations and facilitates feature transfer between distant residues.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "VDG-PPIS用双空间等变图学习与虚拟节点预测蛋白互作位点，Test_60上AUPRC达0.704。",
+    "conclusion": "该框架通过欧氏与球谐双分支及双空间门控融合距离与角度几何信息，并借路由虚拟节点聚合全局上下文、缓解深层图网络的信息过挤压，再以元分类器整合手工特征与SaProt特征，提升了残基级互作位点预测性能。",
+    "keywords": [
+      "蛋白互作预测"
+    ],
+    "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43158180",
     "title": "Collision Cross Sections and Primary Sequence Information of Non-Covalent Protein Complexes Studied by Integrated Collision-Induced Dissociation and Ion Mobility",
     "type": "paper",
@@ -48,7 +129,7 @@
     "keywords": [
       "蛋白互作预测"
     ],
-    "via": "EuropePMC",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -74,7 +155,7 @@
     "keywords": [
       "蛋白互作预测"
     ],
-    "via": "EuropePMC",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -100,7 +181,7 @@
     "keywords": [
       "蛋白互作预测"
     ],
-    "via": "EuropePMC",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -178,7 +259,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "EuropePMC",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -230,7 +311,7 @@
     "keywords": [
       "新型杀虫剂"
     ],
-    "via": "EuropePMC",
+    "via": "EuropePMC;PubMed",
     "llm_enhanced": true
   },
   {
@@ -253,6 +334,58 @@
     "species_zh": "水稻",
     "takeaway": "以中空介孔二氧化硅载咪鲜胺并复合ZnO量子点，构建pH响应纳米农药，可靶向水稻稻瘟病位点协同释放。",
     "conclusion": "该纳米农药系统利用ZnO量子点作为pH响应释放元件和咪鲜胺增效剂，能在稻瘟病位点释放咪鲜胺与Zn2+产生协同抗菌作用，同时提升咪鲜胺的光稳定性、沉积、吸收与传导能力，从而提高农药利用效率。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43263280",
+    "title": "Unlocking the potential of African orphan crops for genomic readiness, livelihoods and agroecological services: a structured review",
+    "type": "paper",
+    "boards": [
+      "t2t"
+    ],
+    "source": "Journal of advanced research",
+    "authors": "Fotsidie HG, Ayemele AG, Ngueuyim Nono JK, Yannick Ngaba MJ, Yue W, Aizhong L, Xu J.",
+    "publish_date": "2026-12-31",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43263280",
+    "doi": "10.1016/j.jare.2026.12.025",
+    "pmid": "43263280",
+    "abstract": "BACKGROUND: Global food systems rely on about 30 staple crops, although more than 12,650 edible plant species exist. African orphan crops (AOC) are locally vital but remain neglected by research, markets and policy. AIM: of Review: This structured review evaluates the genomic status of 46 AOC species; characterizes the use-based classification of 95 AOC, the nutritional composition of 16, the production economics of 20 and the agroecological services of 25 species; and identifies the main challenges, policy needs and funding gaps for their valorization. It draws on 111 sources with genomic, transcriptomic or molecular-marker data, retained from 915 records (Web of Science Core Collection and ScienceDirect, 2005-2025, plus grey literature), complemented by targeted species-level searches. KEY SCIENTIFIC CONCEPTS OF REVIEW: Of the 46 species assessed, 21 have a chromosome-scale or telomere-to-telomere assembly and 19 carry gene-trait evidence from the species itself, of which 11 have a functionally validated gene; only three Focal AOC reach Tier 1, while 17 species remain data-poor. Net returns ranged from USD 422-798/ha for Digitaria exilis to USD 5,352-23,202/ha for Allium cepa, against USD 405/ha for Oryza sativa, from single studies not adjusted for purchasing power. Control-referenced enteric methane reductions were located only for Moringa oleifera (14-49%, in vitro) and Lablab purpureus (1%, in vivo); biologically fixed nitrogen reached up to 200 kg N/ha in Vigna subterranea, and aboveground carbon stocks about 37 t C/ha in tree species. Prioritisation analyses show that the species with the strongest agroecological values lack genomic and economic foundations. Recommendations are therefore tied to evidence tiers: translational breeding and seed-system deployment for Tier 1, association mapping in phenotyped African germplasm for Tier 2, and characterised germplasm collections and reference genomes for Tier 3 species of high agroecological value.",
+    "species_latin": "Oryza sativa",
+    "species_en": "Asian rice",
+    "species_zh": "水稻",
+    "takeaway": "综述评估46种非洲孤儿作物的基因组就绪度，发现多数数据匮乏且高生态价值物种缺乏基因组与经济基础。",
+    "conclusion": "46种非洲孤儿作物中仅3种达Tier 1，17种数据贫乏；高农业生态价值物种普遍缺乏基因组与经济证据。建议按证据层级推进：Tier 1开展转化育种与种子体系部署，Tier 2进行关联定位，Tier 3优先建立种质资源与参考基因组。",
+    "keywords": [
+      "T2T 端粒到端粒基因组"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43262409",
+    "title": "Colony-eliminating efficacy of Beauveria bassiana bait with sugarcane bagasse as carrier against Odontotermes formosanus",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "PloS one",
+    "authors": "Lin Y, Huang J, Huang J, Yu W, Jiang L, Zhu Z, Akutse KS.",
+    "publish_date": "2026-12-31",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43262409",
+    "doi": "10.1371/journal.pone.0364925",
+    "pmid": "43262409",
+    "abstract": "Odontotermes formosanus (Shiraki) (Blattodea: Termitidae) severely threatens water conservancy projects, leading to excessive use of chemical insecticides that pose ecological risks. This study aimed to develop an efficient, lower-impact biological control approach using the entomopathogenic fungus Beauveria bassiana. Four organic materials were screened as bait carriers through feeding preference assays. B. bassiana strains were evaluated for virulence against workers and reproductive individuals. Conidial concentration effects on sugarcane bagasse palatability were analyzed using the preference index (PI) and one-way ANOVA. Field efficacy was assessed in three reservoirs in Zhangzhou, China, with an exact binomial test for the elimination of O. formosanus colonies. Sugarcane bagasse was the most preferred carrier (89.6 ± 7.2 mg average intake). B. bassiana strain BJ03 showed the highest virulence under the tested concentration, with 92.0% worker and 86.0% reproductive mortality. A non-monotonic concentration-response relationship was observed in bait consumption and colony-elimination efficacy: the 1 × 109 conidia/mL treatment combined this high laboratory virulence with the highest field colony-elimination efficacy (73.3% apparent colony elimination, 95% CI: 48.1%-90.1%), whereas concentrations ≥ 1 × 1010 conidia/mL reduced bait palatability (PI ≤ -0.63) and field efficacy. This concentration was therefore selected on the basis of the combination of palatability and field efficacy rather than palatability alone. This bait approach valorizes sugarcane bagasse, an agricultural by-product, and achieves colony-eliminating efficacy higher than most previously reported entomopathogenic fungal termite baits. This management strategy shows promise for ecologically sensitive areas such as reservoirs, providing a potential sustainable alternative to chemical insecticides. However, further validation including multi-region trials, non-target safety assessment, and long-term monitoring is required before large-scale deployment.",
+    "species_latin": "Odontotermes formosanus",
+    "species_en": "Formosan subterranean termite",
+    "species_zh": "台湾乳白蚁",
+    "takeaway": "以甘蔗渣为载体、球孢白僵菌BJ03菌株制成诱饵，1×10⁹孢子/mL浓度对台湾乳白蚁田间巢群消除率达73.3%。",
+    "conclusion": "甘蔗渣是台湾乳白蚁最偏好的载体，球孢白僵菌BJ03对工蚁和繁殖蚁均有高毒力；诱饵适口性与田间灭巢效果呈非单调浓度关系，1×10⁹孢子/mL兼顾取食偏好与灭巢效果，浓度过高反而降低适口性和防效。该策略实现农业副产物资源化，为水库等生态敏感区提供替代化学杀虫剂的可持续白蚁防治方案，但尚需多区域试验、非靶标安全评估和长期监测。",
     "keywords": [
       "新型杀虫剂"
     ],
@@ -3534,6 +3667,35 @@
     "via": "Google News:en",
     "link_kind": "",
     "llm_enhanced": true
+  },
+  {
+    "id": "manual-20270102-alphafold-kinome",
+    "title": "AlphaFold推出新模型：绘制细胞内部路线图，推进虚拟细胞，获得诺奖团队湿实验验证",
+    "type": "wechat",
+    "boards": [
+      "ppi"
+    ],
+    "source": "生物世界（新浪财经镜像）",
+    "authors": "",
+    "publish_date": "2026-12-12",
+    "added_at": "2027-01-02",
+    "url": "https://cj.sina.com.cn/articles/view/6724296984/190cca11801901f4ex",
+    "doi": "",
+    "pmid": "",
+    "abstract": "2026 年 12 月 10 日谷歌 DeepMind 发布基于 AlphaFold3 的新模型 AlphaFold Kinome，把激酶、全长靶蛋白与关键化学辅因子放在三维空间中共同建模，预测激酶对底物蛋白的磷酸化调控关系并给出置信度，从静态结构预测迈向细胞信号网络。模型与 EMBL-EBI 合作在 AlphaFold 数据库开放覆盖人类及小鼠、果蝇、线虫、芽殖酵母、裂殖酵母 6 个物种的 1.5 亿余条激酶信号预测，非商业研究免费使用；在 372 种人类激酶测试中已知激酶通常进入前 12 位，优于传统多肽湿实验筛选的前 33 位，并在裂殖酵母 Ark1 关闭实验中获新靶标去磷酸化的实验支持。",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "蛋白互作预测从单结构走向互作网络：AlphaFold Kinome 以结构建模优先排序激酶-底物互作，首次在多靶点评测中超过湿实验多肽筛选。",
+    "conclusion": "AlphaFold Kinome 可用于给激酶-底物互作候选排序、压缩实验验证范围，并在活体酵母中获得若干此前未知调控关系的支持；但预测仅用于确定实验优先级，具体调控关系仍需湿实验确认。",
+    "keywords": [
+      "蛋白互作预测",
+      "AlphaFold3",
+      "AlphaFold Kinome",
+      "激酶-底物互作",
+      "互作网络",
+      "深度学习"
+    ]
   },
   {
     "id": "pmid-43198105",
@@ -9978,6 +10140,58 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43149177",
+    "title": "Acetyl-CoA carboxylase as a potential molecular target associated with matrine-induced lipid metabolic disruption in insects",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Li Z, Nie K, Xu W, Gao C, Gu X, Wang K, Ma Z.",
+    "publish_date": "2026-11-19",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149177",
+    "doi": "10.1016/j.pestbp.2026.107426",
+    "pmid": "43149177",
+    "abstract": "Matrine, a plant-derived quinolizidine alkaloid, is one of the most extensively used botanical insecticides in China. Yet, its molecular targets and mode of action remain elusive. Here, using the pea aphid (Acyrthosiphon pisum) as a model, we systematically investigated the mechanisms driving matrine toxicity. Morphological and ultrastructural observations documented escalating, time-dependent poisoning symptoms, including body discoloration, abdominal deformation or shrinkage, aberrant appendage posturing and dystocia in some individuals. At the subcellular level, matrine induced stepwise alterations in lipid droplets, mitochondria and the rough endoplasmic reticulum. To uncover the biochemical basis of these abnormalities, untargeted metabolomics was performed, revealing extensive metabolic reprogramming. Glycerolipid and glycerophospholipid metabolism emerged as the most profoundly disrupted pathways, accompanied by a marked depletion of key lipid biosynthetic intermediates, particularly dihydroxyacetone phosphate and sn-glycerol-1-phosphate. To identify potential molecular targets, we combined DARTS, molecular docking, and enzyme activity assays, implicating acetyl-CoA carboxylase (ACC) as a promising candidate target of matrine. Molecular docking predicted a favorable interaction between matrine and ACC (-7.2 kcal/mol), while enzyme activity assays demonstrated concentration- and time-dependent inhibition of its activity. Given the high evolutionary conservation of ACC, matrine inhibited ACC activity across five insect species with IC50 values ranging from 24.70 to 86.65 mg/L. Consistent with these findings, matrine markedly reduced lipid accumulation in both cultured insect cells and whole insects. Collectively, these findings suggest that ACC may be a potential molecular target mediating matrine-induced lipid metabolic disruption and insecticidal activity, providing new insights into the mechanisms of matrine toxicity.",
+    "species_latin": "Acyrthosiphon pisum",
+    "species_en": "pea aphid",
+    "species_zh": "豌豆蚜",
+    "takeaway": "以豌豆蚜为模型，发现苦参碱通过抑制乙酰辅酶A羧化酶（ACC）扰乱脂质代谢而杀虫。",
+    "conclusion": "苦参碱引起昆虫形态与亚细胞损伤，代谢组学显示甘油酯和甘油磷脂代谢严重紊乱；DARTS、分子对接与酶活实验表明ACC是其候选靶标，苦参碱呈浓度和时间依赖性抑制ACC，并在五种昆虫中均有效，且降低脂质积累，提示ACC介导其杀虫作用。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43149176",
+    "title": "Dissecting the qualitative and quantitative contributions of CYP9A25 to avermectin resistance in Spodoptera frugiperda",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Shi Y, Cai S, Liu Q, Yang Y, Wu Y.",
+    "publish_date": "2026-11-19",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149176",
+    "doi": "10.1016/j.pestbp.2026.107425",
+    "pmid": "43149176",
+    "abstract": "Cytochrome P450-mediated insecticide resistance has long been associated with overexpression of P450 genes involved in insecticide detoxification. More recently, gain-of-function mutations have been documented in a growing number of cases, most of which also involve overexpression of the affected P450 gene. It remains untested, within a single genetic system, whether a coding change alone of a P450 is sufficient to confer resistance and how much additional resistance is gained when the mutant allele is expressed at a higher level. To address this question, we studied SfCYP9A25, the closest Spodoptera frugiperda ortholog of the validated avermectin-resistance gene SeCYP9A186 in Spodoptera exigua, using biochemical assays and two engineered genetic models. In vitro metabolism assays showed that F116V enabled SfCYP9A25 to metabolize emamectin benzoate and abamectin. CRISPR/Cas9-mediated knock-in of F116V at the endogenous SfCYP9A25 locus conferred 12-fold resistance to emamectin benzoate and 2.5-fold resistance to abamectin without altering transcript abundance. By contrast, piggyBac-mediated overexpression of the same allele in a CYP9A-cluster knockout background increased transcript levels by 9.1-fold in the fat body and 120.3-fold in the midgut and produced 176.9-fold resistance to emamectin benzoate and 45.1-fold resistance to abamectin. These results show that F116V confers moderate avermectin resistance at endogenous expression levels, whereas its elevated expression significantly amplifies the resistance phenotype to high levels. This study provides direct in vivo evidence that qualitative and quantitative alterations operate in concert within the same P450-mediated resistance mechanism: the substitution establishes catalytic competence, and elevated expression of the same allele scales the resistance phenotype.",
+    "species_latin": "Spodoptera frugiperda",
+    "species_en": "fall armyworm",
+    "species_zh": "草地贪夜蛾",
+    "takeaway": "草地贪夜蛾CYP9A25的F116V突变赋予中等阿维菌素抗性，高表达该等位基因则显著放大抗性。",
+    "conclusion": "F116V使SfCYP9A25获得代谢甲维盐和阿维菌素的能力，内源表达下抗性中等；同一等位基因高表达后抗性大幅提升，表明编码突变与表达上调协同作用，分别决定催化能力与抗性强度。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43056402",
     "title": "Applications of computer vision in mosquito-borne diseases: A systematic review",
     "type": "paper",
@@ -10976,6 +11190,32 @@
     ],
     "via": "Google News:en",
     "link_kind": "",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43149182",
+    "title": "Population-specific carboxylesterase-mediated mechanisms and fitness costs associated with enrichment of temephos resistance in Aedes albopictus",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Das S, Das P, Limboo N, Saha A, Tamang A, Saha D.",
+    "publish_date": "2026-11-17",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149182",
+    "doi": "10.1016/j.pestbp.2026.107431",
+    "pmid": "43149182",
+    "abstract": "Temephos remains an effective strategy for controlling Aedes albopictus; however, continued exposure may lead to resistance development, potentially compromising current dengue management strategies. Insecticide resistance may also be associated with fitness costs, affecting mosquito development, reproduction and adult survival. The present study investigated temephos resistance, associated biochemical and molecular responses and resistance-associated fitness-related traits in Ae. albopictus populations from northern West Bengal, India. Temephos susceptibility was assessed in wild populations from Islampur and Dalkhola, followed by one round of experimental enrichment of temephos resistance. Resistance ratio and synergist ratio were determined to assess changes in susceptibility and contribution of metabolic detoxification. Alpha- and beta-esterase activities, expression of CCEae3a and CCEae6a, and altered acetylcholinesterase (AChE) activity were evaluated. Developmental, reproductive, morphological and adult survival traits were subsequently compared between susceptible, wild F1 and temephos-selected F2 populations. Both populations exhibited temephos resistance and an increase in RR50 following resistance enrichment. Synergist bioassays, elevated carboxylesterase activity, increased CCEae3a expression and a low frequency of individuals exhibiting altered AChE activity collectively supported the involvement of carboxylesterase-mediated responses in temephos resistance. Resistance enrichment was associated with population-specific responses and differential fitness-related changes in Ae. albopictus. In Islampur, delayed mean pupation, reduced fecundity and egg hatchability, smaller female wing span and shortened adult longevity were observed, whereas comparatively limited changes were detected in Dalkhola. Overall, the findings reveal population-specific correlative associations among temephos resistance, biochemical and molecular responses and fitness-related traits in Ae. albopictus.",
+    "species_latin": "Aedes albopictus",
+    "species_en": "Asian tiger mosquito",
+    "species_zh": "白纹伊蚊",
+    "takeaway": "印度西孟加拉邦白纹伊蚊经双硫磷抗性富集后，羧酸酯酶介导抗性且适应性代价呈种群特异性。",
+    "conclusion": "白纹伊蚊双硫磷抗性与羧酸酯酶活性升高、CCEae3a表达上调及乙酰胆碱酯酶改变相关；抗性富集后Islampur种群出现化蛹延迟、繁殖力与孵化率下降、雌蚊翅展变小及寿命缩短，Dalkhola种群变化有限，表明抗性机制与适应性代价具有种群特异性。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
@@ -12237,6 +12477,32 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43149172",
+    "title": "Fraxinol exerts larvicidal activity against emerald ash borer (Agrilus planipennis) larvae by inducing gut barrier breakdown and immune dysregulation, facilitating opportunistic Serratia translocation",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Zhang Q, Hao G, Shi H, Wang Z, Su X, Wang H, Li H.",
+    "publish_date": "2026-11-13",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149172",
+    "doi": "10.1016/j.pestbp.2026.107421",
+    "pmid": "43149172",
+    "abstract": "The emerald ash borer (EAB, Agrilus planipennis) is a destructive pest of Fraxinus trees, yet effective strategies for larval control remain scarce. Because Fraxinus mandshurica shows pronounced resistance to EAB, we used comparative metabolomics to identify candidate defensive metabolites associated with this resistance. Here, fraxinol, a coumarin highly enriched in the phloem of resistant Manchurian ash, exhibited insecticidal activity in dietary bioassays, causing progressive mortality reaching 100% by day 42 at 10 mg/g. Histopathological analyses revealed that fraxinol induced severe midgut epithelial cell detachment, cellular vacuolation, and peritrophic matrix degradation. Concurrently, fraxinol perturbed gut microbiota structure, enriching opportunistic Serratia and facilitating its subsequent translocation into the hemolymph. This physical barrier breach and bacterial dissemination initially triggered compensatory host immune defenses, including the Duox-mediated reactive oxygen species (ROS) response, barrier integrity-associated genes (ArrB1, Mesh), antimicrobial peptides, and the IMD signaling cascade. However, prolonged exposure overwhelmed these responses, leading to defense exhaustion and systemic bacterial proliferation. Collectively, these findings reveal that fraxinol drives EAB larval mortality through a combination of direct midgut cytotoxicity and facilitated opportunistic bacteremia, highlighting the gut barrier and microbiota homeostasis as viable targets for sustainable EAB larval management.",
+    "species_latin": "Agrilus planipennis",
+    "species_en": "emerald ash borer",
+    "species_zh": "白蜡窄吉丁",
+    "takeaway": "白蜡树来源香豆素fraxinol可破坏白蜡窄吉丁幼虫肠道屏障并致菌群失调，42天死亡率达100%。",
+    "conclusion": "fraxinol通过直接损伤中肠上皮与围食膜、富集并促使机会性沙雷氏菌入血，初期激活Duox-ROS、IMD及抗菌肽等免疫防御，长期暴露则致防御耗竭和全身菌血症而死亡；肠道屏障与菌群稳态可作为幼虫防控靶点。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-43101856",
     "title": "Multi-toxicant exposure to beauvericin, arsenic trioxide, and glyphosate enhances cytotoxicity and intracellular ROS levels in NIH-3T3 fibroblast cells",
     "type": "paper",
@@ -12912,6 +13178,32 @@
       "新型杀虫剂"
     ],
     "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43149170",
+    "title": "Biological costs associated with metabolic and target-site insecticide resistance in Anopheles gambiae: evidence from the E205D-CYP6P3 and L995F-kdr markers in field populations from Cameroon",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Tchouakui M, Mane N, Elanga-Ndille E, Fotso B, Awoufack M, Ojong Ayamba R, Matchi V, S Wondji C.",
+    "publish_date": "2026-11-11",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149170",
+    "doi": "10.1016/j.pestbp.2026.107419",
+    "pmid": "43149170",
+    "abstract": "Insecticide resistance management is imperative to sustain the effectiveness of vector control tools. While metabolic detoxification and target-site mutations are well described mechanistically, their combined fitness effects across mosquito life stages and implications for transmission and resistance management are less clear. We investigated biological costs of P450-based resistance (E205D-CYP6P3) and the L995F-kdr target-site mutation, alone and together, in a highly pyrethroid-resistant An. gambiae population from Mangoum, Cameroon. Using field-derived and Kisumu-Mangoum hybrid colonies, we measured fecundity, fertility, larval development, pupation timing, adult longevity, Plasmodium falciparum infection, and multi-generational resistance dynamics in the absence of insecticide exposure. E205D-CYP6P3 carriers showed reduced oviposition success, delayed pupation and increased early adult mortality, indicating clear fitness costs of metabolic resistance; larval development and egg viability were largely unaffected. L995F-kdr produced strong early-life penalties with impaired larval progression and elevated adult mortality, but paradoxically conferred advantages during pupation, revealing stage-specific trade-offs. Concurrent carriage of both mutations generally amplified fecundity and early-survival costs, though some compensatory benefits appeared at pupation. Over successive generations without insecticide, L995F-kdr frequencies declined rapidly and were nearly lost by F12, whereas E205D-CYP6P3 decreased more slowly and persisted at intermediate frequencies, suggesting greater persistence of metabolic resistance. P. falciparum assays indicated higher whole-mosquito infection prevalence in E205D heterozygotes but no association detected in head-thorax samples; whether this association extends to actual transmission capacity cannot be determined from the present data, as mosquito-to-host transmission was not directly assessed. These results show mechanism- and stage-dependent fitness costs in An. gambiae, with target-site resistance more reversible than P450-mediated resistance, and support mechanism-tailored, evolution-informed management including rotations, mixtures and next-generation interventions.",
+    "species_latin": "Anopheles gambiae",
+    "species_en": "Gambiae mosquito",
+    "species_zh": "冈比亚按蚊",
+    "takeaway": "喀麦隆冈比亚按蚊中，E205D-CYP6P3与L995F-kdr均带来阶段特异的适合度代价，靶标抗性更易逆转。",
+    "conclusion": "代谢抗性(E205D-CYP6P3)与靶标抗性(L995F-kdr)单独或共存时均产生机制和发育阶段依赖的适合度代价；无杀虫剂选择下L995F-kdr频率迅速下降至F12近乎消失，而E205D-CYP6P3下降较慢并维持中等频率，表明靶标抗性比P450介导抗性更可逆，支持轮换用药等机制定制化管理。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
@@ -13794,6 +14086,84 @@
     ],
     "via": "Google News:en",
     "link_kind": "search",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43149166",
+    "title": "RNAi targeting ABCH disrupts eggshell formation in the cabbage beetle Colaphellus bowringi",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Zhao YL, Wang K, Lu JZ, Tian Z, Liu W, Wang XP.",
+    "publish_date": "2026-11-09",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149166",
+    "doi": "10.1016/j.pestbp.2026.107415",
+    "pmid": "43149166",
+    "abstract": "Understanding the molecular regulation of female reproduction in insects may provide new targets for sustainable pest control. ABCH (ATP-binding cassette transporter subfamily H), a member of the ATP-binding cassette (ABC) transporter family, has been implicated in insect development and pesticide resistance, but its role in reproduction remains poorly understood. Here, we identified two ABCH transcripts in the cabbage beetle Colaphellus bowringi and investigated their combined function in female reproduction. Transcript profiling showed that ABCH was expressed in multiple tissues, including the ovary, and its transcript levels were significantly higher in reproductive females than in diapausing females with arrested ovarian development. Knockdown of ABCH in females destined for reproduction resulted in the production of yellow amorphous masses instead of intact eggs, while ovarian length and width remained unchanged. Hematoxylin-eosin staining further revealed the absence of the eggshell after ABCH knockdown. These phenotypes were reproduced using a second non-overlapping dsRNA. RT-qPCR analysis showed that ABCH knockdown did not significantly alter the expression of representative genes associated with germline development, vitellogenesis, or eggshell formation, supporting the possibility that ABCH is involved in eggshell formation in C. bowringi through a specific mechanism, such as the transport of eggshell forming substances, rather than through the regulation of general ovarian development genes. Hormone treatment further showed that ABCH transcription responded to both 20-hydroxyecdysone and juvenile hormone. Together, these findings identify ABCH as a possible hormone-responsive transporter required for normal eggshell formation and suggest that ABCH may represent a potential target for RNAi-based pest control.",
+    "species_latin": "Colaphellus bowringi",
+    "species_en": "cabbage beetle",
+    "species_zh": "大猿叶虫",
+    "takeaway": "RNAi敲低ABCH使大猿叶虫无法形成完整卵壳，仅产黄色无定形物，提示其是激素响应型卵壳形成相关转运蛋白。",
+    "conclusion": "ABCH在生殖雌虫卵巢等组织中高表达，受20-羟基蜕皮酮和保幼激素调控；敲低后卵巢大小不变但卵壳缺失，且生殖系发育、卵黄发生及卵壳形成相关基因表达未显著改变，提示ABCH可能通过转运卵壳形成物质等特异机制参与卵壳形成，可作为RNAi害虫防治的潜在靶标。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43149165",
+    "title": "RNAi-mediated silencing of maltase A1 alters imidacloprid toxicity in the sorghum aphid Melanaphis sacchari",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Cheng S, Li H, Wei Q, Mao J, Wang Y, Li T, Zhang J.",
+    "publish_date": "2026-11-09",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149165",
+    "doi": "10.1016/j.pestbp.2026.107414",
+    "pmid": "43149165",
+    "abstract": "RNA interference (RNAi) provides a useful approach for functional gene analysis and may modify insect responses to chemical insecticides. In this study, we evaluated MsMA1, a maltase A1 homologue from the sorghum aphid Melanaphis sacchari, as a candidate RNAi target associated with aphid fitness and insecticide response. MsMA1 homologues from M. sacchari, Myzus persicae, Aphis gossypii and Rhopalosiphum padi shared a predicted N-terminal signal peptide, a conserved GH13 α-glucosidase domain and invariant catalytic residues. Oral delivery of dsMsMA1 reduced MsMA1 transcript abundance by 27-43%, increased mortality and markedly reduced fecundity in M. sacchari. Following dsMsMA1 pretreatment, the estimated LC₅₀ of imidacloprid decreased from 413.9 to 55.64 μg L-1, corresponding to an approximately 7.44-fold reduction. Survival assays further showed that the combined dsMsMA1 + imidacloprid treatment produced the most rapid decline in survival. Because dsMsMA1 itself caused substantial biological effects, the LC₅₀ shift was interpreted as an altered toxicological response rather than evidence of a specific molecular synergistic mechanism. dsMsMA1 exposure also increased mortality and reduced fecundity in M. persicae, A. gossypii and R. padi. These findings identify MsMA1 as a fitness-related RNAi target in aphids and show that its silencing alters the toxicological response of M. sacchari to imidacloprid under the tested conditions.",
+    "species_latin": "Melanaphis sacchari",
+    "species_en": "sorghum aphid",
+    "species_zh": "高粱蚜",
+    "takeaway": "RNAi沉默高粱蚜麦芽糖酶A1基因可降低其存活与繁殖力，并使吡虫啉LC50下降约7.44倍。",
+    "conclusion": "MsMA1是影响蚜虫适合度的RNAi靶标；口服dsMsMA1降低转录水平、增加死亡并抑制繁殖，同时使高粱蚜对吡虫啉的毒理响应增强，但该变化应视为毒理响应改变而非特定分子协同机制。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43149164",
+    "title": "Functional conservation of insecticide resistance-associated AChE1 mutations in the AChE2 paralog",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Lee JH, Lee SH, Yoon KA.",
+    "publish_date": "2026-11-09",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149164",
+    "doi": "10.1016/j.pestbp.2026.107413",
+    "pmid": "43149164",
+    "abstract": "Insects possess two acetylcholinesterase (AChE) genes, ace1 and ace2, encoding the paralogous enzymes AChE1 and AChE2, respectively. In most insect species, AChE1 functions as the primary catalytic enzyme, whereas in several species, such as the honey bee Apis mellifera and the fruit fly Drosophila melanogaster, AChE2 serves as the primary enzyme. Previous studies have identified several conserved AChE1 mutations (G119S, F290V, F331H, F331W, and L452S) associated with resistance to organophosphates (OPs) and carbamates (CBs). To evaluate the functional effects of previously reported AChE1 resistance-associated mutations in AChE2, five substitutions were introduced into two model AChE2 enzymes, AmAChE2 from A. mellifera and DmAChE2 from D. melanogaster, and the substrate specificity and inhibitor kinetics of recombinant enzymes were compared. Inhibition assays showed that IC50 values were positively correlated between AmAChE2 and DmAChE2 for most substitutions, with F290V displaying the strongest correlation (R2 = 0.8782). In contrast, the L452S mutation exhibited the weakest correlation (R2 = 0.0811), conferring sensitivity to OPs and CBs in AmAChE2 but not in DmAChE2. Molecular docking analyses were broadly consistent with the inhibition data, with positive correlations observed between docking scores and IC50 profiles in both AChE2 enzymes. These correlations were generally stronger for OPs than for CBs. Collectively, these results suggested that AChE1-derived resistance-associated mutations exhibited varying degrees of functional similarity between AmAChE2 and DmAChE2, indicating partial evolutionary conservation of mutation-associated effects between the two AChE2 enzymes.",
+    "species_latin": "Apis mellifera, Drosophila melanogaster",
+    "species_en": "honey bee, fruit fly",
+    "species_zh": "蜜蜂、黑腹果蝇",
+    "takeaway": "将AChE1抗药突变引入蜜蜂与果蝇AChE2，发现多数突变效应部分保守，F290V相关性最强。",
+    "conclusion": "AChE1来源的抗性突变在两种AChE2中表现出不同程度的功能相似性，其中F290V效应最保守，L452S差异最大，提示突变效应在AChE2旁系同源酶间仅部分进化保守。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
@@ -16760,6 +17130,32 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43149157",
+    "title": "Realized heritability, fitness costs, cross-resistance, and molecular mechanisms of nitenpyram resistance in Nilaparvata lugens (Stål)",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Hu B, Feng A, Zheng X, Zeng A, Zhang D, Zhao X, Zhang X, Li J.",
+    "publish_date": "2026-10-30",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149157",
+    "doi": "10.1016/j.pestbp.2026.107406",
+    "pmid": "43149157",
+    "abstract": "The brown planthopper, Nilaparvata lugens (Stål), is a destructive migratory pest that has evolved resistance to nitenpyram. This study characterized the resistance evolution, fitness costs, cross-resistance profiles, and molecular mechanisms of N. lugens under laboratory selection. Following 9-10 generations of continuous selection across three lethal concentrations (LC30, LC50, LC70) and six exposure durations (12 h, 24 h, 48 h, 72 h, 96 h, 120 h), all populations developed low-to-moderate resistance ranging from 8.2- to 34.8-fold. Notably, the rate of resistance development was significantly more rapid in the LC70 selection cohorts compared to the LC30 and LC50 groups, with the most rapid resistance escalation observed in the LC70-48 h treatment group. Realized heritability (h2) analysis indicated that identical selection pressure with short exposure favored higher evolutionary potential. Life table analysis revealed significant fitness costs, including reduced female adult longevity and oviposition days. Bioassays showed cross-resistance to isoprocarb and other neonicotinoids. Biochemical assays and synergism tests confirmed that enhanced activities of cytochrome P450 monooxygenases (P450s), glutathione S-transferases (GSTs), and carboxylesterases (CarEs) resulted in nitenpyram resistance. Integrated qRT-PCR, molecular docking, and molecular dynamics simulations revealed the upregulation of multiple detoxification genes and identified critical residues involved in nitenpyram metabolism. RNA interference (RNAi) results demonstrated that overexpression of NlCYP18A1, NlCYP5G1, NlCYP6K2, NlABCG5, and NlCarE25 confers nitenpyram resistance. These findings elucidate the risk of nitenpyram resistance evolution under laboratory selection conditions, providing a theoretical reference for further studying field-evolved resistance and assisting in the design of potential insecticide rotation and resistance-management strategies.",
+    "species_latin": "Nilaparvata lugens",
+    "species_en": "brown planthopper",
+    "species_zh": "褐飞虱",
+    "takeaway": "褐飞虱经9-10代筛选产生8.2-34.8倍烯啶虫胺抗性，LC70短时暴露进化最快，并伴随适合度代价与解毒酶介导的交互抗性。",
+    "conclusion": "褐飞虱烯啶虫胺抗性进化速率受选择压力与暴露时长共同影响，高浓度短时暴露更易加速抗性形成；抗性由P450、GST、CarE活性增强及NlCYP18A1、NlCYP5G1、NlCYP6K2、NlABCG5、NlCarE25过表达介导，并存在适合度代价和对异丙威等药剂的交互抗性，可为轮换用药与抗性治理提供依据。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "manual-20261108-resistance-reg-review",
     "title": "Annual Review of Entomology｜郭兆将/张友军团队系统总结害虫抗药性调控机制",
     "type": "wechat",
@@ -18148,6 +18544,32 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43149159",
+    "title": "Two functional CncC/Maf binding motifs drive GSTd3 overexpression underpinning chlorantraniliprole resistance in Spodoptera frugiperda",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Li J, Deng M, Xu X, Sun Z, Lu K, Xiao T.",
+    "publish_date": "2026-10-26",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149159",
+    "doi": "10.1016/j.pestbp.2026.107408",
+    "pmid": "43149159",
+    "abstract": "The fall armyworm, Spodoptera frugiperda, is a major pest that has evolved resistance to chlorantraniliprole (CAP). Although the glutathione S-transferase gene GSTd3 has been functionally linked to CAP resistance, the transcriptional mechanisms driving its overexpression remain unclear. Consistent with our previous finding that silencing GSTd3 reduces CAP resistance in a resistant strain, we show here that its knockdown in a susceptible strain likewise increases larval mortality upon CAP exposure, confirming a consistent protective role for GSTd3. qRT-PCR screening of 13 insecticide-resistance-associated transcription factors revealed upregulation of CncC and MafK in the resistant strain, and knockdown of either factor suppressed GSTd3 expression by approximately 60% and compromised CAP resistance. Promoter analysis and dual-luciferase assays identified a distal functional CncC/Maf binding motif (from -1450 to -1436) as the dominant cis-regulatory element, since deletion of the distal region containing this motif reduced promoter activity to less than 10% of the full-length level, whereas the proximal functional motif (from -494 to -480) played a secondary role. Site-directed mutagenesis further demonstrated that mutation of the distal motif reduced basal promoter activity by 42.7% and attenuated CncC/MafK-induced activation by 50.1%, while mutation of the proximal motif nearly abolished CncC/MafK responsiveness in the truncated promoter context. Together, these findings establish CncC/MafK as a key upstream activator of GSTd3 and highlight the distal functional motif as a critical determinant of CAP resistance, with implications for resistance management in lepidopteran pests.",
+    "species_latin": "Spodoptera frugiperda",
+    "species_en": "fall armyworm",
+    "species_zh": "草地贪夜蛾",
+    "takeaway": "草地贪夜蛾中CncC/MafK通过两个功能结合基序驱动GSTd3过表达，介导氯虫苯甲酰胺抗性。",
+    "conclusion": "GSTd3对氯虫苯甲酰胺抗性具有保护作用；抗性品系中CncC与MafK上调并激活GSTd3表达，其中远端CncC/Maf结合基序是主要顺式调控元件，近端基序起次要作用，二者共同决定抗性水平。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-42981862",
     "title": "Association between maternal use of spray formulations and development of urological anomalies in offspring up to 2 years old: The Japan environment and Children's study",
     "type": "paper",
@@ -18616,6 +19038,32 @@
       "新型杀虫剂"
     ],
     "via": "EuropePMC",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43149148",
+    "title": "Attenuation of CYP6BD12-mediated bioactivation confers chlorpyrifos resistance in Nilaparvata lugens",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Deng M, Wang W, Xu X, Lu K, Xiao T.",
+    "publish_date": "2026-10-24",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149148",
+    "doi": "10.1016/j.pestbp.2026.107397",
+    "pmid": "43149148",
+    "abstract": "The organophosphate insecticide chlorpyrifos requires cytochrome P450-mediated bioactivation to exert its toxic effect. Attenuation of this bioactivation process represents an emerging mechanism of insecticide resistance, yet the regulatory basis underlying P450 downregulation in resistant insect strains remains poorly understood. Here, we investigated the mechanisms governing the suppressed expression of CYP6BD12, a P450 monooxygenase implicated in chlorpyrifos bioactivation, in the brown planthopper Nilaparvata lugens. CYP6BD12 was consistently downregulated in a chlorpyrifos-resistant strain, with transcript levels reduced by over 74% in adults compared with the susceptible strain. RNA interference-mediated silencing of CYP6BD12 in the susceptible strain significantly decreased chlorpyrifos susceptibility. Heterologous expression of CYP6BD12 in transgenic Drosophila melanogaster enhanced the conversion of chlorpyrifos to its bioactive oxon metabolite, resulting in increased insecticide susceptibility and confirming the role of this P450 in bioactivation. Promoter reporter assays demonstrated that the transcription factor complex AhR/ARNT activates CYP6BD12 transcription through four functional binding sites within the promoter region. The resistant strain exhibited significantly lower AhR expression than the susceptible strain, and knockdown of AhR and ARNT in the susceptible strain significantly reduced CYP6BD12 expression. Furthermore, the resistant strain exhibited elevated levels of hydrogen peroxide, and yeast three-hybrid assays revealed that hydrogen peroxide disrupts the interaction between AhR and ARNT. These findings establish that oxidative stress-mediated interference with AhR/ARNT complex formation leads to transcriptional suppression of CYP6BD12, thereby reducing chlorpyrifos bioactivation and conferring resistance.",
+    "species_latin": "Nilaparvata lugens",
+    "species_en": "brown planthopper",
+    "species_zh": "褐飞虱",
+    "takeaway": "褐飞虱抗性品系因氧化应激破坏AhR/ARNT复合体，抑制CYP6BD12转录，减少毒死蜱活化而抗药。",
+    "conclusion": "CYP6BD12负责将毒死蜱活化为毒死蜱氧磷；抗性品系中过氧化氢升高，干扰转录因子AhR与ARNT结合，使CYP6BD12表达下调，生物活化减弱，从而产生抗药性。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
@@ -19509,6 +19957,58 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43149152",
+    "title": "Reactive oxygen species signaling in insecticide detoxification and resistance: Molecular mechanisms, redox regulation, and emerging roles of nitric oxide",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Khan M, Kim J.",
+    "publish_date": "2026-10-21",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149152",
+    "doi": "10.1016/j.pestbp.2026.107401",
+    "pmid": "43149152",
+    "abstract": "Insects encounter diverse xenobiotics, including plant allelochemicals, microbial toxins, environmental contaminants, and synthetic insecticides, that can disrupt redox homeostasis and alter reactive oxygen species (ROS) dynamics. Controlled ROS changes can function as signaling cues that regulate antioxidant defense, xenobiotic metabolism, immunity, and cellular adaptation, whereas excessive ROS can cause cellular damage. Evidence from insecticide-exposure and resistance studies indicates that ROS-responsive pathways, particularly CncC/Keap1 and, in selected systems, FOXO and MAPK, can regulate detoxification-associated enzymes and contribute to insecticide tolerance or resistance. Other pathways, including PI3K/AKT, TOR/S6K, HIF-1α, and NF-κB, are implicated mainly in stress, metabolic, or immune responses, with more limited direct evidence for resistance. Phase I-III detoxification systems, including cytochrome P450 monooxygenases, carboxyl/cholinesterases, glutathione S-transferases, UDP-glycosyltransferases, and ATP-binding cassette transporters, operate within these redox-responsive networks. Antioxidant systems further modulate cellular responses to insecticide-induced oxidative stress. Nitric oxide (NO), although chemically distinct from ROS, interacts with ROS through redox and immune signaling and may influence xenobiotic responses; however, direct functional evidence linking NO signaling to insecticide resistance remains limited. This review distinguishes exposure-induced redox responses, compensatory adaptation, and constitutive states associated with resistance, and evaluates evidence for causal mechanisms versus downstream biomarkers. We further assess multi-omics and functional genomic strategies for testing causality and identify redox-regulatory pathways as potential, but context-dependent, targets for resistance management.",
+    "species_latin": "",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述揭示ROS信号经CncC/Keap1等通路调控昆虫解毒酶与抗药性，NO作用尚待证实。",
+    "conclusion": "昆虫杀虫剂暴露与抗性中，ROS作为信号分子经CncC/Keap1及部分FOXO、MAPK通路调控I-III相解毒酶，抗氧化系统参与调节；NO与ROS存在互作但直接证据有限。需区分暴露响应、补偿适应与组成性抗性状态，并借助多组学与功能基因组学验证因果，氧化还原通路可作为情境依赖的抗性治理靶点。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43149150",
+    "title": "ABCG transporters contribute to imidacloprid resistance in Nilaparvata lugens: Functional validation, structural insights, and transcriptional regulation",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Xiao T, Deng M, Wang W, Lu K.",
+    "publish_date": "2026-10-21",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149150",
+    "doi": "10.1016/j.pestbp.2026.107399",
+    "pmid": "43149150",
+    "abstract": "ATP-binding cassette (ABC) transporters have been increasingly recognized for their involvement in insecticide resistance, but their specific roles in imidacloprid resistance in Nilaparvata lugens remain unclear. Here, we systematically characterized the function, structure, and transcriptional regulation of ABC transporters using a susceptible strain and a 402.61-fold imidacloprid-resistant strain. Verapamil synergized imidacloprid toxicity in the resistant strain (synergistic ratio 2.38), confirming ABC transporter involvement. Expression profiling of 32 ABC genes identified 20 upregulated in the resistant strain, with the ABCG subfamily most prominently represented. RNAi knockdown of ABCG3 or ABCG4 increased imidacloprid-induced mortality from 50% in the control to 78.33% and 61.67%, respectively, at 48 h after treatment, demonstrating that both transporters contribute to imidacloprid resistance. Molecular docking and dynamics simulations predicted that imidacloprid binds stably at the ABCG3 homodimer cavity entrance, with a calculated binding free energy of -32.32 kcal/mol. Four residues (Leu558, Lys670, Lys484, and Ser559) were predicted to form hydrogen bonds or polar contacts that stabilize the complex, although direct transport assays are required to confirm substrate recognition. Transcriptional analysis showed that AhR/ARNT knockdown reduced both ABCG3 and ABCG4 expression, whereas CncC/MafK knockdown specifically downregulated ABCG3. Dual-luciferase assays showed that both transcription factor complexes can transactivate the ABCG3 promoter, with 2.15-fold and 2.42-fold increases, respectively. Collectively, these findings identify ABCG3 and ABCG4 as contributors to imidacloprid resistance in N. lugens and implicate the AhR/ARNT and CncC/MafK pathways in regulating ABCG3 expression, advancing understanding of the phase III detoxification network and providing potential targets for resistance management.",
+    "species_latin": "Nilaparvata lugens",
+    "species_en": "brown planthopper",
+    "species_zh": "褐飞虱",
+    "takeaway": "褐飞虱ABCG3和ABCG4参与吡虫啉抗性，受AhR/ARNT与CncC/MafK通路调控。",
+    "conclusion": "在402.61倍吡虫啉抗性褐飞虱品系中，ABCG3和ABCG4表达上调且RNAi敲低可恢复药剂敏感性；分子对接提示吡虫啉稳定结合ABCG3同源二聚体腔入口；AhR/ARNT与CncC/MafK可激活ABCG3启动子，AhR/ARNT还调控ABCG4，揭示III相解毒网络及抗性治理靶点。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "pmid-42945665",
     "title": "Effect of neonicotinoid insecticide exposure during early life on neurodevelopment: An integrated assessment via animal models and the TRAEC strategy",
     "type": "paper",
@@ -19965,6 +20465,59 @@
       "新型杀虫剂"
     ],
     "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43149142",
+    "title": "CmedCSP18 mediates resistance to chlorantraniliprole and tetraniliprole in Cnaphalocrocis medinalis",
+    "type": "paper",
+    "boards": [
+      "cmed",
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Yuan Y, Li R, Zhang D, Fang J, Duan W, Zhao X, Ma D, Zhang X, Li J.",
+    "publish_date": "2026-10-20",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149142",
+    "doi": "10.1016/j.pestbp.2026.107382",
+    "pmid": "43149142",
+    "abstract": "Cnaphalocrocis medinalis, a highly migratory and destructive rice pest, has developed significant resistance to diamide insecticides, posing a severe threat to food security. However, the molecular mechanisms driving this resistance, particularly the role of chemosensory protein genes, remain inadequately understood. In this study, bioassays demonstrated that field populations collected in 2025 from Jingzhou (JZ-2025) and Yueyang (YY-2025) have developed moderate to high levels of resistance to chlorantraniliprole, alongside low to moderate levels of resistance to tetraniliprole. qRT-PCR revealed that CmedCSP18 was constitutively overexpressed in JZ-2025 and YY-2025 populations, with peak transcript levels detected in adult antennae and larval fat bodies. RNAi-mediated silencing of CmedCSP18 in the JZ-2025 and YY-2025 field populations significantly increased the susceptibility of larvae to chlorantraniliprole and tetraniliprole. Molecular dynamics (MD) simulations coupled with Spectral-Shift assays (SpS) confirmed that CmedCSP18 directly binds to both insecticides with high affinity. Site-directed mutagenesis revealed that three specific residues including Leu62, Val66, and Val84, are indispensable for ligand recognition, as their mutation completely abolished binding activity. Furthermore, co-injection of CmedCSP18 protein together with diamides resulted in significantly lower larval mortality in JZ-2025 and YY-2025 populations. Our findings elucidate that CmedCSP18 confers insecticide resistance via physiological sequestration. This study provides theoretical support for developing innovative pest management strategies to overcome diamide resistance in the field.",
+    "species_latin": "Cnaphalocrocis medinalis",
+    "species_en": "rice leaf folder",
+    "species_zh": "稻纵卷叶螟",
+    "takeaway": "稻纵卷叶螟CmedCSP18通过结合并隔离氯虫苯甲酰胺和四氯虫酰胺，介导田间种群抗药性。",
+    "conclusion": "CmedCSP18在抗性田间种群中组成型过表达，可直接高亲和力结合两种双酰胺类杀虫剂，关键残基Leu62、Val66和Val84决定配体识别；沉默该基因提高幼虫敏感性，蛋白共注射降低死亡率，表明其通过生理隔离机制赋予抗药性。",
+    "keywords": [
+      "稻纵卷叶螟功能基因组学"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43149146",
+    "title": "Identifying modulators of the nicotinic acetylcholine receptor EAT-2 for the control of plant parasitic nematodes",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Nvenankeng HA, Sarkar D, Goodchild J, Harlow P, Holden-Dye L, O'Connor V.",
+    "publish_date": "2026-10-20",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149146",
+    "doi": "10.1016/j.pestbp.2026.107395",
+    "pmid": "43149146",
+    "abstract": "Pesticide development evaluates multiple factors aimed at establishing efficacy and safety profiles that achieve selectivity and reduce negative environmental impacts. In this regard we have proposed that EAT-2, a phylum selective nicotinic acetylcholine receptor, possesses qualities to act as a target with good efficacy and potential selectivity. This is based on the central role that this receptor plays in nematode pharyngeal function including activities that are important for key stages of the plant parasitic nematode life cycle. In this study, we used the model nematode Caenorhabditis elegans to initiate a medium throughput screen aimed at identifying chemicals that inhibit pharyngeal function through EAT-2. The in vivo screen identified 6 among 192 compounds as potential EAT-2 modulators. These compounds were from the chemical classes isoflavonoids, aminoacetonitrile derivatives and azabicyclo-heptane, represented by rotenone, analogues of monepantel and an analogue of epibatidine, respectively. To better define their mode of action, we tested one compound from each of these groups in vitro against recombinantly expressed EAT-2, co-expressed with the essential subunit EAT-18, in Xenopus laevis oocytes. These compounds showed micromolar antagonist potency at the recombinant receptor. Importantly, they inhibit the stylet thrusting behavior in the plant parasitic nematode Globodera rostochiensis, showing their potential to disrupt the parasitic lifecycle. These identified lead compounds have broad modes of action against sub-types of nicotinic acetylcholine receptors. However, the screening method used, and the compounds identified, validate approaches by which EAT-2 potencies can be refined to develop EAT-2 pharmacology for better nematicidal potential.",
+    "species_latin": "Caenorhabditis elegans; Globodera rostochiensis",
+    "species_en": "Caenorhabditis elegans; potato cyst nematode",
+    "species_zh": "秀丽隐杆线虫；马铃薯金线虫",
+    "takeaway": "以秀丽隐杆线虫筛选192种化合物，发现6种EAT-2调节剂，可抑制马铃薯金线虫口针伸缩。",
+    "conclusion": "研究以秀丽隐杆线虫为模型，筛选出鱼藤酮、monepantel类似物和epibatidine类似物等6种EAT-2潜在调节剂；其中代表性化合物在爪蟾卵母细胞重组受体上呈微摩尔级拮抗活性，并能抑制马铃薯金线虫口针伸缩，提示EAT-2可作为植物寄生线虫防治的候选靶点。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
@@ -20716,6 +21269,32 @@
     "llm_enhanced": true
   },
   {
+    "id": "pmid-43149141",
+    "title": "Symbiont-mediated insecticide resistance in insects: mechanisms, ecological inheritance and management trade-offs",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Zhang Y, Shao Y, Zhang P.",
+    "publish_date": "2026-10-17",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149141",
+    "doi": "10.1016/j.pestbp.2026.107381",
+    "pmid": "43149141",
+    "abstract": "Insecticide resistance has traditionally been attributed to variation in the insect genome, including target-site mutations, enhanced detoxification and reduced penetration. This framework is incomplete when associated microorganisms transform insecticides or alter host physiology. Evidence from the past decade indicates that bacterial symbionts affect insecticide susceptibility through three recurrent routes: direct catabolism of insecticidal compounds, regulation of host detoxification and stress pathways, and distributed metabolic relays involving multiple microbes and the host. These routes differ in transmission, stability and evolutionary dynamics. Environmentally acquired degraders can reduce susceptibility within one insect generation in some validated systems, whereas vertically transmitted symbionts may couple microbial effects to host lineages; neither pattern alone establishes formal resistance or field persistence. Effects are context dependent: symbionts may protect or sensitize different hosts, and protection against a chemical insecticide may increase mortality from Bacillus thuringiensis. We evaluate microbial contributions using five claim-specific evidence levels, ranging from association to defined microbial manipulation, in-host insecticide transformation and gene-level perturbation with specific phenotypic rescue. We further examine how host, environmental and community factors shape effect size and identify when microbial markers may improve resistance surveillance after prospective field validation and only when they add predictive value beyond host markers. Effective translation will require quantitative partitioning of host and microbial effects, strain-resolved diagnostics and ecologically durable interventions.",
+    "species_latin": "Bacillus thuringiensis",
+    "species_en": "",
+    "species_zh": "",
+    "takeaway": "综述细菌共生体通过降解杀虫剂、调控宿主解毒通路及多菌代谢接力影响昆虫抗药性，并强调证据分级与管理权衡。",
+    "conclusion": "共生体介导的抗药性存在直接降解、宿主解毒调控和跨微生物代谢接力三条路径，其传递与稳定性各异且效应依赖环境；需按证据等级评估，并区分宿主与微生物贡献，方能用于抗性监测与可持续治理。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
     "id": "manual-20261031-gal4-uas-helarm",
     "title": "建立 GAL4/UAS 二元表达系统用于棉铃虫抗性基因的功能验证",
     "type": "wechat",
@@ -21088,6 +21667,32 @@
       "新型杀虫剂"
     ],
     "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43149140",
+    "title": "Establishment of a GAL4/UAS binary expression system for functional validation of resistance genes in Helicoverpa armigera",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Shang J, Li L, Wu L, Wang P, Wu Y, Tan H, Wang J.",
+    "publish_date": "2026-10-15",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149140",
+    "doi": "10.1016/j.pestbp.2026.107380",
+    "pmid": "43149140",
+    "abstract": "The GAL4/UAS binary expression system is a powerful tool for transgene overexpression in model insects, yet its application in non-model agricultural pests remains scarce, limiting the functional validation of candidate genes, particularly those conferring insecticide resistance in these pests. Here, we report the establishment of a functional GAL4/UAS system in the global crop pest Helicoverpa armigera. We first validated the functionality of the system in the Sf9 cell line, where co-transfection of GAL4 and UAS-DsRed2 constructs induced strong DsRed2 expression and clearly visible red fluorescence compared with the UAS-only control. Building on this, we generated a GAL4 driver strain, in which GAL4 is expressed under the endogenous EF1α promoter that is constitutively and ubiquitously active and therefore determines the expression pattern of the UAS-linked transgene, and three UAS effector strains carrying DsRed2, wild-type HaTSPAN1wt, or the mutant variant HaTSPAN1mt harboring the T92C mutation. Crossing the GAL4 driver strain with the UAS-DsRed2 strain yielded G1 progeny with a 3.4-fold increase in reporter transcription and clear red fluorescence, indicating that the system is functional in vivo. As a proof-of-concept application, the well-characterized dominant Cry1Ac resistance allele HaTSPAN1mt was expressed by crossing the GAL4 driver strain with the UAS-HaTSPAN1mt strain. Expression of the mutant variant elevated resistance to Cry1Ac to 62.33-fold relative to the background/susceptible HN strain, whereas expression of wild-type HaTSPAN1wt did not alter susceptibility. This work provides the first GAL4/UAS-driven expression platform in H. armigera, offering a novel tool for validating resistance-associated genes in this pest and a strategy that may be transferable to other non-model agricultural insects.",
+    "species_latin": "Helicoverpa armigera",
+    "species_en": "cotton bollworm",
+    "species_zh": "棉铃虫",
+    "takeaway": "在棉铃虫中建立GAL4/UAS二元表达系统，并验证突变型HaTSPAN1mt可赋予62.33倍Cry1Ac抗性。",
+    "conclusion": "研究在棉铃虫中首次构建了可用的GAL4/UAS转基因表达平台：EF1α启动子驱动的GAL4品系与UAS效应品系杂交后，报告基因表达显著升高；表达携带T92C突变的HaTSPAN1mt使Cry1Ac抗性提高62.33倍，而野生型无影响，证明该系统可用于抗性基因功能验证并可推广至其他非模式农业害虫。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
@@ -21619,6 +22224,58 @@
       "新型杀虫剂"
     ],
     "via": "EuropePMC;PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43149187",
+    "title": "The role of aquatic toxicity QSAR models in environmentally friendly insecticide design: Technological evolution and future prospects",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Hao F, Cai L.",
+    "publish_date": "2026-10-14",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149187",
+    "doi": "10.1016/j.pestbp.2026.107375",
+    "pmid": "43149187",
+    "abstract": "Accurate aquatic toxicity prediction is paramount for insecticide design, yet it demands a delicate balance between predictive accuracy, mechanistic interpretability, and regulatory applicability. This review systematically chronicles the evolution of QSAR models, from first-generation linear regressions, through second-generation machine learning with engineered descriptors, to third-generation deep learning leveraging automated representation learning. While deep learning excels at capturing non-linear interactions and expanding chemical space coverage, its inherent opacity and data dependency limit regulatory acceptance; nevertheless, second-generation models remain widely adopted for their transparency and compatibility with existing frameworks. We highlight a cross-species framework centered on Daphnia magna (invertebrate) and Pimephales promelas (vertebrate) to bridge insecticidal efficacy and non-target safety. To facilitate early-stage screening, we propose a Interspecies Acute Toxicity Ratio (IATR), defined as the potency ratio between vertebrates and invertebrates, to rapidly prioritize selective candidates. Furthermore, we critically dissect persistent challenges in data heterogeneity, cross-species extrapolation, and mixture toxicity. Finally, we advocate for hybrid modeling strategies that integrate adverse outcome pathway mechanisms with deep learning, aiming to improve model applicability in regulatory screening and comparative toxicity assessment in next-generation insecticide development.",
+    "species_latin": "Daphnia magna, Pimephales promelas",
+    "species_en": "water flea, fathead minnow",
+    "species_zh": "大型溞、黑头呆鱼",
+    "takeaway": "综述QSAR模型三代演进，提出跨物种急性毒性比值以筛选环境友好型杀虫剂。",
+    "conclusion": "QSAR模型从线性回归、机器学习发展到深度学习，但深度学习可解释性差限制监管应用；建议以大型溞与黑头呆鱼构建跨物种框架，用脊椎与无脊椎动物毒性比值快速筛选选择性候选物，并倡导融合不良结局路径机制与深度学习的混合建模。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43149139",
+    "title": "Temperature-dependent fitness costs in imidacloprid-resistant MED Bemisia tabaci on cotton",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Xue H, Du T, Yang X, Zhang Y.",
+    "publish_date": "2026-10-14",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149139",
+    "doi": "10.1016/j.pestbp.2026.107379",
+    "pmid": "43149139",
+    "abstract": "Insecticide resistance can impose fitness costs, but whether these costs are amplified under environmental stress remains poorly understood. Here, we investigated the temperature-dependent expression of imidacloprid resistance-associated fitness costs in the Mediterranean whitefly, Bemisia tabaci MED, using age-stage, two-sex life-table analysis. A susceptible strain and an imidacloprid-resistant strain with a shared genetic background were evaluated on cotton under six constant temperatures (15, 20, 25, 30, 35, and 40 °C). Development, survival, longevity, reproduction, and demographic parameters were compared between strains across thermal conditions. Both strains completed development only between 15 and 30 °C, whereas extreme temperatures restricted population establishment. The resistant strain exhibited stronger disadvantages than the susceptible strain under suboptimal temperatures, particularly at 15 °C, with prolonged immature development, delayed reproduction, reduced fecundity, and decreased population growth potential. To quantify the additional impact of thermal stress beyond baseline resistance costs, excess temperature-dependent fitness costs were calculated using the 25 °C resistant-to-susceptible performance ratio as the reference. The resistant strain showed negative excess-cost values for multiple developmental, reproductive, and demographic traits at 15 °C and, to a lesser extent, at 30 °C, indicating that temperature deviation from favorable conditions disproportionately reduced resistant-strain performance. These results demonstrate that reduced thermal adaptation represents an additional ecological component of imidacloprid resistance-associated fitness costs. Incorporating environmental stress into resistance-cost assessments may improve predictions of resistant population persistence under fluctuating field conditions.",
+    "species_latin": "Bemisia tabaci",
+    "species_en": "Mediterranean whitefly",
+    "species_zh": "烟粉虱MED隐种",
+    "takeaway": "用两性生命表分析棉上抗吡虫啉MED烟粉虱，发现偏离适温时抗性品系适合度代价被放大。",
+    "conclusion": "抗吡虫啉MED烟粉虱在15℃等亚适温下发育延长、繁殖推迟、产卵量及种群增长潜力下降，且偏离25℃适温会额外放大这些代价，说明温度适应力下降是抗性适合度代价的生态组成部分，评估抗性代价时应纳入环境胁迫。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
     "llm_enhanced": true
   },
   {
@@ -22775,6 +23432,32 @@
     "species_zh": "牛",
     "takeaway": "在阿根廷三个野外试验中，浇泼用氟雷拉纳可显著降低新生犊牛由嗜人锥蝇引起的蝇蛆病发生率。",
     "conclusion": "浇泼用氟雷拉纳在放牧条件下对新生犊牛预防嗜人锥蝇蝇蛆病效果显著，试验中处理组发病率远低于对照组及多拉菌素组，且未见不良反应，可作为传统杀虫剂的有效替代方案。",
+    "keywords": [
+      "新型杀虫剂"
+    ],
+    "via": "PubMed",
+    "llm_enhanced": true
+  },
+  {
+    "id": "pmid-43149134",
+    "title": "CRISPR/Cas9 applications in Spodoptera exigua for understanding insecticide resistance: A comprehensive review",
+    "type": "paper",
+    "boards": [
+      "insecticide"
+    ],
+    "source": "Pesticide biochemistry and physiology",
+    "authors": "Junejo Y, Ali D, Kolhi ML, Memon FU, Yu H, Tariq H, Ashraf ZU, Liu X, Wang Y, Xiao H.",
+    "publish_date": "2026-10-09",
+    "added_at": "2027-01-02",
+    "url": "https://europepmc.org/article/MED/43149134",
+    "doi": "10.1016/j.pestbp.2026.107357",
+    "pmid": "43149134",
+    "abstract": "This review comprehensively examines the current understanding of insecticide resistance in the beet armyworm, Spodoptera exigua, and evaluates recent advances in genome-editing technologies for the functional characterization of resistance-associated genes. Specifically, it synthesizes current knowledge on resistance mechanisms, highlights the application of Clustered regularly interspaced short palindromic repeats (CRISPR)/CRISPR-associated protein 9 (Cas9) as a tool for functional validation, and identifies future research directions for sustainable pest management. The beet armyworm, S. exigua, is a highly destructive and cosmopolitan agricultural pest responsible for significant crop losses across diverse agroecosystems. Its extensive host range, strong migratory capacity, and high reproductive potential have facilitated rapid global spread and frequent outbreaks. Intensive reliance on chemical insecticides has resulted in widespread resistance development, severely compromising the long-term efficacy of conventional pest management strategies. Previous reviews have mainly summarized resistance-associated genes and phenotypes in S. exigua (e.g., Hilliou et al., 2021), whereas broader CRISPR/Cas9 reviews have focused on diverse insect taxa without providing species-specific mechanistic integration (e.g., Xu et al., 2025). Here, we synthesize fragmented evidence into a unified framework connecting resistance biology with CRISPR/Cas9-based functional validation across four major resistance mechanisms: target-site resistance, metabolic detoxification, transporter-mediated resistance, and regulatory adaptation. By integrating resistance mechanisms with emerging genome-editing approaches, this review provides new insights into resistance monitoring, functional genomics, and the development of more precise and sustainable strategies for managing S. exigua populations.",
+    "species_latin": "Spodoptera exigua",
+    "species_en": "beet armyworm",
+    "species_zh": "甜菜夜蛾",
+    "takeaway": "综述甜菜夜蛾抗药性机制，并评估CRISPR/Cas9在抗性基因功能验证中的应用与前景。",
+    "conclusion": "该综述将甜菜夜蛾抗药性生物学与CRISPR/Cas9功能验证整合为统一框架，涵盖靶标抗性、代谢解毒、转运蛋白介导抗性及调控适应四类机制，为抗性监测、功能基因组学及精准可持续害虫治理提供新思路。",
     "keywords": [
       "新型杀虫剂"
     ],
